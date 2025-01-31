@@ -191,6 +191,7 @@ Hello, my name is Nicolas, and I appreciate you taking the time for this intervi
 
 ## Finance App
 
+### Interview by David
 
 ###  Hypothesis
 Young adults, particularly students, struggle with managing their finances effectively due to a lack of financial education and budgeting tools.
@@ -248,5 +249,21 @@ Purpose: Allow the interviewee to provide additional relevant insights
 ### Interview by Natalia
 
 https://github.com/user-attachments/assets/01661a8c-6cd4-4301-983b-affb6ac0e4e3
+
+### Interview by Isabella
+
+## University Marketplace/Bartering App
+
+### Interview By Santiago
+
+### Interview By Pablo Méndez
+
+## Campus Interactive Map Application
+
+### Interview by Nicolas
+
+## Finance App
+
+### Interview by David
 
 
