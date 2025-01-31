@@ -18,7 +18,7 @@ Managing finances can be challenging for young adults, particularly university s
 
 ## Clothes in Bogotá (Reuse)
 
-### Interview with Natalia
+### Interview by Natalia
 
 **Hypothesis:**
 Users are unaware of local opportunities for donating or reusing clothing.
@@ -40,7 +40,7 @@ Thank you for taking the time to join this interview. My name is Natalia, and we
 6. **Is there anything else you’d like to share about your thoughts on sustainable fashion or how we can encourage more people to participate?**  
    *Purpose:* Gather additional insights or suggestions.
 
-### Interview with Isabella
+### Interview by Isabella
 
 **Hypotheses:**
 - The experience of donating clothes takes time, so it is easier to discard clothes that are no longer used.
@@ -71,7 +71,7 @@ Hello, my name is Isabella. Thank you for taking the time to attend this intervi
 
 ## University Marketplace/Bartering App
 
-### Interview with Santiago
+### Interview by Santiago
 
 **Hypothesis:**
 A university-specific marketplace would better support student entrepreneurship compared to existing platforms by providing a dedicated, organized space for students to promote their projects, products, and services, addressing the lack of visibility and technological support currently available.
