@@ -128,7 +128,7 @@ Would it be okay if we record this interview to analyze your responses better?
 ###  Interview Questions
 
 
-# Current Financial Habits
+
 How do you currently manage your money?
 
 Purpose: Identify financial habits and whether students track their income and expenses.
@@ -146,7 +146,7 @@ What are the biggest challenges you face when managing your money?
 Purpose: Identify major financial difficulties that an app could help address.
 
 
-# Usage of Financial Tools
+
 Do you use any tools or apps to manage your finances? Why or why not?
 
 Purpose: Learn if they already use existing tools and what they like or dislike about them.
