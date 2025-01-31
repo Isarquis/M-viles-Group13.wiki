@@ -112,17 +112,23 @@ New students face difficulties in navigating the campus, finding essential servi
 
 ---
 
-Finance App
-Hypothesis
+## Finance App
+
+
+###  Hypothesis
 Young adults, particularly students, struggle with managing their finances effectively due to a lack of financial education and budgeting tools.
 
-Introduction
+### Introduction
+
+
 Thank you for taking the time for this interview. My name is David Zamora, and we are conducting research on how students manage their finances and what tools could help them improve their financial management. We want to understand your experience and needs to design a potential solution in the form of an application.
 
 Would it be okay if we record this interview to analyze your responses better?
 
-Interview Questions
-Current Financial Habits
+###  Interview Questions
+
+
+# Current Financial Habits
 How do you currently manage your money?
 
 Purpose: Identify financial habits and whether students track their income and expenses.
@@ -138,7 +144,9 @@ Purpose: Understand students' experience with debt and their approach to repayme
 What are the biggest challenges you face when managing your money?
 
 Purpose: Identify major financial difficulties that an app could help address.
-Usage of Financial Tools
+
+
+# Usage of Financial Tools
 Do you use any tools or apps to manage your finances? Why or why not?
 
 Purpose: Learn if they already use existing tools and what they like or dislike about them.
