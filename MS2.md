@@ -98,41 +98,53 @@ Hi, my name is Pablo, it's a pleasure. What's your name?
    *Purpose:* Gather user preferences for MVP features.
 
 ---
-
 ## Campus Interactive Map Application
+
+### Interview by Nicolas
 
 ### Hypothesis:
 New students face difficulties in navigating the campus, finding essential services, and discovering study or dining locations.
 
 ### Introduction:
+Hello, my name is Nicolas, and I appreciate you taking the time for this interview. We are making some research about how students navigate the university campus and what challenges they face when finding their way around, locating services, or discovering good study and dining spots.  
 
-Hello, my name is Nicolas, and I appreciate you taking the time for this interview. We are making some research about how students navigate the university campus and what challenges they face when finding their way around, locating services, or discovering good study and dining spots. 
+**Would it be okay if we record this interview to analyze your responses better?**
 
-Would it be okay if we record this interview to analyze your responses better?
+---
 
 ### Questions:
 
-1.Are you a new student, or how long have you been at the university?
-Purpose: Identify the experience level with navigating campus.
-2.What was your biggest challenge when trying to find buildings or services on campus for the first time?
-Purpose: Understand key difficulties students face when navigating.
-3.How do you currently find your way around campus? (e.g., Google Maps, printed maps, asking others, university website, etc.)
-Purpose: Determine what current solutions students use and their limitations.
-4.Have you ever struggled to find places to eat, study, or relax on campus? Can you describe an experience?
-Purpose: Validate if students have difficulties finding social or study spots.
-5.If there were an interactive campus map app, what features would be most useful for you?
-Purpose: Identify user priorities for app functionalities.
-6.Would you prefer a simple app that just shows buildings and routes or one that includes recommendations (e.g., best study areas, busiest dining spots, shortcut routes)?
-Purpose: Understand preference for basic vs. enhanced functionality.
-7.Would you be interested in real-time navigation to guide you to your destination within campus? Why or why not?
-Purpose: Assess the importance of real-time navigation features.
-8.What would make an app like this more engaging or useful for you on a daily basis?
-Purpose: Gather ideas on features that would increase user engagement.
-9.If this app included community-driven reviews or ratings for study areas and dining spots, would you use them? Why or why not?
-Purpose: Explore interest in community-based features.
-10.Is there anything else you would like to add about your experience navigating campus or how we could improve it?
-Purpose: Capture additional insights or feedback.
+1. **Are you a new student, or how long have you been at the university?**  
+   *Purpose:* Identify the experience level with navigating campus.  
 
+2. **What was your biggest challenge when trying to find buildings or services on campus for the first time?**  
+   *Purpose:* Understand key difficulties students face when navigating.  
+
+3. **How do you currently find your way around campus?**  
+   *(e.g., Google Maps, printed maps, asking others, university website, etc.)*  
+   *Purpose:* Determine what current solutions students use and their limitations.  
+
+4. **Have you ever struggled to find places to eat, study, or relax on campus? Can you describe an experience?**  
+   *Purpose:* Validate if students have difficulties finding social or study spots.  
+
+5. **If there were an interactive campus map app, what features would be most useful for you?**  
+   *Purpose:* Identify user priorities for app functionalities.  
+
+6. **Would you prefer a simple app that just shows buildings and routes or one that includes recommendations**  
+   *(e.g., best study areas, busiest dining spots, shortcut routes)?*  
+   *Purpose:* Understand preference for basic vs. enhanced functionality.  
+
+7. **Would you be interested in real-time navigation to guide you to your destination within campus? Why or why not?**  
+   *Purpose:* Assess the importance of real-time navigation features.  
+
+8. **What would make an app like this more engaging or useful for you on a daily basis?**  
+   *Purpose:* Gather ideas on features that would increase user engagement.  
+
+9. **If this app included community-driven reviews or ratings for study areas and dining spots, would you use them? Why or why not?**  
+   *Purpose:* Explore interest in community-based features.  
+
+10. **Is there anything else you would like to add about your experience navigating campus or how we could improve it?**  
+   *Purpose:* Capture additional insights or feedback.  
 ---
 
 ## Finance App
