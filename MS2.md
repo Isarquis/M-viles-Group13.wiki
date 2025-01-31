@@ -279,3 +279,22 @@ https://github.com/user-attachments/assets/9c42fb72-f857-473e-98bf-0e138d3daf4d
 https://github.com/user-attachments/assets/f6437f04-ed85-4011-bb54-823239386a5a
 
 
+# Insights
+
+# Journey Maps
+
+# Brainstorming Process
+
+The brainstorming process was based on the previously selected situations from our analysis. Out of the four identified problems, we chose to focus on two: Marketplace and Clothing Donation.
+
+To structure the brainstorming, we followed this process:
+
+Individual Idea Generation: Each team member wrote their ideas on post-it notes without discussing them with others. This initial phase aimed to encourage creativity without external influence, allowing for a wide variety of approaches to each problem.
+
+![1fase](https://github.com/user-attachments/assets/6973fb7e-a94e-4e82-90d4-211fa2e350db)
+
+Selection and Filtering of Ideas: Once all ideas were collected, we began narrowing them down. We analyzed which ideas were most aligned with the specific challenges of Marketplace and Clothing Donation, discarding those that did not fit the direction we wanted to pursue at this stage of the project.
+
+![2fase](https://github.com/user-attachments/assets/b200cc84-5725-4c24-85ab-751b0a8bf14b)
+
+# Prototype video
