@@ -96,6 +96,59 @@ Hi, my name is Pablo, it's a pleasure. What's your name?
    *Purpose:* Identify gaps in current solutions.
 8. **If you could prioritize one feature for the first version, what should it be?**  
    *Purpose:* Gather user preferences for MVP features.
+---
+## University Marketplace/Bartering App
+
+### Interview By Pablo Méndez
+
+**Hypothesis:**
+
+Students that have to buy materials for their courses, get annoyed when these materials are not used in their totality, leading them to having issues with their future use.
+
+**Introduction:**
+
+Hello, may I have a moment of your time. My name is Pablo Méndez, is there any problem with me asking you some questions?
+
+**Step by step - Interview Format:**
+1. **Introductory Questions**
+*Purpose:* The objective of these questions is to get to know some basic information about the person being interviewed: like their name, their career, age, etc.
+
+2. **Explain the problem**
+*Purpose:* In this step, the basic premise of the problem is explained. In my case, it was to show that there is a problem in regard to the academic material that students buy for their courses and their use after that course is over.
+
+3. **Have you experienced the problem?**
+
+If Yes:
+
+*  **How do you deal with it?**
+
+*Purpose:* The idea is to figure out what the person does today in regards to the problem. Ideally the answer would shed light in regards to the difficulties caused by the problem.
+
+* **How difficult/hard to manage is the problem?**
+
+*Purpose:* With this question the objective is to get an idea of how much of a problem we are dealing with. Is it really worth it to try and solve it? Are the actions described in the previous answer a big deal to this person? 
+
+* **How does it make you feel?**
+
+*Purpose:* Simply put, this question gives some critical information about the feelings of the person regarding the problem. It also allows us to know if the picture we have in our head is consistent with reality.
+
+If No:
+
+* **Can you imagine how it must be? Do you know anyone who has experienced it?**
+
+*Purpose:* Even if the person being interviewed hasn't experienced the problem they can still give valuable insight.Through their empathy and their peers, some information relating to the nature of the problem and how it is perceived can be gained.
+ 
+* **Why do you think you haven't experienced it?**
+
+*Purpose:* This question is intended to show some possible factors that make some people less likely to suffer from this problem. The question is meant to show some possible aspects of the problem.
+
+4. **Describe the app.**
+
+5. **Would you be interested in the app? Does it sound appealing? What features would you expect to see on the app? Anything you don't like or feel like it's missing?**
+
+*Purposes:* These questions are meant to give some information regarding how the solution is perceived by potential users. Is a little way to test for the interest for the app.
+
+6. **Thanks and Goodbyes**
 
 ---
 ## Campus Interactive Map Application
