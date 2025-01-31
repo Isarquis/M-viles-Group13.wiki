@@ -40,6 +40,7 @@ Purpose:
 8. If you could prioritize any feature for the first version, what do you think it should be, aside from the main ones for selling and what is being proposed? **Purpouse**: A feedback to take in account the preferences of the user.
 
 
+
 3. Campus Interactive Map Application:
 *Hypothesis: *
 *Introduction:*
