@@ -244,26 +244,38 @@ Purpose: Allow the interviewee to provide additional relevant insights
 
 # Interview Audio's
 
+## Summary Audio
+
 ## Clothes in Bogotá (Reuse)
 
 ### Interview by Natalia
 
-https://github.com/user-attachments/assets/01661a8c-6cd4-4301-983b-affb6ac0e4e3
+https://github.com/user-attachments/assets/cf031cda-3e54-4738-9b44-6a6f16c2132b
 
 ### Interview by Isabella
+
+https://github.com/user-attachments/assets/c49e4a86-fb53-466a-8527-f6ea1c7e348a
 
 ## University Marketplace/Bartering App
 
 ### Interview By Santiago
 
+https://github.com/user-attachments/assets/764f773e-48a2-400b-8d0e-87dfc3ca53fa
+
 ### Interview By Pablo Méndez
+
+https://github.com/user-attachments/assets/0f047320-ed42-43fa-9950-bbb7e13eddab
 
 ## Campus Interactive Map Application
 
 ### Interview by Nicolas
 
+https://github.com/user-attachments/assets/9c42fb72-f857-473e-98bf-0e138d3daf4d
+
 ## Finance App
 
 ### Interview by David
+
+https://github.com/user-attachments/assets/f6437f04-ed85-4011-bb54-823239386a5a
 
 
