@@ -31,8 +31,8 @@ Purpose:
 **Introduction**: Hi, my name is Pablo, its a pleasure. Whats your name?
 **Questions and purpouse**
 1. Are you a student from the University, aren't you? **Purpouse**: To validate is a student from Uniandes
-2. Are you an undergraduate or graduate student? **Purpouse**: Segment and contextualize their academic background
-3. hat do you think about the idea of a marketplace for the university, a place where you can sell things, trade, or even promote entrepreneurial projects and offer services? **Purpouse**: Gauge interest and perceived value of the marketplace
+2. Are you an undergraduate or graduate student? **Purpouse**: create a friendly space to know each other with the interviewed and also segment and contextualize their academic background
+3. What do you think about the idea of a marketplace for the university, a place where you can sell things, trade, or even promote entrepreneurial projects and offer services? **Purpouse**: Gauge interest and perceived value of the marketplace
 4. What do you think could be a way to promote student entrepreneurial projects, or what is missing for that to happen? **Purpouse**: Identify barriers and opportunities for student entrepreneurship
 5. What features would be key for you in a trade app? **Purpouse**: Prioritize functionality based on user needs
 6. How often do you use those pages or look at them to search for something? (Facebook Groups, Instagram accounts) **Purpouse**: To validate the idea or hypothesis that an app would be better than the other options
