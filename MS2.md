@@ -25,10 +25,21 @@ Purpose:
 6. Is there anything else you’d like to share about your thoughts on sustainable fashion or how we can encourage more people to participate?
 Purpose:
 
-2. University Marketplace/Bartering App:
-*Hypothesis: *
-*Introduction:*
-*Questions*
+2.1 (Santiago) University Marketplace/Bartering App:
+**Hypothesis:** A university-specific marketplace would better support student entrepreneurship compared to existing platforms by providing a dedicated, organized space for students to promote their projects, products, and services, addressing the lack of visibility and technological support currently available.
+
+**Introduction**: Hi, my name is Pablo, its a pleasure. Whats your name?
+**Questions and purpouse**
+1. Are you a student from the University, aren't you? **Purpouse**: To validate is a student from Uniandes
+2. Are you an undergraduate or graduate student? **Purpouse**: Segment and contextualize their academic background
+3. hat do you think about the idea of a marketplace for the university, a place where you can sell things, trade, or even promote entrepreneurial projects and offer services? **Purpouse**: Gauge interest and perceived value of the marketplace
+4. What do you think could be a way to promote student entrepreneurial projects, or what is missing for that to happen? **Purpouse**: Identify barriers and opportunities for student entrepreneurship
+5. What features would be key for you in a trade app? **Purpouse**: Prioritize functionality based on user needs
+6. How often do you use those pages or look at them to search for something? (Facebook Groups, Instagram accounts) **Purpouse**: To validate the idea or hypothesis that an app would be better than the other options
+7. Why would you use an app like this instead of those groups or pages? (Facebook Groups, Instagram accounts) **Purpouse**: Identify the issues and gaps users have with current alternatives
+8. If you could prioritize any feature for the first version, what do you think it should be, aside from the main ones for selling and what is being proposed? **Purpouse**: A feedback to take in account the preferences of the user.
+
+
 3. Campus Interactive Map Application:
 *Hypothesis: *
 *Introduction:*
