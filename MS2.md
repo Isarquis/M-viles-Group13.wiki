@@ -239,3 +239,14 @@ Purpose: Determine the interest in financial education within the app.
 Is there anything else you would like to share about how you manage your money or how we could make financial management easier for students?
 
 Purpose: Allow the interviewee to provide additional relevant insights
+
+
+# Interview Audio's
+
+## Clothes in Bogotá (Reuse)
+
+### Interview by Natalia
+
+https://github.com/user-attachments/assets/01661a8c-6cd4-4301-983b-affb6ac0e4e3
+
+
