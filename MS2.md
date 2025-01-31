@@ -112,14 +112,45 @@ New students face difficulties in navigating the campus, finding essential servi
 
 ---
 
-## Finance App
-
-### Hypothesis:
+Finance App
+Hypothesis
 Young adults, particularly students, struggle with managing their finances effectively due to a lack of financial education and budgeting tools.
 
-### Introduction:
-(TBD)
+Introduction
+Thank you for taking the time for this interview. My name is David Zamora, and we are conducting research on how students manage their finances and what tools could help them improve their financial management. We want to understand your experience and needs to design a potential solution in the form of an application.
 
-### Questions:
-(TBD)
+Would it be okay if we record this interview to analyze your responses better?
 
+Interview Questions
+Current Financial Habits
+How do you currently manage your money?
+
+Purpose: Identify financial habits and whether students track their income and expenses.
+How do you decide how much to spend on different categories such as food, transportation, or entertainment?
+
+Purpose: Understand if they follow a budget or make spontaneous decisions.
+Do you usually save money? If so, how do you do it and how often?
+
+Purpose: Assess the importance of savings in their financial life.
+Do you have any debts, such as student loans or credit cards? If so, how do you manage them?
+
+Purpose: Understand students' experience with debt and their approach to repayment.
+What are the biggest challenges you face when managing your money?
+
+Purpose: Identify major financial difficulties that an app could help address.
+Usage of Financial Tools
+Do you use any tools or apps to manage your finances? Why or why not?
+
+Purpose: Learn if they already use existing tools and what they like or dislike about them.
+If there were an app to help you improve your money management, what features would you like it to have?
+
+Purpose: Gather ideas from users on desired functionalities.
+Would you find notifications or reminders about your expenses, savings, or debts helpful?
+
+Purpose: Assess whether these features would be useful or intrusive.
+Would you be interested in having educational content about personal finance within the app? What format would you prefer (articles, videos, interactive courses, etc.)?
+
+Purpose: Determine the interest in financial education within the app.
+Is there anything else you would like to share about how you manage your money or how we could make financial management easier for students?
+
+Purpose: Allow the interviewee to provide additional relevant insights
