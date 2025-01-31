@@ -127,7 +127,6 @@ Hello, my name is Nicolas, and I appreciate you taking the time for this intervi
    *Purpose:* Identify user priorities for app functionalities.  
 
 5. **Would you prefer a simple app that just shows buildings and routes or one that includes recommendations**  
-   *(e.g., best study areas, busiest dining spots, shortcut routes)?*  
    *Purpose:* Understand preference for basic vs. enhanced functionality.  
 
 6. **What would make an app like this more engaging or useful for you on a daily basis?**  
