@@ -280,11 +280,6 @@ https://github.com/user-attachments/assets/764f773e-48a2-400b-8d0e-87dfc3ca53fa
 |    3  |   Students want price flexibility but struggle to set fair values.   |    Sellers manually adjust prices or reject offers, leading to stalled negotiations.  |   No algorithmic guidance exists to suggest market-aligned prices based on demand and listing duration.   |    Sofía, unsure if her textbook’s price is too high for buyers.  |    
 |    4  |  Students receive irrelevant listings (e.g., lab gear for non-science majors).    |   They see posts unrelated to their academic needs, leading to frustration.   |   Platforms don’t segment users by profiles (e.g., major, interests).   |    Sofía, annoyed by lab equipment ads despite studying Industrial Engineering.  |    
 
-## Journey Map
-
-![Journey Map Marketplace](https://github.com/ppenaranda/personal-attachment/blob/main/Captura%20de%20pantalla%202025-01-31%20223810.png)
--- 
-
 ### Interview By Pablo Méndez
 
 https://github.com/user-attachments/assets/0f047320-ed42-43fa-9950-bbb7e13eddab
@@ -330,6 +325,10 @@ https://github.com/user-attachments/assets/f6437f04-ed85-4011-bb54-823239386a5a
 
 
 # Journey Maps
+### Marketplace Journey Map
+![Journey Map Marketplace](https://github.com/ppenaranda/personal-attachment/blob/main/Captura%20de%20pantalla%202025-01-31%20223810.png)
+---
+
 
 # Brainstorming Process
 
