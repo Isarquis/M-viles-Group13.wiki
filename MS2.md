@@ -212,8 +212,6 @@ Would it be okay if we record this interview to analyze your responses better?
 
 ###  Interview Questions
 
-
-
 How do you currently manage your money?
 
 Purpose: Identify financial habits and whether students track their income and expenses.
@@ -229,8 +227,6 @@ Purpose: Understand students' experience with debt and their approach to repayme
 What are the biggest challenges you face when managing your money?
 
 Purpose: Identify major financial difficulties that an app could help address.
-
-
 
 Do you use any tools or apps to manage your finances? Why or why not?
 
@@ -253,11 +249,21 @@ Purpose: Allow the interviewee to provide additional relevant insights
 
 ## Summary Audio
 
+https://github.com/user-attachments/assets/c9a0b13d-9ab5-4933-a27d-177688411749
+
 ## Clothes in Bogotá (Reuse)
 
 ### Interview by Natalia
 
 https://github.com/user-attachments/assets/cf031cda-3e54-4738-9b44-6a6f16c2132b
+
+### 4 Insights 
+| **Insight** | **What?** | **How?** | **Why?** | **Who?** |
+|-------------|-----------|----------|----------|----------|
+| **1** | The person doesn’t know much about options for donating or reusing clothing in Bogotá. They usually donate in Santa Marta but are unaware of local charities or organizations promoting sustainable fashion. | They appear uncertain and disconnected from local donation systems, relying on past habits rather than exploring new options in Bogotá. | This could be due to a lack of visible information about donation or reuse options in Bogotá, combined with the convenience of established habits formed in Santa Marta. | A young adult who values helping others but feels discouraged by the lack of accessible and clear donation platforms in Bogotá. |
+| **2** | When deciding to get rid of clothes, they sort through them and separate items they no longer use to donate to organizations like the church or Cruz Roja. | They follow a structured approach, showing they are organized and intentional in their efforts to donate, ensuring the clothes can be reused by others. | This action is motivated by a desire to give the clothes a second life and help others in need. | Someone with a strong sense of social responsibility and care for sustainability but limited by the availability of donation options nearby. |
+| **3** | They feel motivated to donate because it feels good to help others, but they sometimes feel discouraged when they don’t know where to donate. | This emotional mix of motivation and frustration shows that their willingness to donate is hindered by a lack of clear donation infrastructure or information. | The lack of visible, well-promoted donation centers or campaigns creates a barrier, despite their good intentions. | A motivated donor who requires more accessible and visible opportunities to act on their intentions. |
+| **4** | They believe that people don’t donate more often because they don’t know where to donate, are uncomfortable with second-hand clothes, or don’t understand the impact of fast fashion. | They express empathy and insight into the broader challenges of clothing donation, highlighting social perceptions and lack of awareness as key barriers. | This is rooted in a cultural stigma around second-hand clothing and the absence of education about sustainable fashion practices. | Someone aware of the systemic issues surrounding clothing reuse, emphasizing the importance of raising awareness and education. |
 
 ### Interview by Isabella
 
@@ -284,9 +290,6 @@ https://github.com/user-attachments/assets/9c42fb72-f857-473e-98bf-0e138d3daf4d
 ### Interview by David
 
 https://github.com/user-attachments/assets/f6437f04-ed85-4011-bb54-823239386a5a
-
-
-# Insights
 
 # Journey Maps
 
