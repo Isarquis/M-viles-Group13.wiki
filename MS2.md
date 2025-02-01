@@ -265,10 +265,10 @@ https://github.com/user-attachments/assets/c49e4a86-fb53-466a-8527-f6ea1c7e348a
 ### 4 Insights 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|----------|----------|----------|
-|    1  |  Organizing old clothes to donate to children with cancer.   | She contacts her sister-in-law. She seems calm and takes the time to do it, it is an easy process.   |   She feels good when helping children.   |   A young woman with a sister-in-law that volunteers in a child with cancer charity.  |     
+|    1  |  The user is organizing old clothes to donate to children with cancer.   | She contacts her sister-in-law. She seems calm and takes the time to do it, it is an easy process.   |   She feels good when helping children.   |   A young woman with a sister-in-law that volunteers in a child with cancer charity.  |     
 |    2  |   The volunteers at the charity are promoting it with their relatives and friends via social media- | She is worried about not getting enough support to give remarkable experiences to the kids because people usually help once and then stop.  |Clothes are too expensive to buy. The charity is not known around. People don’t know clothes are as useful as money.   |  A young woman that works with children with cancer charity.   |     
 |    3  |  People throw away the clothes they don’t need. | She is exhausted from cleaning her closet; she does not have the time nor the energy to reutilize the clothes; she looks desperate.   |  Recycling takes too much time, but, as a college student, she doesn’t have time. She wants to end as fast as possible and not let old clothes accumulate.   |   Mariana, an 18-year-old student with no free time trying to get rid of her old clothes.  |    
-|    4  |  She is categorizing old clothes into warm and cold climate.  |   She is used to the process. She feels useful to society.  |  She feels safe and has certainty that she is helping someone. She is aware of the situation in her grandmother’s town.   |    A young woman that that cleans her closet every 6 months and has a grandmother that helps in her town. |   
+|    4  |  The user is categorizing old clothes into warm and cold climate.  |   She is used to the process. She feels useful to society.  |  She feels safe and has certainty that she is helping someone. She is aware of the situation in her grandmother’s town.   |    A young woman that that cleans her closet every 6 months and has a grandmother that helps in her town. |   
 
 ## University Marketplace/Bartering App
 
