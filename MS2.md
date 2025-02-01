@@ -96,13 +96,7 @@ Hi, my name is Pablo, it's a pleasure. What's your name?
    *Purpose:* Identify gaps in current solutions.
 8. **If you could prioritize one feature for the first version, what should it be?**  
    *Purpose:* Gather user preferences for MVP features.
-
-| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
-|---------------|-----------|----------|----------|----------|
-|    1  |   Students use Instagram/Facebook for informal sales but struggle with disorganized listings.   |   They scroll through cluttered feeds, waste time searching for relevant posts, and deal with outdated listings.   |   No centralized platform exists for university-specific transactions, leading to inefficiency and frustration.   |   Sofía, an Industrial Engineering student trying to sell a textbook.   |     
-|    2  |   Students fear scams during transactions and lack trust in sellers/buyers.   |   They hesitate to meet strangers off-campus and worry about product authenticity.   |   Current platforms lack accountability (e.g., anonymous users, no ratings or dispute resolution).   |   A buyer negotiating with Sofía for her textbook, suspicious of unverified profiles.   |     
-|    3  |   Students want price flexibility but struggle to set fair values.   |    Sellers manually adjust prices or reject offers, leading to stalled negotiations.  |   No algorithmic guidance exists to suggest market-aligned prices based on demand and listing duration.   |    Sofía, unsure if her textbook’s price is too high for buyers.  |    
-|    4  |  Students receive irrelevant listings (e.g., lab gear for non-science majors).    |   They see posts unrelated to their academic needs, leading to frustration.   |   Platforms don’t segment users by profiles (e.g., major, interests).   |    Sofía, annoyed by lab equipment ads despite studying Industrial Engineering.  |      
+ 
 ---
 ## University Marketplace/Bartering App
 
@@ -258,7 +252,7 @@ https://github.com/user-attachments/assets/4345dc7d-6846-499a-8d9f-024ee715a246
 https://github.com/user-attachments/assets/cf031cda-3e54-4738-9b44-6a6f16c2132b
 
 ### 4 Insights 
-| **Insight** | **What?** | **How?** | **Why?** | **Who?** |
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |-------------|-----------|----------|----------|----------|
 | **1** | The person doesn’t know much about options for donating or reusing clothing in Bogotá. They usually donate in Santa Marta but are unaware of local charities or organizations promoting sustainable fashion. | They appear uncertain and disconnected from local donation systems, relying on past habits rather than exploring new options in Bogotá. | This could be due to a lack of visible information about donation or reuse options in Bogotá, combined with the convenience of established habits formed in Santa Marta. | A young adult who values helping others but feels discouraged by the lack of accessible and clear donation platforms in Bogotá. |
 | **2** | When deciding to get rid of clothes, they sort through them and separate items they no longer use to donate to organizations like the church or Cruz Roja. | They follow a structured approach, showing they are organized and intentional in their efforts to donate, ensuring the clothes can be reused by others. | This action is motivated by a desire to give the clothes a second life and help others in need. | Someone with a strong sense of social responsibility and care for sustainability but limited by the availability of donation options nearby. |
@@ -268,6 +262,8 @@ https://github.com/user-attachments/assets/cf031cda-3e54-4738-9b44-6a6f16c2132b
 ### Interview by Isabella
 
 https://github.com/user-attachments/assets/c49e4a86-fb53-466a-8527-f6ea1c7e348a
+### 4 Insights 
+
 
 ## University Marketplace/Bartering App
 
@@ -275,9 +271,19 @@ https://github.com/user-attachments/assets/c49e4a86-fb53-466a-8527-f6ea1c7e348a
 
 https://github.com/user-attachments/assets/764f773e-48a2-400b-8d0e-87dfc3ca53fa
 
+### 4 Insights 
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|----------|----------|----------|
+|    1  |   Students use Instagram/Facebook for informal sales but struggle with disorganized listings.   |   They scroll through cluttered feeds, waste time searching for relevant posts, and deal with outdated listings.   |   No centralized platform exists for university-specific transactions, leading to inefficiency and frustration.   |   Sofía, an Industrial Engineering student trying to sell a textbook.   |     
+|    2  |   Students fear scams during transactions and lack trust in sellers/buyers.   |   They hesitate to meet strangers off-campus and worry about product authenticity.   |   Current platforms lack accountability (e.g., anonymous users, no ratings or dispute resolution).   |   A buyer negotiating with Sofía for her textbook, suspicious of unverified profiles.   |     
+|    3  |   Students want price flexibility but struggle to set fair values.   |    Sellers manually adjust prices or reject offers, leading to stalled negotiations.  |   No algorithmic guidance exists to suggest market-aligned prices based on demand and listing duration.   |    Sofía, unsure if her textbook’s price is too high for buyers.  |    
+|    4  |  Students receive irrelevant listings (e.g., lab gear for non-science majors).    |   They see posts unrelated to their academic needs, leading to frustration.   |   Platforms don’t segment users by profiles (e.g., major, interests).   |    Sofía, annoyed by lab equipment ads despite studying Industrial Engineering.  |     
+
 ### Interview By Pablo Méndez
 
 https://github.com/user-attachments/assets/0f047320-ed42-43fa-9950-bbb7e13eddab
+### 4 Insights 
 
 ## Campus Interactive Map Application
 
@@ -285,11 +291,15 @@ https://github.com/user-attachments/assets/0f047320-ed42-43fa-9950-bbb7e13eddab
 
 https://github.com/user-attachments/assets/9c42fb72-f857-473e-98bf-0e138d3daf4d
 
+### 4 Insights 
+
 ## Finance App
 
 ### Interview by David
 
 https://github.com/user-attachments/assets/f6437f04-ed85-4011-bb54-823239386a5a
+
+### 4 Insights 
 
 # Journey Maps
 
