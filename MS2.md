@@ -335,7 +335,7 @@ https://github.com/user-attachments/assets/f6437f04-ed85-4011-bb54-823239386a5a
 ---
 
 ### Clothes in Bogotá (Reuse)
-![image](https://github.com/user-attachments/assets/4d98d63c-12f1-4357-a223-5173c150efcc)
+![image](https://github.com/user-attachments/assets/21e0ce43-5fc3-46f6-bedb-f953c21eaded)
 ---
 
 # Brainstorming Process
