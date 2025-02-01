@@ -334,6 +334,9 @@ https://github.com/user-attachments/assets/f6437f04-ed85-4011-bb54-823239386a5a
 ![Journey Map Marketplace](https://github.com/ppenaranda/personal-attachment/blob/main/Captura%20de%20pantalla%202025-01-31%20223810.png)
 ---
 
+### Clothes in Bogotá (Reuse)
+![image](https://github.com/user-attachments/assets/4d98d63c-12f1-4357-a223-5173c150efcc)
+---
 
 # Brainstorming Process
 
