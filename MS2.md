@@ -264,12 +264,11 @@ https://github.com/user-attachments/assets/cf031cda-3e54-4738-9b44-6a6f16c2132b
 https://github.com/user-attachments/assets/c49e4a86-fb53-466a-8527-f6ea1c7e348a
 ### 4 Insights 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
-|-------------|-----------|----------|----------|----------|
-| **1** | The person doesn’t know much about options for donating or reusing clothing in Bogotá. They usually donate in Santa Marta but are unaware of local charities or organizations promoting sustainable fashion. | They appear uncertain and disconnected from local donation systems, relying on past habits rather than exploring new options in Bogotá. | This could be due to a lack of visible information about donation or reuse options in Bogotá, combined with the convenience of established habits formed in Santa Marta. | A young adult who values helping others but feels discouraged by the lack of accessible and clear donation platforms in Bogotá. |
-| **2** | When deciding to get rid of clothes, they sort through them and separate items they no longer use to donate to organizations like the church or Cruz Roja. | They follow a structured approach, showing they are organized and intentional in their efforts to donate, ensuring the clothes can be reused by others. | This action is motivated by a desire to give the clothes a second life and help others in need. | Someone with a strong sense of social responsibility and care for sustainability but limited by the availability of donation options nearby. |
-| **3** | They feel motivated to donate because it feels good to help others, but they sometimes feel discouraged when they don’t know where to donate. | This emotional mix of motivation and frustration shows that their willingness to donate is hindered by a lack of clear donation infrastructure or information. | The lack of visible, well-promoted donation centers or campaigns creates a barrier, despite their good intentions. | A motivated donor who requires more accessible and visible opportunities to act on their intentions. |
-| **4** | They believe that people don’t donate more often because they don’t know where to donate, are uncomfortable with second-hand clothes, or don’t understand the impact of fast fashion. | They express empathy and insight into the broader challenges of clothing donation, highlighting social perceptions and lack of awareness as key barriers. | This is rooted in a cultural stigma around second-hand clothing and the absence of education about sustainable fashion practices. | Someone aware of the systemic issues surrounding clothing reuse, emphasizing the importance of raising awareness and education. |
-
+|---------------|-----------|----------|----------|----------|
+|    1  |     |    |     |    |     
+|    2  |    |   |   |     |     
+|    3  |   |    |   |     |    
+|    4  |    |     |     |     |   
 
 ## University Marketplace/Bartering App
 
@@ -281,10 +280,10 @@ https://github.com/user-attachments/assets/764f773e-48a2-400b-8d0e-87dfc3ca53fa
 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|----------|----------|----------|
-|    1  |     |    |     |    |     
-|    2  |    |   |   |     |     
-|    3  |   |    |   |     |    
-|    4  |    |     |     |     |    
+|    1  |   Students use Instagram/Facebook for informal sales but struggle with disorganized listings.  |  They scroll through cluttered feeds, waste time searching for relevant posts, and deal with outdated listings.  |  No centralized platform exists for university-specific transactions, leading to inefficiency and frustration.   |  Sofía, an Industrial Engineering student trying to sell a textbook.  |     
+|    2  |  Students fear scams during transactions and lack trust in sellers/buyers.  |  They hesitate to meet strangers off-campus and worry about product authenticity. |  Current platforms lack accountability (e.g., anonymous users, no ratings or dispute resolution). | A buyer negotiating with Sofía for her textbook, suspicious of unverified profiles.    |     
+|    3  |  Students want price flexibility but struggle to set fair values. |  Sellers manually adjust prices or reject offers, leading to stalled negotiations.  |  No algorithmic guidance exists to suggest market-aligned prices based on demand and listing duration. | Sofía, unsure if her textbook’s price is too high for buyers.    |    
+|    4  | Students receive irrelevant listings (e.g., lab gear for non-science majors).   |   They see posts unrelated to their academic needs, leading to frustration.  |   Platforms don’t segment users by profiles (e.g., major, interests).  |  Sofía, annoyed by lab equipment ads despite studying Industrial Engineering.   |    
 
 ### Interview By Pablo Méndez
 
