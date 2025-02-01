@@ -6,6 +6,7 @@ Welcome to the Group13 wiki!
 * Nicolas Riveros Velandia - 202123506
 * Isabella Sarquis Buitrago - 202221542
 * Pablo Méndez Morales - 202210379
+* Natalia Andrea Ricaurte Pacheco - 201914101
 
 # MicroSprints:
 * [MS2](https://github.com/Isarquis/M-viles-Group13/wiki/MS2)
