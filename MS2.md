@@ -283,8 +283,15 @@ https://github.com/user-attachments/assets/764f773e-48a2-400b-8d0e-87dfc3ca53fa
 ### Interview By Pablo Méndez
 
 https://github.com/user-attachments/assets/0f047320-ed42-43fa-9950-bbb7e13eddab
+
 ### 4 Insights 
 
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|----------|----------|----------|
+|1|A student is storing leftover materials that were used in a class.|The student keeps them around in case that they could be used again one day.|To minimize their losses; To not waste them.|A young student whose main concern is to have good grades.|
+|2|A student is in need of materials for a class.|She gathers information about the materials she is going to buy, she looks for them in different stores, she buys them potentially spending a lot of money.|Because it is the best way that she has to do things; She doesn’t have any friends who have had this class before.|A 20 year old girl. She is fulfilling her responsibilities, but at the same time doesn’t want to spend more money than the strictly necessary|
+|3|A student is constantly having to store different textbooks and materials.|He is annoyed at the space it takes; He doesn’t  want to store all of it; He wishes to get rid of some of it.|He has bought several guides and textbooks throughout his time in university.|He is a linguistic student in the 6th semester of his career.|
+|4|A student struggles to acquire the materials he needs for a class.|He cannot find the materials he requires, that or they are too expensive for him to be able to buy them.|Because he doesn’t have that much money and he also isn’t used to these types of activities.|He is a 1st semester student, he isn’t used to the city and this type of courses.|
 ## Campus Interactive Map Application
 
 ### Interview by Nicolas
