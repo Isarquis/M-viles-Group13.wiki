@@ -1,6 +1,6 @@
 Welcome to the Group13 wiki!
 
-# Equipo:
+# Team:
 
 * David Ernesto Zamora Cortes - 202113407
 * Nicolas Riveros Velandia - 202123506
