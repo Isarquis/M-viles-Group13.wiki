@@ -7,6 +7,7 @@ Welcome to the Group13 wiki!
 * Isabella Sarquis Buitrago - 202221542
 * Pablo Méndez Morales - 202210379
 * Natalia Andrea Ricaurte Pacheco - 201914101
+* Pablo R Santiago Peñaranda Urbina - 201922871
 
 # MicroSprints:
 * [MS2](https://github.com/Isarquis/M-viles-Group13/wiki/MS2)
