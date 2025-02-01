@@ -317,7 +317,10 @@ https://github.com/user-attachments/assets/f6437f04-ed85-4011-bb54-823239386a5a
 ### 4 Insights 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|----------|----------|----------|
-| 1 | IIt is hard for students to save money | They usualy get money from their parents each month.| They try to distribute the money in a way that at least covers each day of the month. | A first-semester student carrying heavy textbooks and looking stressed. |
+| 1 | It is hard for students to save money | They usually get money from their parents each month. | They try to distribute the money in a way that at least covers each day of the month. It is hard to track where they are spending the money. | A mechanical engineering student from National University of 8th semester |
+| 2 | There is a lack of interest in saving money | The lack of interest and the comfort zone restricts the student from trying to investigate which are the main money pits. | The constant flow of money from the parents and their protection creates a comfort zone. | A son of preoccupied parents, student of 8th semester |
+| 3 | It is difficult to track unnecessary expenses | The student knows they spend on things like parties and alcohol but struggles to control it. | There is no clear visibility of expenses, and money is received in Nequi and saved in Nu. | A mechanical engineering student who would like to save more but finds it challenging to manage expenses. |
+| 4 | There is no tool that integrates banking services for better financial control | The student would find it useful to have an app that connects to banking providers like Nequi and Nu. | A system that automatically categorizes expenses would help understand where the money goes. | A student looking for a better way to track spending and improve savings. |
 
 
 
