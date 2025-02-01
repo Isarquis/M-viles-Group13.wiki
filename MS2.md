@@ -315,6 +315,11 @@ https://github.com/user-attachments/assets/9c42fb72-f857-473e-98bf-0e138d3daf4d
 https://github.com/user-attachments/assets/f6437f04-ed85-4011-bb54-823239386a5a
 
 ### 4 Insights 
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|----------|----------|----------|
+| 1 | IIt is hard for students to save money | They usualy get money from their parents each month.| They try to distribute the money in a way that at least covers each day of the month. | A first-semester student carrying heavy textbooks and looking stressed. |
+
+
 
 # Journey Maps
 
