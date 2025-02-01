@@ -282,7 +282,7 @@ https://github.com/user-attachments/assets/764f773e-48a2-400b-8d0e-87dfc3ca53fa
 
 ## Journey Map
 
-![Journey Map Marketplace](https://github.com/ppenaranda/personal-attachment/blob/main/Captura%20de%20pantalla%202025-01-31%20222918.png)
+![Journey Map Marketplace](https://github.com/ppenaranda/personal-attachment/blob/main/Captura%20de%20pantalla%202025-01-31%20223810.png)
 -- 
 
 ### Interview By Pablo Méndez
