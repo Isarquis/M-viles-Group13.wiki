@@ -344,7 +344,7 @@ The brainstorming process was based on the previously selected situations from o
 
 To structure the brainstorming, we followed this process:
 
-**Individual Idea Generation: **Each team member wrote their ideas on post-it notes without discussing them with others. This initial phase aimed to encourage creativity without external influence, allowing for a wide variety of approaches to each problem.
+**Individual Idea Generation:** Each team member wrote their ideas on post-it notes without discussing them with others. This initial phase aimed to encourage creativity without external influence, allowing for a wide variety of approaches to each problem.
 
 ![2fase](https://github.com/user-attachments/assets/b200cc84-5725-4c24-85ab-751b0a8bf14b)
 
