@@ -96,6 +96,13 @@ Hi, my name is Pablo, it's a pleasure. What's your name?
    *Purpose:* Identify gaps in current solutions.
 8. **If you could prioritize one feature for the first version, what should it be?**  
    *Purpose:* Gather user preferences for MVP features.
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|----------|----------|----------|
+|    1  |   Students use Instagram/Facebook for informal sales but struggle with disorganized listings.   |   They scroll through cluttered feeds, waste time searching for relevant posts, and deal with outdated listings.   |   No centralized platform exists for university-specific transactions, leading to inefficiency and frustration.   |   Sofía, an Industrial Engineering student trying to sell a textbook.   |     
+|    2  |   Students fear scams during transactions and lack trust in sellers/buyers.   |   They hesitate to meet strangers off-campus and worry about product authenticity.   |   Current platforms lack accountability (e.g., anonymous users, no ratings or dispute resolution).   |   A buyer negotiating with Sofía for her textbook, suspicious of unverified profiles.   |     
+|    3  |   Students want price flexibility but struggle to set fair values.   |    Sellers manually adjust prices or reject offers, leading to stalled negotiations.  |   No algorithmic guidance exists to suggest market-aligned prices based on demand and listing duration.   |    Sofía, unsure if her textbook’s price is too high for buyers.  |    
+|    4  |  Students receive irrelevant listings (e.g., lab gear for non-science majors).    |   They see posts unrelated to their academic needs, leading to frustration.   |   Platforms don’t segment users by profiles (e.g., major, interests).   |    Sofía, annoyed by lab equipment ads despite studying Industrial Engineering.  |      
 ---
 ## University Marketplace/Bartering App
 
