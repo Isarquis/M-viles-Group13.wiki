@@ -353,3 +353,4 @@ To structure the brainstorming, we followed this process:
 ![2fase](https://github.com/user-attachments/assets/b200cc84-5725-4c24-85ab-751b0a8bf14b)
 
 # Prototype video
+https://youtu.be/9ret0uXtDb0
