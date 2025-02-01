@@ -249,7 +249,7 @@ Purpose: Allow the interviewee to provide additional relevant insights
 
 ## Summary Audio
 
-https://github.com/user-attachments/assets/c9a0b13d-9ab5-4933-a27d-177688411749
+https://github.com/user-attachments/assets/4345dc7d-6846-499a-8d9f-024ee715a246
 
 ## Clothes in Bogotá (Reuse)
 
