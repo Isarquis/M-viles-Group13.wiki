@@ -346,11 +346,11 @@ To structure the brainstorming, we followed this process:
 
 **Individual Idea Generation: **Each team member wrote their ideas on post-it notes without discussing them with others. This initial phase aimed to encourage creativity without external influence, allowing for a wide variety of approaches to each problem.
 
-![1fase](https://github.com/user-attachments/assets/6973fb7e-a94e-4e82-90d4-211fa2e350db)
+![2fase](https://github.com/user-attachments/assets/b200cc84-5725-4c24-85ab-751b0a8bf14b)
 
 **Selection and Filtering of Ideas:** Once all ideas were collected, we began narrowing them down. We analyzed which ideas were most aligned with the specific challenges of Marketplace and Clothing Donation, discarding those that did not fit the direction we wanted to pursue at this stage of the project.
 
-![2fase](https://github.com/user-attachments/assets/b200cc84-5725-4c24-85ab-751b0a8bf14b)
+![1fase](https://github.com/user-attachments/assets/6973fb7e-a94e-4e82-90d4-211fa2e350db)
 
 # Prototype video
 https://youtu.be/9ret0uXtDb0
