@@ -16,7 +16,7 @@
 
 ---
 ### Isabella Sarquis Buitrago
-![Empathy map Template_2025-02-05_05-46-18](https://github.com/user-attachments/assets/aa20e674-fdf5-436b-92f7-833b8677fcee)
+![Empathy map Template_2025-02-05_11-57-31](https://github.com/user-attachments/assets/7e5961b2-21c3-43e7-8bee-f64cc8b7586a)
 
 
 ---
