@@ -9,6 +9,8 @@
 
 ---
 ### David Zamora 
+ a biology student that lost his lab coat and is looking for another one.
+
 ![image](https://github.com/user-attachments/assets/fd615c53-c277-465e-ae82-8bd2610312b9)
 
 
