@@ -20,7 +20,10 @@
 
 
 ---
-### Student Name
+### Nicolas Riveros
+
+<img width="520" alt="image" src="https://github.com/user-attachments/assets/c5030cfc-16f8-452c-81ee-e41cb5880b44" />
+
 
 ---
 ### Student Name
