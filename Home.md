@@ -11,3 +11,4 @@ Welcome to the Group13 wiki!
 
 # MicroSprints:
 * [MS2](https://github.com/Isarquis/M-viles-Group13/wiki/MS2)
+* [MS3](https://github.com/Isarquis/M-viles-Group13/wiki/MS3)
