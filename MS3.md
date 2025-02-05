@@ -8,7 +8,9 @@
 ![image](https://github.com/user-attachments/assets/57676e50-ac08-486e-84fa-da9c2c90d860)
 
 ---
-### Student Name
+### David Zamora 
+![image](https://github.com/user-attachments/assets/fd615c53-c277-465e-ae82-8bd2610312b9)
+
 
 ---
 ### Student Name
