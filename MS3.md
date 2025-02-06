@@ -1,11 +1,14 @@
 # Empathy Maps
+
 ---
+
 <details>
   <summary> Pablo R Peñaranda </summary>
 
   ![Empathy Map - Pablo Santiago Peñaranda](https://github.com/ppenaranda/personal-attachment/blob/main/Empathy%20Map.png)
   
 </details>
+
 ---
 
 <details>
@@ -27,6 +30,7 @@
 </details>
 
 ---
+
 <details>
 
  <summary> Isabella Sarquis Buitrago </summary>
@@ -34,7 +38,9 @@
  ![Empathy map Template_2025-02-05_11-57-31](https://github.com/user-attachments/assets/7e5961b2-21c3-43e7-8bee-f64cc8b7586a)
 
 </details>
+
 ---
+
 <details>
 
   <summary> Nicolas Riveros </summary>
@@ -51,4 +57,5 @@
    ![Empathy map - Moviles_2025-02-05_11-52-22](https://github.com/user-attachments/assets/bdbb14ee-56db-437e-8fa4-85a83f725380)
 
 </details>
+
 ---
