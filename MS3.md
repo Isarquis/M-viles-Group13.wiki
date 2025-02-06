@@ -59,3 +59,10 @@
 </details>
 
 ---
+
+# Persona
+## Buyer
+
+## Seller
+
+## Entrepreneur
