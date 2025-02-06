@@ -1,39 +1,54 @@
 # Empathy Maps
 ---
-### Pablo R Peñaranda
-![Empathy Map - Pablo Santiago Peñaranda](https://github.com/ppenaranda/personal-attachment/blob/main/Empathy%20Map.png)
+<details>
+  <summary> Pablo R Peñaranda </summary>
 
+  ![Empathy Map - Pablo Santiago Peñaranda](https://github.com/ppenaranda/personal-attachment/blob/main/Empathy%20Map.png)
+  
+</details>
 ---
 
 <details>
   <summary>Natalia A. Ricaurte Pacheco</summary>
-
-  *Empathy Map*  
 
   ![image](https://github.com/user-attachments/assets/57676e50-ac08-486e-84fa-da9c2c90d860)
 
 </details>
 
 ---
-### David Zamora 
- a biology student that lost his lab coat and is looking for another one.
+<details>
+
+ <summary> David Zamora </summary>
+
+ User: a biology student that lost his lab coat and is looking for another one.
 
 ![image](https://github.com/user-attachments/assets/fd615c53-c277-465e-ae82-8bd2610312b9)
 
+</details>
 
 ---
-### Isabella Sarquis Buitrago
-![Empathy map Template_2025-02-05_11-57-31](https://github.com/user-attachments/assets/7e5961b2-21c3-43e7-8bee-f64cc8b7586a)
+<details>
 
+ <summary> Isabella Sarquis Buitrago </summary>
+ 
+ ![Empathy map Template_2025-02-05_11-57-31](https://github.com/user-attachments/assets/7e5961b2-21c3-43e7-8bee-f64cc8b7586a)
+
+</details>
+---
+<details>
+
+  <summary> Nicolas Riveros </summary>
+
+  <img width="520" alt="image" src="https://github.com/user-attachments/assets/c5030cfc-16f8-452c-81ee-e41cb5880b44" />
+
+</details>
 
 ---
-### Nicolas Riveros
+<details>
 
-<img width="520" alt="image" src="https://github.com/user-attachments/assets/c5030cfc-16f8-452c-81ee-e41cb5880b44" />
+   <summary> Pablo Méndez Morales </summary>
 
+   ![Empathy map - Moviles_2025-02-05_11-52-22](https://github.com/user-attachments/assets/bdbb14ee-56db-437e-8fa4-85a83f725380)
 
----
-### Pablo Méndez Morales
-![Empathy map - Moviles_2025-02-05_11-52-22](https://github.com/user-attachments/assets/bdbb14ee-56db-437e-8fa4-85a83f725380)
-
+</details>
 ---
