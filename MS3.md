@@ -7,8 +7,11 @@
 
 <details>
   <summary>Natalia A. Ricaurte Pacheco</summary>
+
   *Empathy Map*  
+
   ![image](https://github.com/user-attachments/assets/57676e50-ac08-486e-84fa-da9c2c90d860)
+
 </details>
 
 ---
