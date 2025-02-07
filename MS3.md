@@ -107,3 +107,5 @@ Key brainstorming techniques from class were applied throughout the process. Div
   ![Persona 2 drawio](https://github.com/user-attachments/assets/d5833574-526b-4924-b27e-0a23ef298b34)
 
 </details>
+
+# Description of the solutio
