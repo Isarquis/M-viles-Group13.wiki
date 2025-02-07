@@ -61,12 +61,23 @@
 ---
 
 # Persona
-## Buyer
-![image](https://github.com/user-attachments/assets/0e28c3a4-7e84-434a-bc81-67c049cd6268)
+<details>
+  <summary> Buyer </summary>
 
-## Seller
+  ![image](https://github.com/user-attachments/assets/0e28c3a4-7e84-434a-bc81-67c049cd6268)
 
-![PERSONA](https://github.com/user-attachments/assets/da510adc-a19c-4fe2-80fa-704791e2b126)
+</details>
 
-## Entrepreneur
-![Persona 2 drawio](https://github.com/user-attachments/assets/d5833574-526b-4924-b27e-0a23ef298b34)
+<details>
+  <summary> Seller </summary>
+
+  ![PERSONA](https://github.com/user-attachments/assets/da510adc-a19c-4fe2-80fa-704791e2b126)
+
+</details>
+
+<details>
+  <summary> Entrepreneur </summary>
+
+  ![Persona 2 drawio](https://github.com/user-attachments/assets/d5833574-526b-4924-b27e-0a23ef298b34)
+
+</details>
