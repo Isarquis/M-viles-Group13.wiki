@@ -20,9 +20,11 @@ After gathering the ideas, we grouped them into five categories based on functio
 The decision to focus on the university marketplace for the semester was the result of a structured and collaborative process that combined both divergence and convergence strategies, as taught in class.
 
 **Divergence Phase**
+
 The brainstorming process began with a divergence phase, where the team generated a broad set of ideas without any restrictions or judgment. This phase was guided by the principle of fostering creativity and inclusivity, ensuring that every team member's perspective was considered.
 
 **Convergence Phase**
+
 Once the ideas were generated, the team moved into the convergence phase to refine and prioritize them. Similar ideas were grouped into key themes such as core marketplace features, filters, etc. To ensure an objective selection, we evaluated each idea based on feasibility, impact, innovation, and scalability. Using a multi-voting system, team members rated the ideas, allowing us to identify the most relevant and achievable features. The university marketplace, integrating buying, renting, and entrepreneurial support, emerged as the most viable solution due to its practicality and direct benefit to students.
 
 
