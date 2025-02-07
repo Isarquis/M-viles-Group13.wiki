@@ -66,5 +66,7 @@
 
 ## Seller
 
+![PERSONA](https://github.com/user-attachments/assets/da510adc-a19c-4fe2-80fa-704791e2b126)
+
 ## Entrepreneur
 ![Persona 2 drawio](https://github.com/user-attachments/assets/d5833574-526b-4924-b27e-0a23ef298b34)
