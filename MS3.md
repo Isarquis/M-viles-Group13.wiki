@@ -62,6 +62,7 @@
 
 # Persona
 ## Buyer
+![image](https://github.com/user-attachments/assets/0e28c3a4-7e84-434a-bc81-67c049cd6268)
 
 ## Seller
 
