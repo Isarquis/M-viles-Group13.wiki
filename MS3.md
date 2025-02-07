@@ -3,12 +3,11 @@ The brainstorming process addressed the challenges students face within a univer
 
 ## **Wall of ideas:**
 
-We started by creating a collaborative wall where all the team members could freely share their ideas. The main goal was to explore solutions for a university-focused marketplace that could simplify transactions and support students' needs.
+We started by creating a collaborative wall where all team members could freely share their ideas, encouraging creativity and ensuring diverse perspectives. This step fostered a sense of ownership and allowed us to consider a broad range of potential solutions. The main goal of this activity was to explore functionalities and features that could make the university marketplace effective, user-friendly, and innovative.
+
+Each team member independently added sticky notes to the wall, brainstorming ideas related to how the marketplace could work and what features it could include.
 
 ![image](https://github.com/user-attachments/assets/57fdf1be-37b1-4319-8884-159fa85c8e37)
-
-
-Each team member independently added sticky notes to the wall, brainstorming ideas related to how the marketplace could work and the features it could include.
 
 ## **Idea Categories:**
 
@@ -18,10 +17,13 @@ After gathering the ideas, we grouped them into five categories based on functio
 
 # Decision process
 
-Key brainstorming techniques from class were applied throughout the process. Divergence thinking encouraged a wide range of creative ideas, while convergence thinking refined and prioritized the most impactful ones. The “Yes...and” exercise fostered collaboration by expanding on initial ideas
+The decision to focus on the university marketplace for the semester was the result of a structured and collaborative process that combined both divergence and convergence strategies, as taught in class.
 
+**Divergence Phase**
+The brainstorming process began with a divergence phase, where the team generated a broad set of ideas without any restrictions or judgment. This phase was guided by the principle of fostering creativity and inclusivity, ensuring that every team member's perspective was considered.
 
-
+**Convergence Phase**
+Once the ideas were generated, the team moved into the convergence phase to refine and prioritize them. Similar ideas were grouped into key themes such as core marketplace features, filters, etc. To ensure an objective selection, we evaluated each idea based on feasibility, impact, innovation, and scalability. Using a multi-voting system, team members rated the ideas, allowing us to identify the most relevant and achievable features. The university marketplace, integrating buying, renting, and entrepreneurial support, emerged as the most viable solution due to its practicality and direct benefit to students.
 
 
 # Empathy Maps
