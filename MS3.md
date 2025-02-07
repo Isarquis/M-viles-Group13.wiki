@@ -108,4 +108,4 @@ Key brainstorming techniques from class were applied throughout the process. Div
 
 </details>
 
-# Description of the solutio
+# Description of the solution
