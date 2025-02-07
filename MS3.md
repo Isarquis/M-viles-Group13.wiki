@@ -1,3 +1,29 @@
+# Brainstorming process
+The brainstorming process addressed the challenges students face within a university marketplace, such as buying, renting, and promoting academic materials and services. Our goal was to create a platform that simplifies these transactions and supports the needs of the student community.
+
+## **Wall of ideas:**
+
+We started by creating a collaborative wall where all the team members could freely share their ideas. The main goal was to explore solutions for a university-focused marketplace that could simplify transactions and support students' needs.
+
+![image](https://github.com/user-attachments/assets/57fdf1be-37b1-4319-8884-159fa85c8e37)
+
+
+Each team member independently added sticky notes to the wall, brainstorming ideas related to how the marketplace could work and the features it could include.
+
+## **Idea Categories:**
+
+After gathering the ideas, we grouped them into five categories based on functionality:
+
+![image](https://github.com/user-attachments/assets/8cf674af-173b-4001-83a6-d69bab5b0e59)
+
+# Decision process
+
+Key brainstorming techniques from class were applied throughout the process. Divergence thinking encouraged a wide range of creative ideas, while convergence thinking refined and prioritized the most impactful ones. The “Yes...and” exercise fostered collaboration by expanding on initial ideas
+
+
+
+
+
 # Empathy Maps
 
 ---
