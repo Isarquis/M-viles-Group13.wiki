@@ -64,8 +64,7 @@
 <details>
   <summary> Buyer </summary>
 
-  ![image](https://github.com/user-attachments/assets/0e28c3a4-7e84-434a-bc81-67c049cd6268)
-![image](https://github.com/user-attachments/assets/3d1d1f0e-9874-4017-aef8-2cae163c99cd)
+![image](https://github.com/user-attachments/assets/2c1013b9-3cfd-4f0f-9c0a-31fda47cbf59)
 
 </details>
 
