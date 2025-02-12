@@ -23,7 +23,7 @@ SOLUTIONS: A university marketplace app that allows students to rent and buy aca
 ---
 PAS 2
 
-PROBLEM: "He has a bunch of old textbooks and lab equipment taking up space, but selling them is a hassle. He posts in Facebook groups, but people either ghost him or try to negotiate ridiculous prices. He just wants a simple way to sell his stuff without all the back-and-forth."
+PROBLEM: "He has a bunch of old textbooks and lab equipment taking up space, but selling them is a hassle. He posts in Facebook groups, but people either ghost him or try to negotiate ridiculous prices."
 
 ALTERNATIVES: "He posts in multiple Facebook and WhatsApp groups, and tries to sell to more students."
 
