@@ -10,6 +10,23 @@ We propose a university marketplace app that centralizes the buying, selling, an
 
 # Problems-Alternative-Solutions(PAS)
 
+Natalia A. Ricaurte Pacheco
+
+PAS 1 
+
+PROBLEM: "She needs a lab coat for a class, but finding one to rent is a nightmare. She spends hours checking WhatsApp groups and asking classmates, but either no one responds, or the options are too far away. It’s frustrating, and she ends up buying a new one, even though she’ll only use it for a few weeks."
+
+ALTERNATIVES: "She asks classmates if they have extra materials or checks if different communication sites like WhatsApp and Facebook groups to see if they have what she's looking for."
+
+SOLUTIONS: A university marketplace app that allows students to rent and buy academic materials easily. The app includes filters by location and course, verified listings, and a messaging system to quickly connect with owners.
+
+PROBLEM: "He has a bunch of old textbooks and lab equipment taking up space, but selling them is a hassle. He posts in Facebook groups, but people either ghost him or try to negotiate ridiculous prices. He just wants a simple way to sell his stuff without all the back-and-forth."
+
+ALTERNATIVES: "He posts in multiple Facebook and WhatsApp groups, and tries to sell to more students."
+
+SOLUTIONS: A dedicated university marketplace where students can list, buy, and sell academic materials easily. The app includes price suggestions, buyer/seller ratings, and a direct messaging system to speed up transactions.
+
+
 # Context  Canvas
 
 # Business question
