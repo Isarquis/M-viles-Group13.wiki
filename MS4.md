@@ -66,23 +66,24 @@ ALTERNATIVES: "She promotes her products by posting regularly on social media th
 
 SOLUTIONS: A marketplace app where businesses can be promoted effectively. Users can find specific businesses by searching with keywords, and an exclusive business search engine makes it easier for entrepreneurs to grow and reach new customers.
 
+Pablo Méndez Morales
 ---
 PAS 7
 
-PROBLEM: 
+PROBLEM: "She is an entrepeneur who wants to incur in the selling academic materials market. She already has managed to aquire diferent deals with distributors, but is having issues promoting her enterprise to students."
 
-ALTERNATIVES: 
+ALTERNATIVES: "She has used an Instagram page to promote her business but with mixed results. Lately she has resorted to the "voz a voz" adn phisical flyers."
 
-SOLUTIONS: 
+SOLUTIONS: The application we are developing can promote different businesses depending on what products they are selling. Is an oportunity for new and upcoming business to be known by new students.
 
 ---
 PAS 8
 
-PROBLEM: 
+PROBLEM: "His classes require him to buy different materials, in his search he has found several diferent potencial stores but he doesn't know how to compare between them. Talking with his classmates only gets him so far, he sometimes has to take the risk of buying from a store and hope for the best."
 
-ALTERNATIVES: 
+ALTERNATIVES: "Besides talking with his fellow classmates, he looks for reviews for the stores(which may or may not exist) and sometimes buying small materials as a 'test'. He finds it cumbersome and annoying."
 
-SOLUTIONS: 
+SOLUTIONS: The Market place app centralizes the reviews for a store or provider. This allows interested students take an informed choice.
 
 ---
 PAS 9
