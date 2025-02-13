@@ -32,20 +32,20 @@ SOLUTIONS: A dedicated university marketplace where students can list, buy, and 
 ---
 PAS 3
 
-PROBLEM: 
+PROBLEM: "She needs tutoring for a challenging course but struggles to find a reliable tutor. She asks around in class and checks social media groups, but the tutors are either unavailable, too expensive, or unqualified. This leaves her feeling stressed and unsure about her academic performance."
 
-ALTERNATIVES: 
+ALTERNATIVES: "She asks classmates for recommendations, searches for tutors on social media platforms, or tries to find free online resources, which may not be tailored to her specific needs."
 
-SOLUTIONS: 
+SOLUTIONS: A university marketplace app that gives the oportunity to students to provide their services. The app includes profiles with qualifications, reviews, and pricing. This ensures students can find affordable, reliable, and qualified services for their needs.
 
 ---
 PAS 4
 
-PROBLEM: 
+PROBLEM: "He wants to rent a graphing calculator for a semester but doesn’t want to buy one. He checks with friends and posts in WhatsApp groups, but no one has one available. He ends up borrowing one from a classmate, but it’s inconvenient and unreliable."
 
-ALTERNATIVES: 
+ALTERNATIVES: "He asks friends or classmates if they have a spare calculator, posts in WhatsApp or Facebook groups, or considers buying a new one despite the high cost."
 
-SOLUTIONS: 
+SOLUTIONS: A university marketplace app that allows students to rent academic tools like calculators, lab equipment, or other materials. The app includes a rental system with clear terms, availability filters, and a secure payment process, making it easy for students to find and rent what they need for a specific period.
 
 ---
 PAS 5
