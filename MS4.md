@@ -47,7 +47,7 @@ ALTERNATIVES: "He asks friends or classmates if they have a spare calculator, po
 
 SOLUTIONS: A university marketplace app that allows students to rent academic tools like calculators, lab equipment, or other materials. The app includes a rental system with clear terms, availability filters, and a secure payment process, making it easy for students to find and rent what they need for a specific period.
 
-sabella Sarquis Buitrago
+Isabella Sarquis Buitrago
 ---
 PAS 5
 
@@ -60,11 +60,11 @@ SOLUTIONS: A marketplace application where customers can communicate directly wi
 ---
 PAS 6
 
-PROBLEM: 
+PROBLEM: "The physical spot she used to promote her business now has new regulations, making it harder for her to attract new customers through traditional methods."
 
-ALTERNATIVES: 
+ALTERNATIVES: "She promotes her products by posting regularly on social media through posts, stories, and videos. She does this daily or at least three times a week. However, this process is exhausting because if she stops posting the algorithm won't recommend her profile, making it even harder to gain new customers."
 
-SOLUTIONS: 
+SOLUTIONS: A marketplace app where businesses can be promoted effectively. Users can find specific businesses by searching with keywords, and an exclusive business search engine makes it easier for entrepreneurs to grow and reach new customers.
 
 ---
 PAS 7
