@@ -135,6 +135,7 @@ Amount of Questions:
 # Business question
 
 ## Type 1
+* Is the average time for the query of a material below 100ms?
 
 ## Type 2
 
