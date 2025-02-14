@@ -154,7 +154,7 @@ If the rate is high, we may need to introduce additional security measures such 
 ## Type 4
 
 ## Type 5
-* Where do users spend the most time within the app, and how can we optimize these sections for better engagement? <br>
+* Where do users spend the most time within the app, and how can we optimize these sections for better engagement? (Nicolas Riveros) <br>
 This helps with feature prioritization and revenue opportunities through targeted ads or premium listings.
 
 
