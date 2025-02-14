@@ -135,17 +135,17 @@ Amount of Questions:
 # Business question
 
 ## Type 1
-* Is the average time for the query of a material below 100ms?(Pablo Méndez)<br>
+* Is the average time for the query of a material below 100ms? (Pablo Méndez)<br>
 This question refers to the time it takes to query for a list of available materials.
 
 ## Type 2
-* Have the notifications from the Calendar been useful to remember your meetings and product deadlines?(Pablo Méndez)<br>
+* Have the notifications from the Calendar been useful to remember your meetings and product deadlines? (Pablo Méndez)<br>
 The questions aims to understand if this inclusion adds value to the user.
 
 ## Type 3
-* Which marketplace features (filters, seller verification, messaging) are used the most and the least?<br>
+* Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? ( Nicolas Riveros ) <br>
 Low engagement with a feature may indicate it needs improvement or removal.
-* How often do users report scams or unreliable sellers? <br>
+* How often do users report scams or unreliable sellers? ( Nicolas Riveros ) <br>
 If the rate is high, we may need to introduce additional security measures such as verified listings or mandatory reviews.
 
 ## Type 4
