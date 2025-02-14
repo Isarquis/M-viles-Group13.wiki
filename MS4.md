@@ -144,45 +144,38 @@ PAS 12
 * On a scale from 1 to 5, how useful have the Calendar notifications been in helping you remember meetings and product deadlines? <br>
 **Purpose:** The questions aims to understand if this inclusion adds value to the user.
 
-* On a scale from 1 to 5, how easy is it for you to coordinate and complete the pickup process when renting or buying an item?
+* On a scale from 1 to 5, how easy is it for you to coordinate and complete the pickup process when renting or buying an item?<br>
 **Purpose:** Evaluates friction in the pickup process, identifying potential issues in scheduling, communication, or meeting locations that may need improvement.
 
-* How easy was it for you to find the product you were looking for? Did it take more than 5 seconds? 
+* How easy was it for you to find the product you were looking for? Did it take more than 5 seconds? <br>
 **Purpose:** Measures the efficiency of the search functionality, helping identify if filters, keywords, or product organization need optimization.
 
-* How many steps did you go through before completing a purchase?
+* How many steps did you go through before completing a purchase?<br>
 **Purpose:** Assesses the complexity of the buying process to detect unnecessary steps that may slow users down or cause drop-offs.
 
-* When you couldn’t find a product, was it clear where you could place a request or bid? How long did it take you to do so? 
+* When you couldn’t find a product, was it clear where you could place a request or bid? How long did it take you to do so? <br>
 **Purpose:** Determines whether the bid/request feature is easily discoverable and intuitive, ensuring users can seamlessly request unavailable items.
 
 
 ## Type 3
 
-* Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?
-
+* Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?<br>
 **Purpose:** Low engagement with a feature may indicate it needs improvement or removal.
 
-* How often do users report scams or unreliable sellers? 
-
+* How often do users report scams or unreliable sellers? <br>
 **Purpose:** If the rate is high, we may need to introduce additional security measures such as verified listings or mandatory reviews.
 
-* What is the ratio of views/transactions for each feature? Is there a feature that receives a lot of traffic but low quantity of transactions?
-
+* What is the ratio of views/transactions for each feature? Is there a feature that receives a lot of traffic but low quantity of transactions?<br>
 **Purpose:** Identifies features with high traffic but low conversions, signaling potential usability issues or lack of trust that may require optimization
-
 
 ## Type 4
 
-* Given the data recompiled from the marketplace, which materials/type of materials are being sold the most?
-
+* Given the data recompiled from the marketplace, which materials/type of materials are being sold the most?<br>
 **Purpose:**This information can be sold to many distributors so that they may focus on these products or that they may be able to advertise more effectively.
 
 ## Type 5
-* Where do users spend the most time within the app, and how can we optimize these sections for better engagement?
-
+* Where do users spend the most time within the app, and how can we optimize these sections for better engagement?<br>
 **Purpose:** This helps with feature prioritization and revenue opportunities through targeted ads or premium listings.
-
 
 
 # VD  Map
