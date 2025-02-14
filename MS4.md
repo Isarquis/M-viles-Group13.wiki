@@ -85,21 +85,22 @@ ALTERNATIVES: "Besides talking with his fellow classmates, he looks for reviews 
 
 SOLUTIONS: The Market place app centralizes the reviews for a store or provider. This allows interested students take an informed choice.
 
+Nicolas Riveros Velandia
 ---
 PAS 9
 
-PROBLEM: 
+PROBLEM: “She wants to buy a used laptop for her engineering courses but finds it difficult to compare options. Many listings on social media lack technical specifications, and she is unsure if the sellers are trustworthy. This makes her hesitant and slows down the process.”
 
-ALTERNATIVES: 
+ALTERNATIVES: She asks friends or professors for recommendations, but options are limited, or she considers buying a new laptop but finds the prices too high for her budget.
 
-SOLUTIONS: 
+SOLUTIONS: A university marketplace app with verified second-hand electronics listings. Features include condition-based filters (e.g., battery health, processor speed) and seller verification
 
 ---
 PAS 10
 
-PROBLEM: 
+PROBLEM: “He needs access to an extra software tool that would help him with his coursework, but the university does not provide it. Buying a full license is too expensive for just a few assignments, and free alternatives lack key features.”
 
-ALTERNATIVES: 
+ALTERNATIVES: He searches for free or trial versions but finds that they have restrictions or watermarks, he considers splitting the cost with classmates, but managing shared access is complicated. Or, he tries to complete assignments without the tool, but this makes his work less efficient and of lower quality.
 
 SOLUTIONS: 
 
