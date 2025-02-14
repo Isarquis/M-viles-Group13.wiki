@@ -146,8 +146,8 @@ The questions aims to understand if this inclusion adds value to the user.
 
 * Does the items searching process allow users to find the products in less than 5 seconds on average? (David Zamora) <br>
 * How many screens does the user need to go through to accomplish his buying purpose? Are there unnecesary screens? (David Zamora) <br>
-* Is the item that the user was looking for listed in the marketplace? (David Zamora)<br>
-We should add a feature that lets the user inform us of that.
+* If the user did not find what he was looking for, did he find where to place a bid? How long it takes to place a bid given that the user did not find the item? (David Zamora)<br>
+
 
 
 ## Type 3
