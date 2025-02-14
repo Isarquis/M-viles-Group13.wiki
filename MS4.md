@@ -137,18 +137,20 @@ Amount of Questions:
 # Business question
 
 ## Type 1
-* Is the average time for the query of a material below 100ms? (Pablo Méndez)<br>
+* Is the average time for the query of a material below 100ms? <br>
 This question refers to the time it takes to query for a list of available materials.
 
 ## Type 2
-* Have the notifications from the Calendar been useful to remember your meetings and product deadlines? (Pablo Méndez)<br>
+* On a scale from 1 to 5, how useful have the Calendar notifications been in helping you remember meetings and product deadlines? <br>
 The questions aims to understand if this inclusion adds value to the user.
 
-* How easy or difficult is it for you to coordinate and complete the pickup process when renting or buying an item? (Natalia Ricaurte)
+* On a scale from 1 to 5, how easy is it for you to coordinate and complete the pickup process when renting or buying an item?
 
-* Does the items searching process allow users to find the products in less than 5 seconds on average? (David Zamora) <br>
-* How many screens does the user need to go through to accomplish his buying purpose? Are there unnecesary screens? (David Zamora) <br>
-* If the user did not find what he was looking for, did he find where to place a bid? How long it takes to place a bid given that the user did not find the item? (David Zamora)<br>
+* How easy was it for you to find the product you were looking for? Did it take more than 5 seconds? <br>
+
+* How many steps did you go through before completing a purchase? Did you feel any were unnecessary? <br>
+
+* When you couldn’t find a product, was it clear where you could place a request or bid? How long did it take you to do so? <br>
 
 
 
