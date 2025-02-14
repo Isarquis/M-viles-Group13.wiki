@@ -14,161 +14,172 @@ Natalia A. Ricaurte Pacheco
 ---
 PAS 1 
 
-PROBLEM: "She needs a lab coat for a class, but finding one to rent is a nightmare. She spends hours checking WhatsApp groups and asking classmates, but either no one responds, or the options are too far away. It’s frustrating, and she ends up buying a new one, even though she’ll only use it for a few weeks."
-
-ALTERNATIVES: "She asks classmates if they have extra materials or checks if different communication sites like WhatsApp and Facebook groups to see if they have what she's looking for."
-
-SOLUTIONS: A university marketplace app that allows students to rent and buy academic materials easily. The app includes filters by location and course, verified listings, and a messaging system to quickly connect with owners.
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   | She needs a lab coat for a class, but finding one to rent is a nightmare. She spends hours checking WhatsApp groups and asking classmates, but either no one responds, or the options are too far away. It’s frustrating, and she ends up buying a new one, even though she’ll only use it for a few weeks. |
+| **ALTERNATIVES** | She asks classmates if they have extra materials or checks different communication sites like WhatsApp and Facebook groups to see if they have what she's looking for. |
+| **SOLUTIONS**  | A university marketplace app that allows students to rent and buy academic materials easily. The app includes filters by location and course, verified listings, and a messaging system to quickly connect with owners. |
 
 ---
 PAS 2
 
-PROBLEM: "He has a bunch of old textbooks and lab equipment taking up space, but selling them is a hassle. He posts in Facebook groups, but people either ghost him or try to negotiate ridiculous prices."
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   | "He has a bunch of old textbooks and lab equipment taking up space, but selling them is a hassle. He posts in Facebook groups, but people either ghost him or try to negotiate ridiculous prices."|
+| **ALTERNATIVES** | "He posts in multiple Facebook and WhatsApp groups, and tries to sell to more students." |
+| **SOLUTIONS**  | A dedicated university marketplace where students can list, buy, and sell academic materials easily. The app includes price suggestions, buyer/seller ratings, and a direct messaging system to speed up transactions. |
 
-ALTERNATIVES: "He posts in multiple Facebook and WhatsApp groups, and tries to sell to more students."
 
-SOLUTIONS: A dedicated university marketplace where students can list, buy, and sell academic materials easily. The app includes price suggestions, buyer/seller ratings, and a direct messaging system to speed up transactions.
-
+Pablo R Santiago Peñaranda 
 ---
 PAS 3
 
-PROBLEM: "She needs tutoring for a challenging course but struggles to find a reliable tutor. She asks around in class and checks social media groups, but the tutors are either unavailable, too expensive, or unqualified. This leaves her feeling stressed and unsure about her academic performance."
-
-ALTERNATIVES: "She asks classmates for recommendations, searches for tutors on social media platforms, or tries to find free online resources, which may not be tailored to her specific needs."
-
-SOLUTIONS: A university marketplace app that gives the oportunity to students to provide their services. The app includes profiles with qualifications, reviews, and pricing. This ensures students can find affordable, reliable, and qualified services for their needs.
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   |"She needs tutoring for a challenging course but struggles to find a reliable tutor. She asks around in class and checks social media groups, but the tutors are either unavailable, too expensive, or unqualified. This leaves her feeling stressed and unsure about her academic performance."|
+| **ALTERNATIVES** | "She asks classmates for recommendations, searches for tutors on social media platforms, or tries to find free online resources, which may not be tailored to her specific needs." |
+| **SOLUTIONS**  |A university marketplace app that gives the opportunity to students to provide their services. The app includes profiles with qualifications, reviews, and pricing. This ensures students can find affordable, reliable, and qualified services for their needs.|
 
 ---
 PAS 4
 
-PROBLEM: "He wants to rent a graphing calculator for a semester but doesn’t want to buy one. He checks with friends and posts in WhatsApp groups, but no one has one available. He ends up borrowing one from a classmate, but it’s inconvenient and unreliable."
-
-ALTERNATIVES: "He asks friends or classmates if they have a spare calculator, posts in WhatsApp or Facebook groups, or considers buying a new one despite the high cost."
-
-SOLUTIONS: A university marketplace app that allows students to rent academic tools like calculators, lab equipment, or other materials. The app includes a rental system with clear terms, availability filters, and a secure payment process, making it easy for students to find and rent what they need for a specific period.
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   |"He wants to rent a graphing calculator for a semester but doesn’t want to buy one. He checks with friends and posts in WhatsApp groups, but no one has one available. He ends up borrowing one from a classmate, but it’s inconvenient and unreliable."|
+| **ALTERNATIVES** | "He asks friends or classmates if they have a spare calculator, posts in WhatsApp or Facebook groups, or considers buying a new one despite the high cost."|
+| **SOLUTIONS**  |A university marketplace app that allows students to rent academic tools like calculators, lab equipment, or other materials. The app includes a rental system with clear terms, availability filters, and a secure payment process, making it easy for students to find and rent what they need for a specific period.|
 
 Isabella Sarquis Buitrago
 ---
 PAS 5
 
-PROBLEM: "She takes too long to respond to interested customers on Instagram or WhatsApp because the information is not centralized. Since she doesn’t reply immediately, she loses potential customers. This is challenging because getting new customers is already difficult for starting business."
-
-ALTERNATIVES: "She constantly checks all her social media accounts, direct messages, and comments on the profiles where she promotes her business. When she finds an interested user, she manually sends them product information. To stay updated, she keeps notifications on for all her social media platforms, but this process is time-consuming and inefficient."
-
-SOLUTIONS: A marketplace application where customers can communicate directly with the seller or entrepreneur through a direct chat or a WhatsApp API. The app would also notify the seller when a potential customer is interested, allowing them to respond as fast as possible. The app would also allow the potential client to check information of the product without contacting the seller. 
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   |"She takes too long to respond to interested customers on Instagram or WhatsApp because the information is not centralized. Since she doesn’t reply immediately, she loses potential customers. This is challenging because getting new customers is already difficult for starting business."|
+| **ALTERNATIVES** |  "She constantly checks all her social media accounts, direct messages, and comments on the profiles where she promotes her business. When she finds an interested user, she manually sends them product information. To stay updated, she keeps notifications on for all her social media platforms, but this process is time-consuming and inefficient."|
+| **SOLUTIONS**  |A marketplace application where customers can communicate directly with the seller or entrepreneur through a direct chat or a WhatsApp API. The app would also notify the seller when a potential customer is interested, allowing them to respond as fast as possible. The app would also allow the potential client to check information of the product without contacting the seller. |
 
 ---
 PAS 6
 
-PROBLEM: "The physical spot she used to promote her business now has new regulations, making it harder for her to attract new customers through traditional methods."
-
-ALTERNATIVES: "She promotes her products by posting regularly on social media through posts, stories, and videos. She does this daily or at least three times a week. However, this process is exhausting because if she stops posting the algorithm won't recommend her profile, making it even harder to gain new customers."
-
-SOLUTIONS: A marketplace app where businesses can be promoted effectively. Users can find specific businesses by searching with keywords, and an exclusive business search engine makes it easier for entrepreneurs to grow and reach new customers.
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   |"The physical spot she used to promote her business now has new regulations, making it harder for her to attract new customers through traditional methods."|
+| **ALTERNATIVES** |  "She promotes her products by posting regularly on social media through posts, stories, and videos. She does this daily or at least three times a week. However, this process is exhausting because if she stops posting the algorithm won't recommend her profile, making it even harder to gain new customers."|
+| **SOLUTIONS**  |A marketplace app where businesses can be promoted effectively. Users can find specific businesses by searching with keywords, and an exclusive business search engine makes it easier for entrepreneurs to grow and reach new customers.|
 
 Pablo Méndez Morales
 ---
 PAS 7
 
-PROBLEM: "She is an entrepeneur who wants to incur in the selling academic materials market. She already has managed to aquire diferent deals with distributors, but is having issues promoting her enterprise to students."
-
-ALTERNATIVES: "She has used an Instagram page to promote her business but with mixed results. Lately she has resorted to the "voz a voz" adn phisical flyers."
-
-SOLUTIONS: The application we are developing can promote different businesses depending on what products they are selling. Is an oportunity for new and upcoming business to be known by new students.
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   |"She is an entrepreneur who wants to incur in the selling academic materials market. She already has managed to aquire different deals with distributors, but is having issues promoting her enterprise to students."|
+| **ALTERNATIVES** |"She has used an Instagram page to promote her business but with mixed results. Lately she has resorted to the "voz a voz" and physical flyers."|
+| **SOLUTIONS**  |The application we are developing can promote different businesses depending on what products they are selling. Is an opportunity for new and upcoming business to be known by new students.|
 
 ---
 PAS 8
 
-PROBLEM: "His classes require him to buy different materials, in his search he has found several diferent potencial stores but he doesn't know how to compare between them. Talking with his classmates only gets him so far, he sometimes has to take the risk of buying from a store and hope for the best."
-
-ALTERNATIVES: "Besides talking with his fellow classmates, he looks for reviews for the stores(which may or may not exist) and sometimes buying small materials as a 'test'. He finds it cumbersome and annoying."
-
-SOLUTIONS: The Market place app centralizes the reviews for a store or provider. This allows interested students take an informed choice.
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   |"His classes require him to buy different materials, in his search he has found several diferent potencial stores but he doesn't know how to compare between them. Talking with his classmates only gets him so far, he sometimes has to take the risk of buying from a store and hope for the best."|
+| **ALTERNATIVES** |"Besides talking with his fellow classmates, he looks for reviews for the stores(which may or may not exist) and sometimes buying small materials as a 'test'. He finds it cumbersome and annoying."|
+| **SOLUTIONS**  |The Market place app centralizes the reviews for a store or provider. This allows interested students take an informed choice.|
 
 Nicolas Riveros Velandia
 ---
 PAS 9
 
-PROBLEM: “She wants to buy a used laptop for her engineering courses but finds it difficult to compare options. Many listings on social media lack technical specifications, and she is unsure if the sellers are trustworthy. This makes her hesitant and slows down the process.”
-
-ALTERNATIVES: She asks friends or professors for recommendations, but options are limited, or she considers buying a new laptop but finds the prices too high for her budget.
-
-SOLUTIONS: A university marketplace app with verified second-hand electronics listings. Features include condition-based filters (e.g., battery health, processor speed) and seller verification
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   |“She wants to buy a used laptop for her engineering courses but finds it difficult to compare options. Many listings on social media lack technical specifications, and she is unsure if the sellers are trustworthy. This makes her hesitant and slows down the process.”|
+| **ALTERNATIVES** |She asks friends or professors for recommendations, but options are limited, or she considers buying a new laptop but finds the prices too high for her budget.|
+| **SOLUTIONS**  |A university marketplace app with verified second-hand electronics listings. Features include condition-based filters (e.g., battery health, processor speed) and seller verification|
 
 ---
 PAS 10
 
-PROBLEM: “He needs access to an extra software tool that would help him with his coursework, but the university does not provide it. Buying a full license is too expensive for just a few assignments, and free alternatives lack key features.”
-
-ALTERNATIVES: He searches for free or trial versions but finds that they have restrictions or watermarks, he considers splitting the cost with classmates, but managing shared access is complicated. Or, he tries to complete assignments without the tool, but this makes his work less efficient and of lower quality.
-
-SOLUTIONS: 
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   |“He needs access to an extra software tool that would help him with his coursework, but the university does not provide it. Buying a full license is too expensive for just a few assignments, and free alternatives lack key features.”|
+| **ALTERNATIVES** |He searches for free or trial versions but finds that they have restrictions or watermarks, he considers splitting the cost with classmates, but managing shared access is complicated. Or, he tries to complete assignments without the tool, but this makes his work less efficient and of lower quality.|
+| **SOLUTIONS**  |A platform for students to rent or share licensed software through verified university accounts, reducing costs and ensuring fair access.|
 
 
 David Zamora
 ---
 PAS 11
 
-PROBLEM: He wants to print some documents for a project, and he is looking for a fast and unexpensive option
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   |He wants to print some documents for a project, and he is looking for a fast and unexpensive option|
+| **ALTERNATIVES** |Asks her friends about places that offer those services and  search for places near the university in maps, but the prices are not listed.|
+| **SOLUTIONS**  |A bidding feature in a movile app that allows him to place his necesity for impression and he recieves offers from many people that can print for him. |
 
-ALTERNATIVES: Asks her friends about places that offer those services and  search for places near the university in maps, but the prices are not listed.
-
-SOLUTIONS: A bidding feature in a movile app that allows him to place his necesity for impression and he recieves offers from many people that can print for him. 
 
 ---
 PAS 12
 
-PROBLEM: SHe is looking for a guitar to practice during the semester, but getting a new one might be expensive
+| **List**       | **Description** |
+|---------------|---------------|
+| **PROBLEM**   |She is looking for a guitar to practice during the semester, but getting a new one might be expensive|
+| **ALTERNATIVES** |She looks for guitars on the internet and discovers the prices for new guitars. Then she asks her family and friends if they know people that are selling used guitars. She ends up buying a new one.|
+| **SOLUTIONS**  |A marketplace app, would allow her to rent the guitar just for the semester or even just for her practicing sessions. The price that would be paid is just a fraction of the price of a new guitar|
 
-ALTERNATIVES: She looks for guitars on the internet and discovers the prices for new guitars. Then she asks her family and friends if they know people that are selling used guitars. She ends up buying a new one.
-
-SOLUTIONS: 
-A marketplace app, would allow her to rent the guitar just for the semester or even just for her practicing sessions. The price that would be paid is just a fraction of the price of a new guitar
 
 # Context  Canvas
+![image](https://github.com/user-attachments/assets/e905042a-5c8f-4cc9-806f-46a887c0f7b0)
 
-Amount of Questions:
-* Type 1: 1 question 
-* Type 2: 4 questions 
-* Type 3: 3 questions 
-* Type 4: 1 question 
-* Type 5: 1 question
 
 # Business question
 
 ## Type 1
+
 * Is the average time for the query of a material below 100ms? <br>
-This question refers to the time it takes to query for a list of available materials.
+**Purpose:** this question refers to the time it takes to query for a list of available materials.
 
 ## Type 2
+
 * On a scale from 1 to 5, how useful have the Calendar notifications been in helping you remember meetings and product deadlines? <br>
-The questions aims to understand if this inclusion adds value to the user.
+**Purpose:** The questions aims to understand if this inclusion adds value to the user.
 
 * On a scale from 1 to 5, how easy is it for you to coordinate and complete the pickup process when renting or buying an item?
+**Purpose:**
 
-* How easy was it for you to find the product you were looking for? Did it take more than 5 seconds? <br>
+* How easy was it for you to find the product you were looking for? Did it take more than 5 seconds? 
+**Purpose:**
 
-* How many steps did you go through before completing a purchase? Did you feel any were unnecessary? <br>
+* How many steps did you go through before completing a purchase?
+**Purpose:**
 
-* When you couldn’t find a product, was it clear where you could place a request or bid? How long did it take you to do so? <br>
-
+* When you couldn’t find a product, was it clear where you could place a request or bid? How long did it take you to do so? 
+**Purpose:**
 
 
 ## Type 3
-* Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? ( Nicolas Riveros ) <br>
-Low engagement with a feature may indicate it needs improvement or removal.
-* How often do users report scams or unreliable sellers? ( Nicolas Riveros ) <br>
-If the rate is high, we may need to introduce additional security measures such as verified listings or mandatory reviews.
 
-* What is the ratio of views/transactions for each feature? Is there a feature that recieves a lot of traffic but low quantity of transactions? (David Zamora)
+* Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?
+**Purpose:** Low engagement with a feature may indicate it needs improvement or removal.
+
+* How often do users report scams or unreliable sellers? 
+**Purpose:** If the rate is high, we may need to introduce additional security measures such as verified listings or mandatory reviews.
+
+* What is the ratio of views/transactions for each feature? Is there a feature that receives a lot of traffic but low quantity of transactions?
+**Purpose:**
+
+
 
 ## Type 4
-* Given the data recompiled from the marketplace, which materials/type of materials are being sold the most?(Pablo Méndez)<br>
-This information can be sold to many distributors so that they may focus on these products or that they may be able to advertise more efectively.
+
+* Given the data recompiled from the marketplace, which materials/type of materials are being sold the most?
+**Purpose:**This information can be sold to many distributors so that they may focus on these products or that they may be able to advertise more effectively.
 
 ## Type 5
-* Where do users spend the most time within the app, and how can we optimize these sections for better engagement? (Nicolas Riveros) <br>
-This helps with feature prioritization and revenue opportunities through targeted ads or premium listings.
+* Where do users spend the most time within the app, and how can we optimize these sections for better engagement?
+**Purpose:** This helps with feature prioritization and revenue opportunities through targeted ads or premium listings.
+
 
 
 # VD  Map
+![image](https://github.com/user-attachments/assets/67280e76-d9d4-4b1f-97f3-8d7636b0b4c7)
