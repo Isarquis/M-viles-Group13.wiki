@@ -125,6 +125,13 @@ SOLUTIONS:
 
 # Context  Canvas
 
+Amount of Questions:
+* Type 1: 1 question 
+* Type 2: 4 questions 
+* Type 3: 3 questions 
+* Type 4: 1 question 
+* Type 5: 1 question
+
 # Business question
 
 ## Type 1
