@@ -104,14 +104,16 @@ ALTERNATIVES: He searches for free or trial versions but finds that they have re
 
 SOLUTIONS: 
 
+
+David Zamora
 ---
 PAS 11
 
-PROBLEM: 
+PROBLEM: He wants to print some documents for a project, and he is looking for a fast and unexpensive option
 
-ALTERNATIVES: 
+ALTERNATIVES: Asks her friends about places that offer those services and  search for places near the university in maps, but the prices are not listed.
 
-SOLUTIONS: 
+SOLUTIONS: A bidding feature in a movile app that allows him to place his necesity for impression and he recieves offers from many people that can print for him. 
 
 ---
 PAS 12
