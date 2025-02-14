@@ -144,6 +144,11 @@ The questions aims to understand if this inclusion adds value to the user.
 
 * How easy or difficult is it for you to coordinate and complete the pickup process when renting or buying an item? (Natalia Ricaurte)
 
+* Does the items searching process allow users to find the products in less than 5 seconds on average? (David Zamora) <br>
+* How many screens does the user need to go through to accomplish his buying purpose? Are there unnecesary screens? (David Zamora) <br>
+* Is the item that the user was looking for listed in the marketplace? (David Zamora)<br>
+We should add a feature that lets the user inform us of that.
+
 
 ## Type 3
 * Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? ( Nicolas Riveros ) <br>
