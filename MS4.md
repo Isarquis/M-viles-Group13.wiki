@@ -142,6 +142,9 @@ This question refers to the time it takes to query for a list of available mater
 * Have the notifications from the Calendar been useful to remember your meetings and product deadlines? (Pablo Méndez)<br>
 The questions aims to understand if this inclusion adds value to the user.
 
+* How easy or difficult is it for you to coordinate and complete the pickup process when renting or buying an item? (Natalia Ricaurte)
+
+
 ## Type 3
 * Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? ( Nicolas Riveros ) <br>
 Low engagement with a feature may indicate it needs improvement or removal.
