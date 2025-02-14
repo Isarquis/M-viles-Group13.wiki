@@ -156,6 +156,8 @@ Low engagement with a feature may indicate it needs improvement or removal.
 * How often do users report scams or unreliable sellers? ( Nicolas Riveros ) <br>
 If the rate is high, we may need to introduce additional security measures such as verified listings or mandatory reviews.
 
+* What is the ratio of views/transactions for each feature? Is there a feature that recieves a lot of traffic but low quantity of transactions? (David Zamora)
+
 ## Type 4
 
 ## Type 5
