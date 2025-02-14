@@ -171,7 +171,7 @@ PAS 12
 ## Type 4
 
 * Given the data recompiled from the marketplace, which materials/type of materials are being sold the most?<br>
-**Purpose:**This information can be sold to many distributors so that they may focus on these products or that they may be able to advertise more effectively.
+**Purpose:** This information can be sold to many distributors so that they may focus on these products or that they may be able to advertise more effectively.
 
 ## Type 5
 * Where do users spend the most time within the app, and how can we optimize these sections for better engagement?<br>
