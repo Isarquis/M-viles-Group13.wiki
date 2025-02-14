@@ -159,6 +159,8 @@ If the rate is high, we may need to introduce additional security measures such 
 * What is the ratio of views/transactions for each feature? Is there a feature that recieves a lot of traffic but low quantity of transactions? (David Zamora)
 
 ## Type 4
+* Given the data recompiled from the marketplace, which materials/type of materials are being sold the most?(Pablo Méndez)<br>
+This information can be sold to many distributors so that they may focus on these products or that they may be able to advertise more efectively.
 
 ## Type 5
 * Where do users spend the most time within the app, and how can we optimize these sections for better engagement? (Nicolas Riveros) <br>
