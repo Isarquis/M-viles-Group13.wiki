@@ -118,12 +118,12 @@ SOLUTIONS: A bidding feature in a movile app that allows him to place his necesi
 ---
 PAS 12
 
-PROBLEM: 
+PROBLEM: SHe is looking for a guitar to practice during the semester, but getting a new one might be expensive
 
-ALTERNATIVES: 
+ALTERNATIVES: She looks for guitars on the internet and discovers the prices for new guitars. Then she asks her family and friends if they know people that are selling used guitars. She ends up buying a new one.
 
 SOLUTIONS: 
-
+A marketplace app, would allow her to rent the guitar just for the semester or even just for her practicing sessions. The price that would be paid is just a fraction of the price of a new guitar
 
 # Context  Canvas
 
