@@ -7,6 +7,7 @@ The current system for buying, selling, or renting academic materials and servic
 We propose a university marketplace app that centralizes the buying, selling, and renting of academic materials and services. This app will provide a structured and user-friendly platform, integrating advanced search filters, geolocation, user verification, and communication tools. It will enhance accessibility, improve trust among users, and streamline transactions, addressing the unique needs of the student community.
 
 # Analytics Persona
+![image](https://github.com/user-attachments/assets/d2c3870f-e705-4411-a8dc-692ce48f3255)
 
 # Problems-Alternative-Solutions(PAS)
 
