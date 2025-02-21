@@ -259,6 +259,24 @@ PAS 12
 
 # FS Functional Scenarios
 
+## Nicolas Riveros
+### Functional Scenario 1
+Selling an Old Laptop Through the App
+
+Persona: Juan, a fourth-year engineering student
+
+Scenario Description:
+Juan recently upgraded his laptop and wants to sell his old but functional one to another student.
+
+Steps:
+	1.	Juan opens the app and navigates to the “Sell” section.
+	2.	He uploads photos of his laptop, writes a description, and sets a price.
+	3.	Once the listing is live, interested buyers start messaging him.
+	4.	A buyer decides to purchase, and Juan marks the laptop as sold.
+	5.	The transaction is finalized through the app, and Juan hands over the laptop.
+
+Juan sells his laptop efficiently without needing to post on multiple platforms.
+
 # QS Quality Scenarios
 ## David Zamora
 ### Quality Scenario 1
