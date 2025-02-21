@@ -146,8 +146,10 @@ PAS 12
 ## Prospective
 
 ### Buyer - David Zamora
+![buyerPersona](https://github.com/user-attachments/assets/f5f9a763-507b-433b-888b-8fd26752b574)
+
  
-![image](https://github.com/user-attachments/assets/2c1013b9-3cfd-4f0f-9c0a-31fda47cbf59)
+
  
 
 ### Seller - Natalia A. Ricaurte Pacheco
