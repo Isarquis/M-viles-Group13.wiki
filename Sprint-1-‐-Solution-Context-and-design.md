@@ -199,31 +199,31 @@ PAS 12
 
 ## Type 1
 
-* Is the average time for the query of a material below 100ms? <br>
-**Purpose:** this question refers to the time it takes to query for a list of available materials.
+* How much time does it take for the material list to be available for users? Is it under 100ms on average?<br>
+**Purpose:** Measures system performance and ensures fast query response time for a seamless user experience.
 
-* Does the app crash when multiple users are searching for the same material at the same time? <br>
-**Purpose:** Stability under high search demand, helps identifying scalability issues.
+* How does the app handle multiple users searching for the same material simultaneously? <br>
+**Purpose:** Evaluates system stability and scalability under high search demand.
 
 ## Type 2
 
-* On a scale from 1 to 5, how useful have the Calendar notifications been in helping you remember meetings and product deadlines? <br>
+* How useful do you find the calendar notifications for tracking rental or purchase deadlines? <br>
 **Purpose:** The questions aims to understand if this inclusion adds value to the user.
  
-* On a scale from 1 to 5, how easy is it for you to coordinate and complete the pickup process when renting or buying an item?<br>
-**Purpose:** Evaluates friction in the pickup process, identifying potential issues in scheduling, communication, or meeting locations that may need improvement.
+*How easy is it for you to coordinate and complete the pickup process when renting or buying an item?<br>
+**Purpose:** Identifies pain points in scheduling, communication, or location arrangements that need improvement.
  
 * How easy was it for you to find the product you were looking for? Did it take more than 5 seconds? <br>
 **Purpose:** Measures the efficiency of the search functionality, helping identify if filters, keywords, or product organization need optimization.
  
-* How many steps did you go through before completing a purchase?<br>
+*How many steps did you go through before completing a purchase? Did you feel any were unnecessary? <br>
 **Purpose:** Assesses the complexity of the buying process to detect unnecessary steps that may slow users down or cause drop-offs.
  
 * When you couldn’t find a product, was it clear where you could place a request or bid? How long did it take you to do so? <br>
 **Purpose:** Determines whether the bid/request feature is easily discoverable and intuitive, ensuring users can seamlessly request unavailable items.
 
-* Do users abandon their cart before completing a purchase? If so, at which step? <br>
-**Purpose:** Identifies potential pain points in the checkout process to optimize conversions.
+* At which step do users most frequently abandon their cart before completing a purchase? <br>
+**Purpose:** Identifies where drop-offs happen in the checkout process to optimize user flow and increase conversions.
 
 ## Type 3
  
