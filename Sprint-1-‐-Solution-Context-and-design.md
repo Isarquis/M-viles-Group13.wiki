@@ -258,6 +258,8 @@ PAS 12
 
 ### Design processes and artifact to convert observations into solutions
 
+#Kanban Board
+https://sharing.clickup.com/9013602148/b/8cm19v4-53/board
 
 # Ethics Video
 
