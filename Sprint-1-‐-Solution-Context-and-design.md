@@ -259,6 +259,17 @@ Changes in the context: The internet connection is lost right as the user attemp
 
 System reaction: The app notifies the user about the lost connection and stores the bid in a local queue for automatic resubmission once the connection is restored. If the bid expires before reconnecting, the app informs the user so they can try again.
 
+### Quality Scenario 3
+Scenario name: High memory usage due to multiple images
+
+Quality attributes: Performance, usability
+
+App status and context: The user is browsing the marketplace and accessing multiple listings with high-resolution images.
+
+Changes in the context: The device’s memory fills up due to the loading of too many images, potentially slowing down the app or causing the operating system to close it to free up resources.
+
+System reaction: The app uses lazy loading to only load images when they are visible on the screen and compresses cached images to reduce memory usage. If the app is closed by the system, the browsing state is saved so it can be restored when the user reopens it.
+
 # Viva voce
 
 ## Natalia A. Ricaurte Pacheco
