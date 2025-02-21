@@ -277,6 +277,24 @@ Steps:
 
 Juan sells his laptop efficiently without needing to post on multiple platforms.
 
+### Functional Scenario 2
+Renting a Graphing Calculator for a Semester
+
+Persona: Nicolas, a second-semester engineering student
+
+Scenario Description:
+Nicolas needs a graphing calculator for his math class but doesn’t want to buy one because he will only use it for one semester.
+
+Steps:
+	1.	Nicolas searches for a calculator in the app.
+	2.	He finds several listings for rental calculators and selects one based on price and location.
+	3.	He contacts the owner through the in-app chat to confirm the rental conditions.
+	4.	Both agree on a rental period and price, and Nicolas makes the payment securely through the app.
+	5.	The app notifies them about the scheduled pickup.
+	6.	Nicolas picks up the calculator and marks the transaction as completed.
+
+Nicolas gets the calculator at a lower cost, and the owner earns money from renting it out.
+
 # QS Quality Scenarios
 ## David Zamora
 ### Quality Scenario 1
