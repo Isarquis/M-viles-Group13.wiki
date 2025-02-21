@@ -76,7 +76,7 @@ PAS 6
 | **ALTERNATIVES** |  "She promotes her products by posting regularly on social media through posts, stories, and videos. She does this daily or at least three times a week. However, this process is exhausting because if she stops posting the algorithm won't recommend her profile, making it even harder to gain new customers."|
 | **SOLUTIONS**  |A marketplace app where businesses can be promoted effectively. Users can find specific businesses by searching with keywords, and an exclusive business search engine makes it easier for entrepreneurs to grow and reach new customers.|
 
---- 
+---
 Pablo Méndez Morales
 ---
 PAS 7
