@@ -285,11 +285,14 @@ System reaction: The app uses lazy loading to only load images when they are vis
 
 ## David Ernesto Zamora Cortés
 
+
 ### Questions + VD map
 
-### Persona, empathy maps, PAS
+### Persona, empathy maps, PAS, context canvas
 
 ### Quality and functional scenarios
+
+### Design processes and artifact to convert observations into solutions
 
 
 
