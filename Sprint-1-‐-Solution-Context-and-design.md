@@ -202,6 +202,9 @@ PAS 12
 * Is the average time for the query of a material below 100ms? <br>
 **Purpose:** this question refers to the time it takes to query for a list of available materials.
 
+* Does the app crash when multiple users are searching for the same material at the same time? <br>
+**Purpose:** Stability under high search demand, helps identifying scalability issues.
+
 ## Type 2
 
 * On a scale from 1 to 5, how useful have the Calendar notifications been in helping you remember meetings and product deadlines? <br>
@@ -219,6 +222,9 @@ PAS 12
 * When you couldn’t find a product, was it clear where you could place a request or bid? How long did it take you to do so? <br>
 **Purpose:** Determines whether the bid/request feature is easily discoverable and intuitive, ensuring users can seamlessly request unavailable items.
 
+* Do users abandon their cart before completing a purchase? If so, at which step? <br>
+**Purpose:** Identifies potential pain points in the checkout process to optimize conversions.
+
 ## Type 3
  
 * Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?<br>
@@ -229,15 +235,24 @@ PAS 12
  
 * What is the ratio of views/transactions for each feature? Is there a feature that receives a lot of traffic but low quantity of transactions?<br>
 **Purpose:** Identifies features with high traffic but low conversions, signaling potential usability issues or lack of trust that may require optimization
+
+* Which payment methods are most frequently used? Are there any that users avoid? <br>
+**Purpose:** Helps determine if users prefer one payment method over another, guiding future integration decisions.
  
 ## Type 4
  
 * Given the data recompiled from the marketplace, which materials/type of materials are being sold the most?<br>
 **Purpose:** This information can be sold to many distributors so that they may focus on these products or that they may be able to advertise more effectively.
+
+*What is the most popular price range for different academic materials? <br>
+*Purpose:** Allows distributors or sellers to price items competitively and offer promotions.
  
 ## Type 5
 * Where do users spend the most time within the app, and how can we optimize these sections for better engagement?<br>
 **Purpose:** This helps with feature prioritization and revenue opportunities through targeted ads or premium listings.
+
+*Which listing attributes (images, descriptions, seller rating) impact purchase decisions the most? <br>
+*Purpose:** Determines what factors influence purchases the most so sellers can optimize their listings accordingly.
  
 
 # VD Map
