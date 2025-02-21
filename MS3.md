@@ -95,6 +95,7 @@ Once the ideas were generated, the team moved into the convergence phase to refi
   <summary> Buyer </summary>
 ![buyerPersona](https://github.com/user-attachments/assets/b32d3ac4-bbfa-43cd-830d-d75df251357d)
 
+
 ![image](https://github.com/user-attachments/assets/2c1013b9-3cfd-4f0f-9c0a-31fda47cbf59)
 
 </details>
