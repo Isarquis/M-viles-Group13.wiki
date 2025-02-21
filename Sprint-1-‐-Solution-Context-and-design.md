@@ -245,6 +245,14 @@ PAS 12
 # FS Functional Scenarios
 
 # QS Quality Scenarios
+## David Zamora
+### Quality Scenario 1
+Internet Disconnection While Placing a Bid
+Scenario name: Loss of internet connection while placing a bid
+Quality attributes: Eventual connectivity, resilience
+App status and context: The user is placing a bid on an item in the marketplace. They have already entered the amount and are about to confirm the transaction.
+Changes in the context: The internet connection is lost right as the user attempts to submit the bid.
+System reaction: The app notifies the user about the lost connection and stores the bid in a local queue for automatic resubmission once the connection is restored. If the bid expires before reconnecting, the app informs the user so they can try again.
 
 # Viva voce
 
