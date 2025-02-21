@@ -282,6 +282,17 @@ System reaction: The app uses lazy loading to only load images when they are vis
 
 ### Design processes and artifact to convert observations into solutions
 
+
+## David Ernesto Zamora Cortés
+
+### Questions + VD map
+
+### Persona, empathy maps, PAS
+
+### Quality and functional scenarios
+
+
+
 # Kanban Board
 https://sharing.clickup.com/9013602148/b/8cm19v4-53/board
 
