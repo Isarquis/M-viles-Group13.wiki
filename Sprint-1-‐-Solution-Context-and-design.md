@@ -298,51 +298,67 @@ Nicolas gets the calculator at a lower cost, and the owner earns money from rent
 # QS Quality Scenarios
 ## David Zamora
 ### Quality Scenario 1
+
 Internet Disconnection While Placing a Bid
-
-Scenario name: Loss of internet connection while placing a bid
-
-Quality attributes: Eventual connectivity, resilience
-
-App status and context: The user is placing a bid on an item in the marketplace. They have already entered the amount and are about to confirm the transaction.
-
-Changes in the context: The internet connection is lost right as the user attempts to submit the bid.
-
-System reaction: The app notifies the user about the lost connection and stores the bid in a local queue for automatic resubmission once the connection is restored. If the bid expires before reconnecting, the app informs the user so they can try again.
+| **Item**       | **Description** |
+|---------------|---------------|
+|Scenario name|Loss of internet connection while placing a bid|
+|Quality attributes| Eventual connectivity, resilience|
+|App status and context| The user is placing a bid on an item in the marketplace. They have already entered the amount and are about to confirm the transaction|
+|Changes in the context| The internet connection is lost right as the user attempts to submit the bid|
+|System reaction| The app notifies the user about the lost connection and stores the bid in a local queue for automatic resubmission once the connection is restored. If the bid expires before reconnecting, the app informs the user so they can try again|
 
 ### Quality Scenario 2
-Scenario name: High memory usage due to multiple images
 
-Quality attributes: Performance, usability
-
-App status and context: The user is browsing the marketplace and accessing multiple listings with high-resolution images.
-
-Changes in the context: The device’s memory fills up due to the loading of too many images, potentially slowing down the app or causing the operating system to close it to free up resources.
-
-System reaction: The app uses lazy loading to only load images when they are visible on the screen and compresses cached images to reduce memory usage. If the app is closed by the system, the browsing state is saved so it can be restored when the user reopens it.
+| **Item**       | **Description** |
+|---------------|---------------|
+|Scenario name| High memory usage due to multiple images|
+|Quality attributes| Eventual connectivity, resilience|
+|App status and context| The user is browsing the marketplace and accessing multiple listings with high-resolution images|
+|Changes in the context| The device’s memory fills up due to the loading of too many images, potentially slowing down the app or causing the operating system to close it to free up resources|
+|System reaction| The app uses lazy loading to only load images when they are visible on the screen and compresses cached images to reduce memory usage. If the app is closed by the system, the browsing state is saved so it can be restored when the user reopens it|
 
 ## Nicolas Riveros
 ### Quality Scenario 3
-Scenario name: High Traffic During Peak Usage
 
-Quality attributes: Performance, scalability
-
-App status and context: At the beginning of the semester, thousands of students are searching for materials simultaneously
-
-Changes in the context: The app experiences slow loading times as the number of active users peaks, some users struggle to complete transactions due to delays in server responses.
-
-System reaction: A load balancer ensures that requests are distributed across multiple servers and a possible temporary message might be displayed to users.
+| **Item**       | **Description** |
+|---------------|---------------|
+|Scenario name| High Traffic During Peak Usage|
+|Quality attributes| Performance, usability|
+|App status and context|  At the beginning of the semester, thousands of students are searching for materials simultaneously|
+|Changes in the context| The app experiences slow loading times as the number of active users peaks, some users struggle to complete transactions due to delays in server responses|
+|System reaction| A load balancer ensures that requests are distributed across multiple servers and a possible temporary message might be displayed to users|
 
 ### Quality Scenario 4
-Scenario name: User Tries to Log In with an Incorrect Password Multiple Times
 
-Quality attributes: Security, usability
+| **Item**       | **Description** |
+|---------------|---------------|
+|Scenario name| User Tries to Log In with an Incorrect Password Multiple Times|
+|Quality attributes| Security, usability|
+|App status and context| A user is attempting to log into their account but forgets their password|
+|Changes in the context| After multiple incorrect attempts, the system detects unusual login activity|
+|System reaction| A password reset option is provided via email or SMS and the app temporarily locks the account after 5 failed attempts|
 
-App status and context: A user is attempting to log into their account but forgets their password
+## Natalia A. Ricaurte Pacheco 
+### Quality Scenario 5
 
-Changes in the context: After multiple incorrect attempts, the system detects unusual login activity
+| **Item**       | **Description** |
+|---------------|---------------|
+|Scenario name| |
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
 
-System reaction: A password reset option is provided via email or SMS and the app temporarily locks the account after 5 failed attempts
+### Quality Scenario 6
+
+| **Item**       | **Description** |
+|---------------|---------------|
+|Scenario name| |
+|Quality attributes||
+|App status and context||
+|Changes in the context||
+|System reaction||
 
 # Viva voce
 
