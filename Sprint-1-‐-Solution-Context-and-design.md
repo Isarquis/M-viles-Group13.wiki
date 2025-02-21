@@ -192,7 +192,6 @@ PAS 12
  
 ![image](https://github.com/user-attachments/assets/22d1422a-075f-4666-9ee8-a18c82e2a02c)
  
- 
 
 # Business question
 
@@ -247,15 +246,15 @@ PAS 12
 
 # Viva voce
 
-# Natalia A. Ricaurte Pacheco
+## Natalia A. Ricaurte Pacheco
 
-## Questions + VD map
+### Questions + VD map
 
-## Persona, empathy maps, PAS, context canvas
+### Persona, empathy maps, PAS, context canvas
 
-## Quality and functional scenarios
+### Quality and functional scenarios
 
-## Design processes and artifact to convert observations into solutions
+### Design processes and artifact to convert observations into solutions
 
 
 # Ethics Video
