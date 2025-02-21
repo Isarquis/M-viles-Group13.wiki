@@ -244,15 +244,15 @@ PAS 12
 * Given the data recompiled from the marketplace, which materials/type of materials are being sold the most?<br>
 **Purpose:** This information can be sold to many distributors so that they may focus on these products or that they may be able to advertise more effectively.
 
-*What is the most popular price range for different academic materials? <br>
-*Purpose:** Allows distributors or sellers to price items competitively and offer promotions.
+* What is the most popular price range for different academic materials? <br>
+**Purpose:** Allows distributors or sellers to price items competitively and offer promotions.
  
 ## Type 5
 * Where do users spend the most time within the app, and how can we optimize these sections for better engagement?<br>
 **Purpose:** This helps with feature prioritization and revenue opportunities through targeted ads or premium listings.
 
-*Which listing attributes (images, descriptions, seller rating) impact purchase decisions the most? <br>
-*Purpose:** Determines what factors influence purchases the most so sellers can optimize their listings accordingly.
+* Which listing attributes (images, descriptions, seller rating) impact purchase decisions the most? <br>
+**Purpose:** Determines what factors influence purchases the most so sellers can optimize their listings accordingly.
  
 
 # VD Map
