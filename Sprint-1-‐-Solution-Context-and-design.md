@@ -385,6 +385,48 @@ Sebastián is struggling with advanced microeconomics and needs tutoring support
 **Outcome:**  
 Sebastián finds the right tutoring support, improving his understanding of microeconomics and contributing to a better academic performance.
 
+## Pablo R Santiago Peñaranda Urbina 
+### Functional Scenario 7
+Promoting a Tutoring Service
+
+**Persona:** Carlos, a graduate student offering math tutoring
+
+**Scenario Description:**
+DCarlos wants to attract more students by boosting his tutoring service’s visibility.
+
+**Steps:**
+
+
+	1.	Carlos creates a tutoring listing in the "Startups (services)" section.
+	2.	He adds qualifications, availability, and rates.
+	3.	He purchases a premium listing to feature his service.
+	4.	Students see his listing first in searches, complete with ratings.
+	5.	Interested students contact him via in-app chat to schedule sessions.
+	6.	He finalizes orders and arranges for delivery or campus pickup.
+	7.	Positive reviews further boost his visibility.
+
+**Outcome:** Carlos gains more clients through featured listings and reviews.
+
+
+### Functional Scenario 8
+Purchasing a Verified Textbook with Advanced Search
+
+**Persona:** Laura, a first-year economics student
+
+**Scenario Description:**
+Laura needs a specific economics textbook but wants to avoid unreliable sellers on social media. She uses the app’s advanced filters, seller verification, and secure payment features to find and purchase the book confidently.
+**Steps:**
+
+
+	1.	Laura opens the app and searches for the textbook using keywords (e.g., “Economics 101, 5th Edition”).
+	2.	The app displays listings matching her criteria, including seller ratings and item condition.
+	3.	Laura selects a seller with a 5-star rating, reviews the book’s photos/description, and uses in-app chat to confirm availability.
+	4.	She completes the purchase via the app’s secure payment gateway, receiving a digital receipt.
+	5.	Interested students contact him via in-app chat to schedule sessions.
+	6.	The app provides a meetup location on campus for pickup, and Laura marks the transaction as successful after verifying the book’s quality.
+
+**Outcome:** Laura purchases the textbook from a trusted seller quickly, avoiding scams or inflated prices.
+
 # QS Quality Scenarios
 ## David Zamora
 ### Quality Scenario 1
