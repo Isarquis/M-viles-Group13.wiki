@@ -134,12 +134,9 @@ Beyond traditional listings, the app supports rentals, student businesses, and b
 ## Prospective
 
 ### Buyer - David Zamora
+
 ![buyerPersona](https://github.com/user-attachments/assets/f5f9a763-507b-433b-888b-8fd26752b574)
-
  
-
- 
-
 ### Seller - Natalia A. Ricaurte Pacheco
  
 ![image](https://github.com/user-attachments/assets/cc595ae0-07bd-45fd-8606-39f974e4e920)
@@ -148,10 +145,8 @@ Beyond traditional listings, the app supports rentals, student businesses, and b
 
 ![image](https://github.com/user-attachments/assets/68d4c68a-2e76-4435-89a7-0869bfb2e2ed)
  
-
-
 ## Analytics - Natalia A. Ricaurte Pacheco
-![image](https://github.com/user-attachments/assets/7746d90b-8f90-4b44-ab30-c643e45bdd4e)
+![Analytic Persona (2)](https://github.com/user-attachments/assets/c5e2853f-7eb7-4a33-b42d-e082fd6a609a)
 
 
 # Empathy Maps
