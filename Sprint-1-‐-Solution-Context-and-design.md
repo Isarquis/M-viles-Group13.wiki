@@ -269,6 +269,7 @@ Scenario Description:
 Juan recently upgraded his laptop and wants to sell his old but functional one to another student.
 
 Steps:
+
 	1.	Juan opens the app and navigates to the “Sell” section.
 	2.	He uploads photos of his laptop, writes a description, and sets a price.
 	3.	Once the listing is live, interested buyers start messaging him.
@@ -286,6 +287,7 @@ Renting a Graphing Calculator for a Semester
 Nicolas needs a graphing calculator for his math class but doesn’t want to buy one because he will only use it for one semester.
 
 **Steps:**
+
 	1.	Nicolas searches for a calculator in the app.
 	2.	He finds several listings for rental calculators and selects one based on price and location.
 	3.	He contacts the owner through the in-app chat to confirm the rental conditions.
@@ -307,17 +309,38 @@ Requesting a Second-Hand Textbook
 Laura needs a specific economics textbook for her upcoming course, but she prefers to buy a used one thats cheaper than a new one.
 
 **Steps:**
+
 	1.	Laura opens the app and searches for the textbook using keywords and filters.
 	2.	She doesn’t find the exact book she needs, so she uses the "Request an Item" feature to post a listing.
 	3.	A seller sees Laura’s request and offers the book at a competitive price.
 	4.	Laura receives a notification and reviews the seller’s offer.
 	5.	She accepts the offer and completes the payment through the app.
 	6.	The app provides pickup details, and Laura meets with the seller to receive the book.
-        7.      She marks the transaction as completed and leaves a review for the seller.
+        7.	She marks the transaction as completed and leaves a review for the seller.
 	8.	The app provides pickup details, and Laura meets with the seller to receive the book.
  
 
 **Outcome:** Laura successfully finds the textbook without wasting time searching on multiple platforms, and the seller benefits from an easy sale.
+
+### Functional Scenario 4
+
+Selling Homemade Cookies as a Student Startup
+
+**Persona:** Daniel, a second semester business student and small business owner
+
+**Scenario Description:**
+Daniel runs a small business where he sells homemade cookies to students on campus. He wants to use the marketplace to reach more customers and increase his sales.
+
+**Steps:**
+
+
+	1.	Daniel opens the app and navigates to the Entrepreneurship section.
+	2.	He creates a listing for his cookies, uploads photos, and adds a description with pricing options.
+	3.	He enables the “Promote Listing” feature to boost visibility, paying a small fee for a featured spot.
+	4.	Students browsing the marketplace see his listing at the top of their feed.
+	5.	Interested buyers message him through the app or visit his Instagram page linked in the listing.
+	6.	He finalizes orders and arranges for delivery or campus pickup.
+        7.	The app tracks his sales, and he receives insights on which flavors are the most popular.
 
 # QS Quality Scenarios
 ## David Zamora
