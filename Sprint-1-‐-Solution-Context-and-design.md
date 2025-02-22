@@ -342,6 +342,42 @@ Daniel runs a small business where he sells homemade cookies to students on camp
 	6.	He finalizes orders and arranges for delivery or campus pickup.
 	7.	The app tracks his sales, and he receives insights on which flavors are the most popular.
 
+## David Ernesto Zamora Cortés
+
+### Functional Scenario 5
+**Finding a Last-Minute Rental for a Graduation Outfit** 
+**Persona:** Mateo, a final-year law student  
+
+**Scenario Description:**  
+Mateo forgot to get a suit for his graduation ceremony, and buying a new one is too expensive. He needs a last-minute rental.  
+
+**Steps:**  
+
+1.	Mateo searches for “formal wear rental” in the app.  
+2.	He filters by urgent availability and finds listings with same-day pickup options.  
+3.	He selects a suit in his size and messages the owner to confirm availability.  
+4.	The owner accepts, and Mateo makes an instant payment through the app.  
+5.	The app generates a rental agreement and provides pickup details.  
+6.	Mateo picks up the suit on time for his ceremony.  
+
+---
+### Functional Scenario 6
+**Offering Tutoring Services as a Student Startup**  
+
+**Persona:** Sebastián, a third-year economics student  
+
+**Scenario Description:**  
+Sebastián is struggling with advanced microeconomics and needs tutoring support to pass his upcoming exam. He wants to find a qualified tutor within the student marketplace.  
+
+**Steps:**  
+
+1.	Sebastián opens the app and navigates to the “Tutoring & Academic Support” section.  
+2.	He searches for “Microeconomics Tutors” and filters results by rating and price.  
+3.	He selects a tutor with high ratings and messages them for availability.  
+4.	The tutor responds, and they agree on a virtual or in-person session.  
+5.	Sebastián makes the payment securely through the app.  
+6.	After the session, he leaves a rating and review to help future students.  
+
 # QS Quality Scenarios
 ## David Zamora
 ### Quality Scenario 1
