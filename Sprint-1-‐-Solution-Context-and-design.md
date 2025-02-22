@@ -124,7 +124,7 @@ Beyond traditional listings, the app supports rentals, student businesses, and b
 | **SOLUTIONS**   | A marketplace app that would allow her to rent the guitar just for the semester or even just for her practice sessions. The price paid is just a fraction of the price of a new guitar. |
  
 
-# Context Canvas
+# Context Canvas (Group)
 
 ![image](https://github.com/user-attachments/assets/98580d4b-56f5-45db-9e47-1cc6d1b7b2e6)
 
@@ -183,7 +183,7 @@ Beyond traditional listings, the app supports rentals, student businesses, and b
 ![image](https://github.com/user-attachments/assets/22d1422a-075f-4666-9ee8-a18c82e2a02c)
  
 
-# Business question
+# Business question (Group)
 
 ## Type 1
 
@@ -243,7 +243,7 @@ Beyond traditional listings, the app supports rentals, student businesses, and b
 **Purpose:** Determines what factors influence purchases the most so sellers can optimize their listings accordingly.
  
 
-# VD Map
+# VD Map (Group)
 ![VDMAP (2)](https://github.com/user-attachments/assets/da9e5195-1bc8-49aa-93f4-9253f823d489)
 
 
