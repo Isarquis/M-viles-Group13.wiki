@@ -513,6 +513,26 @@ Internet Disconnection While Placing a Bid
 |Changes in the context| While the user is  filling out the information the app is in the process of storing the information before sending it to be processed. |
 |System reaction| It should connect adequately to the back-end in order to perform the necessary validations, in a correct and timely manner. |
 
+## Pablo R Santiago Peñaranda Urbina 
+### Quality Scenario 9
+
+| **Item**       | **Description** |
+|---------------|---------------|
+|Scenario name| Image Recognition Search Performance |
+|Quality attributes| Performance, Reliability |
+|App status and context| Users upload images to search for items during high traffic. |
+|Changes in the context| Simultaneous uploads slow down processing. |
+|System reaction| The app scales cloud resources, provides wait-time estimates, and notifies users when results are ready. |
+
+### Quality Scenario 10
+| **Item**       | **Description** |
+|---------------|---------------|
+|Scenario name| Security Breach Attempt During Payment |
+|Quality attributes| Security, Privacy |
+|App status and context| A user enters payment details; the app temporarily stores sensitive data. |
+|Changes in the context| A breach attempt intercepts transaction data. |
+|System reaction| The app encrypts data end-to-end, uses tokenization, and alerts security teams. Users are prompted to reset passwords if a threat is detected. |
+
 # Viva voce
 
 ## Natalia A. Ricaurte Pacheco
