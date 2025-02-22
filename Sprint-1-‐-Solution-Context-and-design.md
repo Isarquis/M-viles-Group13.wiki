@@ -361,6 +361,9 @@ Mateo forgot to get a suit for his graduation ceremony, and buying a new one is 
 5.	The app generates a rental agreement and provides pickup details.  
 6.	Mateo picks up the suit on time for his ceremony.  
 
+**Outcome:**  
+Mateo secures an affordable suit rental in time for his graduation, avoiding the high cost of a new suit.
+
 ---
 ### Functional Scenario 6
 **Offering Tutoring Services as a Student Startup**  
@@ -378,6 +381,9 @@ Sebastián is struggling with advanced microeconomics and needs tutoring support
 4.	The tutor responds, and they agree on a virtual or in-person session.  
 5.	Sebastián makes the payment securely through the app.  
 6.	After the session, he leaves a rating and review to help future students.  
+
+**Outcome:**  
+Sebastián finds the right tutoring support, improving his understanding of microeconomics and contributing to a better academic performance.
 
 # QS Quality Scenarios
 ## David Zamora
