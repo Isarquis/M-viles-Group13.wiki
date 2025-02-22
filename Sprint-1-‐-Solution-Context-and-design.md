@@ -554,4 +554,4 @@ Internet Disconnection While Placing a Bid
 https://sharing.clickup.com/9013611725/b/h/4-90132484080-2/5692e7208db9dc9
 
 # Ethics Video
-
+https://youtu.be/T10EO_fw-3M
