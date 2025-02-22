@@ -407,6 +407,27 @@ Internet Disconnection While Placing a Bid
 |Changes in the context|The user spends time checking the seller’s profile and past reviews, but there isn’t enough visible information to confirm trustworthiness. This may lead them to abandon the purchase.|
 |System reaction|The app highlights verified sellers with a badge, provides an easy-to-read summary of seller ratings, and showcases past successful transactions. |
 
+## Pablo Méndez 
+### Quality Scenario 7
+
+| **Item**       | **Description** |
+|---------------|---------------|
+|Scenario name| The user uses the search bar to try to find a material but the app take to long to respond. |
+|Quality attributes| Usability, performance |
+|App status and context| The app is not on an optimal state. |
+|Changes in the context| This could be caused by connectivity problems by the user or by the app being in an overloaded state. |
+|System reaction| The app should notify the user about potencial causes for the issue, while also saving the information for the query in order to execute as soon as posible. |
+
+### Quality Scenario 8
+
+| **Item**       | **Description** |
+|---------------|---------------|
+|Scenario name| The user is attempting to create an account.  |
+|Quality attributes| Security, usability |
+|App status and context| The app is connected to the Internet and is under normal conditions. |
+|Changes in the context| While the user is  filling out the information the app is in the process of storing the information before sending it to be processed. |
+|System reaction| It should connect adequately to the back-end in order to perform the necessary validations, in a correct and timely manner. |
+
 # Viva voce
 
 ## Natalia A. Ricaurte Pacheco
