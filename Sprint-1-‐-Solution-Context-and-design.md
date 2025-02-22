@@ -391,21 +391,21 @@ Internet Disconnection While Placing a Bid
 
 | **Item**       | **Description** |
 |---------------|---------------|
-|Scenario name| |
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+|Scenario name|User Gets Confused About How to Place a Bid|
+|Quality attributes|Usability, accessibility|
+|App status and context|A user wants to place a bid on a product but is unsure how the bidding process works. They hesitate and navigate between different sections of the app, trying to find instructions.|
+|Changes in the context|The user spends excessive time trying to understand the bidding feature, potentially leading to frustration or abandonment.|
+|System reaction|The app provides a clear, step-by-step guided tutorial or pop-up hints when a user first attempts to place a bid.|
 
 ### Quality Scenario 6
 
 | **Item**       | **Description** |
 |---------------|---------------|
-|Scenario name| |
-|Quality attributes||
-|App status and context||
-|Changes in the context||
-|System reaction||
+|Scenario name| User Is Uncertain About a Seller’s Trustworthiness |
+|Quality attributes|Trust, security, usability|
+|App status and context|A buyer finds a product listing but hesitates to proceed because they are unsure if the seller is reliable.|
+|Changes in the context|The user spends time checking the seller’s profile and past reviews, but there isn’t enough visible information to confirm trustworthiness. This may lead them to abandon the purchase.|
+|System reaction|The app highlights verified sellers with a badge, provides an easy-to-read summary of seller ratings, and showcases past successful transactions. |
 
 # Viva voce
 
