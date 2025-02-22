@@ -275,17 +275,17 @@ Steps:
 	4.	A buyer decides to purchase, and Juan marks the laptop as sold.
 	5.	The transaction is finalized through the app, and Juan hands over the laptop.
 
-Juan sells his laptop efficiently without needing to post on multiple platforms.
+Outcome: Juan sells his laptop efficiently without needing to post on multiple platforms.
 
 ### Functional Scenario 2
 Renting a Graphing Calculator for a Semester
 
-Persona: Nicolas, a second-semester engineering student
+**Persona:** Nicolas, a second-semester engineering student
 
-Scenario Description:
+**Scenario Description:**
 Nicolas needs a graphing calculator for his math class but doesn’t want to buy one because he will only use it for one semester.
 
-Steps:
+**Steps:**
 	1.	Nicolas searches for a calculator in the app.
 	2.	He finds several listings for rental calculators and selects one based on price and location.
 	3.	He contacts the owner through the in-app chat to confirm the rental conditions.
@@ -293,7 +293,31 @@ Steps:
 	5.	The app notifies them about the scheduled pickup.
 	6.	Nicolas picks up the calculator and marks the transaction as completed.
 
-Nicolas gets the calculator at a lower cost, and the owner earns money from renting it out.
+**Outcome:** Nicolas gets the calculator at a lower cost, and the owner earns money from renting it out.
+
+## Natalia A. Ricaurte Pacheco 
+
+### Functional Scenario 3
+
+Requesting a Second-Hand Textbook
+
+**Persona:** Laura, a first semester economics student
+
+**Scenario Description:**
+Laura needs a specific economics textbook for her upcoming course, but she prefers to buy a used one thats cheaper than a new one.
+
+**Steps:**
+	1.	Laura opens the app and searches for the textbook using keywords and filters.
+	2.	She doesn’t find the exact book she needs, so she uses the "Request an Item" feature to post a listing.
+	3.	A seller sees Laura’s request and offers the book at a competitive price.
+	4.	Laura receives a notification and reviews the seller’s offer.
+	5.	She accepts the offer and completes the payment through the app.
+	6.	The app provides pickup details, and Laura meets with the seller to receive the book.
+        7.      She marks the transaction as completed and leaves a review for the seller.
+	8.	The app provides pickup details, and Laura meets with the seller to receive the book.
+ 
+
+**Outcome:** Laura successfully finds the textbook without wasting time searching on multiple platforms, and the seller benefits from an easy sale.
 
 # QS Quality Scenarios
 ## David Zamora
