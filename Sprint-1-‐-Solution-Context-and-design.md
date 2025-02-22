@@ -210,13 +210,13 @@ PAS 12
 * How useful do you find the calendar notifications for tracking rental or purchase deadlines? <br>
 **Purpose:** The questions aims to understand if this inclusion adds value to the user.
  
-*How easy is it for you to coordinate and complete the pickup process when renting or buying an item?<br>
+* How easy is it for you to coordinate and complete the pickup process when renting or buying an item?<br>
 **Purpose:** Identifies pain points in scheduling, communication, or location arrangements that need improvement.
  
 * How easy was it for you to find the product you were looking for? Did it take more than 5 seconds? <br>
 **Purpose:** Measures the efficiency of the search functionality, helping identify if filters, keywords, or product organization need optimization.
  
-*How many steps did you go through before completing a purchase? Did you feel any were unnecessary? <br>
+* How many steps did you go through before completing a purchase? Did you feel any were unnecessary? <br>
 **Purpose:** Assesses the complexity of the buying process to detect unnecessary steps that may slow users down or cause drop-offs.
  
 * When you couldn’t find a product, was it clear where you could place a request or bid? How long did it take you to do so? <br>
@@ -316,7 +316,7 @@ Laura needs a specific economics textbook for her upcoming course, but she prefe
 	4.	Laura receives a notification and reviews the seller’s offer.
 	5.	She accepts the offer and completes the payment through the app.
 	6.	The app provides pickup details, and Laura meets with the seller to receive the book.
-        7.	She marks the transaction as completed and leaves a review for the seller.
+	7.	She marks the transaction as completed and leaves a review for the seller.
 	8.	The app provides pickup details, and Laura meets with the seller to receive the book.
  
 
@@ -340,7 +340,7 @@ Daniel runs a small business where he sells homemade cookies to students on camp
 	4.	Students browsing the marketplace see his listing at the top of their feed.
 	5.	Interested buyers message him through the app or visit his Instagram page linked in the listing.
 	6.	He finalizes orders and arranges for delivery or campus pickup.
-        7.	The app tracks his sales, and he receives insights on which flavors are the most popular.
+	7.	The app tracks his sales, and he receives insights on which flavors are the most popular.
 
 # QS Quality Scenarios
 ## David Zamora
