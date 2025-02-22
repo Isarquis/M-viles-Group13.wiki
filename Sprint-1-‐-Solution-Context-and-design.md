@@ -346,6 +346,7 @@ Daniel runs a small business where he sells homemade cookies to students on camp
 
 ### Functional Scenario 5
 **Finding a Last-Minute Rental for a Graduation Outfit** 
+
 **Persona:** Mateo, a final-year law student  
 
 **Scenario Description:**  
