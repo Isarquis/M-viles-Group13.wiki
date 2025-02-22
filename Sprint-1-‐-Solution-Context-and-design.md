@@ -17,124 +17,112 @@ The university marketplace app provides a structured, secure, and efficient plat
 Beyond traditional listings, the app supports rentals, student businesses, and bidding, allowing users to request specific items and propose prices. Smart features like image recognition and geolocation matching enhance searchability, while the platform promotes sustainability by reducing waste and supporting student entrepreneurship.
 # Problems-Alternative-Solutions(PAS)
  
-Natalia A. Ricaurte Pacheco
----
-PAS 1 
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   | She needs a lab coat for a class, but finding one to rent is a nightmare. She spends hours checking WhatsApp groups and asking classmates, but either no one responds, or the options are too far away. It’s frustrating, and she ends up buying a new one, even though she’ll only use it for a few weeks. |
-| **ALTERNATIVES** | She asks classmates if they have extra materials or checks different communication sites like WhatsApp and Facebook groups to see if they have what she's looking for. |
-| **SOLUTIONS**  | A university marketplace app that allows students to rent and buy academic materials easily. The app includes filters by location and course, verified listings, and a messaging system to quickly connect with owners. |
+### PAS 1 – Natalia A. Ricaurte Pacheco
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | She needs a lab coat for a class, but finding one to rent is a nightmare. She spends hours checking WhatsApp groups and asking classmates, but either no one responds, or the options are too far away. It’s frustrating, and she ends up buying a new one, even though she’ll only use it for a few weeks. |
+| **ALTERNATIVES** | - Ask classmates if they have extra lab coats.<br>- Check WhatsApp groups for available rentals.<br>- Search Facebook groups for lab coat rentals.<br>- **Solution Alternative:** Use a university marketplace app to rent lab coats easily. |
+| **SOLUTIONS**   | A university marketplace app that allows students to rent and buy academic materials easily. The app includes filters by location and course, verified listings, and a messaging system to quickly connect with owners. |
 
 ---
-PAS 2
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   | "He has a bunch of old textbooks and lab equipment taking up space, but selling them is a hassle. He posts in Facebook groups, but people either ghost him or try to negotiate ridiculous prices."|
-| **ALTERNATIVES** | "He posts in multiple Facebook and WhatsApp groups, and tries to sell to more students." |
-| **SOLUTIONS**  | A dedicated university marketplace where students can list, buy, and sell academic materials easily. The app includes price suggestions, buyer/seller ratings, and a direct messaging system to speed up transactions. |
+
+### PAS 2 – Natalia A. Ricaurte Pacheco
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | "He has a bunch of old textbooks and lab equipment taking up space, but selling them is a hassle. He posts in Facebook groups, but people either ghost him or try to negotiate ridiculous prices." |
+| **ALTERNATIVES** | - Post in multiple Facebook groups.<br>- Share listings in various WhatsApp groups.<br>- Utilize campus bulletin boards.<br>- **Solution Alternative:** Use a dedicated university marketplace for listing, buying, and selling academic materials with features like price suggestions and ratings. |
+| **SOLUTIONS**   | A dedicated university marketplace where students can list, buy, and sell academic materials easily. The app includes price suggestions, buyer/seller ratings, and a direct messaging system to speed up transactions. |
 
 ---
-Pablo R Santiago Peñaranda 
----
-PAS 3
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   |"She needs tutoring for a challenging course but struggles to find a reliable tutor. She asks around in class and checks social media groups, but the tutors are either unavailable, too expensive, or unqualified. This leaves her feeling stressed and unsure about her academic performance."|
-| **ALTERNATIVES** | "She asks classmates for recommendations, searches for tutors on social media platforms, or tries to find free online resources, which may not be tailored to her specific needs." |
-| **SOLUTIONS**  |A university marketplace app that gives the opportunity to students to provide their services. The app includes profiles with qualifications, reviews, and pricing. This ensures students can find affordable, reliable, and qualified services for their needs.|
+
+### PAS 3 – Pablo R Santiago Peñaranda
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | "She needs tutoring for a challenging course but struggles to find a reliable tutor. She asks around in class and checks social media groups, but the tutors are either unavailable, too expensive, or unqualified. This leaves her feeling stressed and unsure about her academic performance." |
+| **ALTERNATIVES** | - Ask classmates for tutoring recommendations.<br>- Search for tutors on social media platforms.<br>- Rely on free online tutoring resources that may be generic.<br>- **Solution Alternative:** Use a university marketplace app that provides detailed tutor profiles with qualifications, reviews, and pricing. |
+| **SOLUTIONS**   | A university marketplace app that gives the opportunity to students to provide their services. The app includes profiles with qualifications, reviews, and pricing. This ensures students can find affordable, reliable, and qualified services for their needs. |
 
 ---
-PAS 4
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   |"He wants to rent a graphing calculator for a semester but doesn’t want to buy one. He checks with friends and posts in WhatsApp groups, but no one has one available. He ends up borrowing one from a classmate, but it’s inconvenient and unreliable."|
-| **ALTERNATIVES** | "He asks friends or classmates if they have a spare calculator, posts in WhatsApp or Facebook groups, or considers buying a new one despite the high cost."|
-| **SOLUTIONS**  |A university marketplace app that allows students to rent academic tools like calculators, lab equipment, or other materials. The app includes a rental system with clear terms, availability filters, and a secure payment process, making it easy for students to find and rent what they need for a specific period.|
+
+### PAS 4 – Pablo R Santiago Peñaranda
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | "He wants to rent a graphing calculator for a semester but doesn’t want to buy one. He checks with friends and posts in WhatsApp groups, but no one has one available. He ends up borrowing one from a classmate, but it’s inconvenient and unreliable." |
+| **ALTERNATIVES** | - Ask friends or classmates for a spare calculator.<br>- Post inquiries in WhatsApp groups.<br>- Look for listings in Facebook groups.<br>- **Solution Alternative:** Use a university marketplace app that enables renting academic tools with clear terms, availability filters, and secure payments. |
+| **SOLUTIONS**   | A university marketplace app that allows students to rent academic tools like calculators, lab equipment, or other materials. The app includes a rental system with clear terms, availability filters, and a secure payment process, making it easy for students to find and rent what they need for a specific period. |
 
 ---
-Isabella Sarquis Buitrago
----
-PAS 5
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   |"She takes too long to respond to interested customers on Instagram or WhatsApp because the information is not centralized. Since she doesn’t reply immediately, she loses potential customers. This is challenging because getting new customers is already difficult for starting business."|
-| **ALTERNATIVES** |  "She constantly checks all her social media accounts, direct messages, and comments on the profiles where she promotes her business. When she finds an interested user, she manually sends them product information. To stay updated, she keeps notifications on for all her social media platforms, but this process is time-consuming and inefficient."|
-| **SOLUTIONS**  |A marketplace application where customers can communicate directly with the seller or entrepreneur through a direct chat or a WhatsApp API. The app would also notify the seller when a potential customer is interested, allowing them to respond as fast as possible. The app would also allow the potential client to check information of the product without contacting the seller. |
+
+### PAS 5 – Isabella Sarquis Buitrago
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | "She takes too long to respond to interested customers on Instagram or WhatsApp because the information is not centralized. Since she doesn’t reply immediately, she loses potential customers. This is challenging because getting new customers is already difficult for starting business." |
+| **ALTERNATIVES** | - Manually check multiple social media accounts for messages.<br>- Respond individually to direct messages and comments.<br>- Rely on notifications from different platforms, which is inefficient.<br>- **Solution Alternative:** Use a marketplace app that centralizes communications via direct chat and automated notifications, allowing customers to view product information without direct contact. |
+| **SOLUTIONS**   | A marketplace application where customers can communicate directly with the seller or entrepreneur through a direct chat or a WhatsApp API. The app notifies the seller when a potential customer is interested, allowing them to respond quickly, and lets the customer check product details without direct contact. |
 
 ---
-PAS 6
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   |"The physical spot she used to promote her business now has new regulations, making it harder for her to attract new customers through traditional methods."|
-| **ALTERNATIVES** |  "She promotes her products by posting regularly on social media through posts, stories, and videos. She does this daily or at least three times a week. However, this process is exhausting because if she stops posting the algorithm won't recommend her profile, making it even harder to gain new customers."|
-| **SOLUTIONS**  |A marketplace app where businesses can be promoted effectively. Users can find specific businesses by searching with keywords, and an exclusive business search engine makes it easier for entrepreneurs to grow and reach new customers.|
+
+### PAS 6 – Isabella Sarquis Buitrago
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | "The physical spot she used to promote her business now has new regulations, making it harder for her to attract new customers through traditional methods." |
+| **ALTERNATIVES** | - Promote products by posting regularly on social media (posts, stories, and videos).<br>- Depend on constant social media engagement to stay visible.<br>- Use word-of-mouth promotion, which is limited.<br>- **Solution Alternative:** Use a marketplace app that promotes businesses effectively via a dedicated search engine and keyword-based discovery. |
+| **SOLUTIONS**   | A marketplace app where businesses can be promoted effectively. Users can find specific businesses by searching with keywords, and an exclusive business search engine makes it easier for entrepreneurs to grow and reach new customers. |
 
 ---
-Pablo Méndez Morales
----
-PAS 7
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   |"She is an entrepreneur who wants to incur in the selling academic materials market. She already has managed to aquire different deals with distributors, but is having issues promoting her enterprise to students."|
-| **ALTERNATIVES** |"She has used an Instagram page to promote her business but with mixed results. Lately she has resorted to the "voz a voz" and physical flyers."|
-| **SOLUTIONS**  |The application we are developing can promote different businesses depending on what products they are selling. Is an opportunity for new and upcoming business to be known by new students.|
+
+### PAS 7 – Pablo Méndez Morales
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | "She is an entrepreneur who wants to incur in the selling academic materials market. She already has managed to acquire different deals with distributors, but is having issues promoting her enterprise to students." |
+| **ALTERNATIVES** | - Use an Instagram page to promote her business, though results are mixed.<br>- Rely on word-of-mouth promotion.<br>- Distribute physical flyers with limited reach.<br>- **Solution Alternative:** Use a university marketplace app that promotes businesses based on their products, enhancing visibility among students. |
+| **SOLUTIONS**   | The application we are developing can promote different businesses depending on what products they are selling. It is an opportunity for new and upcoming businesses to be known by new students. |
 
 ---
-PAS 8
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   |"His classes require him to buy different materials, in his search he has found several diferent potencial stores but he doesn't know how to compare between them. Talking with his classmates only gets him so far, he sometimes has to take the risk of buying from a store and hope for the best."|
-| **ALTERNATIVES** |"Besides talking with his fellow classmates, he looks for reviews for the stores(which may or may not exist) and sometimes buying small materials as a 'test'. He finds it cumbersome and annoying."|
-| **SOLUTIONS**  |The Market place app centralizes the reviews for a store or provider. This allows interested students take an informed choice.|
+
+### PAS 8 – Pablo Méndez Morales
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | "His classes require him to buy different materials, in his search he has found several different potential stores but he doesn't know how to compare between them. Talking with his classmates only gets him so far, he sometimes has to take the risk of buying from a store and hope for the best." |
+| **ALTERNATIVES** | - Ask classmates for store recommendations.<br>- Search for store reviews online, which may be unreliable.<br>- Purchase small items as a test, which is cumbersome.<br>- **Solution Alternative:** Use a marketplace app that centralizes reviews and ratings for stores or providers, enabling more informed purchasing decisions. |
+| **SOLUTIONS**   | The marketplace app centralizes the reviews for a store or provider. This allows interested students to make an informed choice. |
 
 ---
-Nicolas Riveros Velandia
----
-PAS 9
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   |“She wants to buy a used laptop for her engineering courses but finds it difficult to compare options. Many listings on social media lack technical specifications, and she is unsure if the sellers are trustworthy. This makes her hesitant and slows down the process.”|
-| **ALTERNATIVES** |She asks friends or professors for recommendations, but options are limited, or she considers buying a new laptop but finds the prices too high for her budget.|
-| **SOLUTIONS**  |A university marketplace app with verified second-hand electronics listings. Features include condition-based filters (e.g., battery health, processor speed) and seller verification|
+
+### PAS 9 – Nicolas Riveros Velandia
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | “She wants to buy a used laptop for her engineering courses but finds it difficult to compare options. Many listings on social media lack technical specifications, and she is unsure if the sellers are trustworthy. This makes her hesitant and slows down the process.” |
+| **ALTERNATIVES** | - Ask friends or professors for laptop recommendations, though choices are limited.<br>- Consider buying a new laptop, which is too costly.<br>- Rely on social media listings that lack detailed specifications.<br>- **Solution Alternative:** Use a university marketplace app with verified second-hand electronics listings, complete with detailed technical specifications and seller verification. |
+| **SOLUTIONS**   | A university marketplace app with verified second-hand electronics listings. Features include condition-based filters (e.g., battery health, processor speed) and seller verification. |
 
 ---
-PAS 10
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   |“He needs access to an extra software tool that would help him with his coursework, but the university does not provide it. Buying a full license is too expensive for just a few assignments, and free alternatives lack key features.”|
-| **ALTERNATIVES** |He searches for free or trial versions but finds that they have restrictions or watermarks, he considers splitting the cost with classmates, but managing shared access is complicated. Or, he tries to complete assignments without the tool, but this makes his work less efficient and of lower quality.|
-| **SOLUTIONS**  |A platform for students to rent or share licensed software through verified university accounts, reducing costs and ensuring fair access.|
+
+### PAS 10 – Nicolas Riveros Velandia
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | “He needs access to an extra software tool that would help him with his coursework, but the university does not provide it. Buying a full license is too expensive for just a few assignments, and free alternatives lack key features.” |
+| **ALTERNATIVES** | - Search for free or trial versions that have restrictions or watermarks.<br>- Consider splitting the cost with classmates, though managing shared access is challenging.<br>- Attempt to complete assignments without the tool, which compromises quality.<br>- **Solution Alternative:** Use a platform for students to rent or share licensed software via verified university accounts, ensuring legal, cost-effective access. |
+| **SOLUTIONS**   | A platform for students to rent or share licensed software through verified university accounts, reducing costs and ensuring fair access. |
 
 ---
-David Zamora
----
-PAS 11
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   |He wants to print some documents for a project, and he is looking for a fast and unexpensive option|
-| **ALTERNATIVES** |Asks her friends about places that offer those services and  search for places near the university in maps, but the prices are not listed.|
-| **SOLUTIONS**  |A bidding feature in a movile app that allows him to place his necesity for impression and he recieves offers from many people that can print for him. |
+
+### PAS 11 – David Zamora
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | He wants to print some documents for a project, and he is looking for a fast and inexpensive option. |
+| **ALTERNATIVES** | - Ask friends for recommendations on local printing services.<br>- Search for printing shops near the university using maps, though prices are unclear.<br>- Visit local stores without prior cost information.<br>- **Solution Alternative:** Use a bidding feature in a mobile app to post printing needs and receive offers from multiple providers. |
+| **SOLUTIONS**   | A bidding feature in a mobile app that allows him to place his need for printing and receive offers from many people that can print for him. |
 
 ---
-PAS 12
- 
-| **List**       | **Description** |
-|---------------|---------------|
-| **PROBLEM**   |She is looking for a guitar to practice during the semester, but getting a new one might be expensive|
-| **ALTERNATIVES** |She looks for guitars on the internet and discovers the prices for new guitars. Then she asks her family and friends if they know people that are selling used guitars. She ends up buying a new one.|
-| **SOLUTIONS**  |A marketplace app, would allow her to rent the guitar just for the semester or even just for her practicing sessions. The price that would be paid is just a fraction of the price of a new guitar|
+
+### PAS 12 – David Zamora
+| **List**       | **Description** |
+|----------------|-----------------|
+| **PROBLEM**    | She is looking for a guitar to practice during the semester, but getting a new one might be expensive. |
+| **ALTERNATIVES** | - Search online for new guitar prices, which are high.<br>- Ask family and friends if they know of used guitars for sale.<br>- Consider buying a new guitar due to the scarcity of rental options.<br>- **Solution Alternative:** Use a marketplace app that allows renting a guitar for the semester or practice sessions at a fraction of the cost of a new one. |
+| **SOLUTIONS**   | A marketplace app that would allow her to rent the guitar just for the semester or even just for her practice sessions. The price paid is just a fraction of the price of a new guitar. |
+ 
 
 # Context Canvas
 
