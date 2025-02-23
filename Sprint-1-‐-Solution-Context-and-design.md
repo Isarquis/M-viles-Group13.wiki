@@ -748,7 +748,7 @@ https://se4ma.gitbook.io/book/chapter4/on-the-scene-describing-how-personas-inte
 
 
 
-### Design processes and artifact to convert observations into solutions
+
 
 
 ## Pablo Méndez
