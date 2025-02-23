@@ -728,6 +728,8 @@ A value proposition is a positioning statement that explains what benefit you pr
 
 https://bloqueneon.uniandes.edu.co/d2l/le/lessons/334343/topics/2377224
 
+### Quality and functional scenarios
+
 A scenario contain three key elements: (i) what the persona is doing, (ii) the system reaction, (iii) the execution context (or context at runtime). Remember that the internal state (e.g., variables states) of an app is also part of its context. Lets take a look in the definition of both types of scenarios:
 
 Functional scenarios are described like user stories (easy cake), i.e., functional scenarios are focused more on how a persona uses the app. So, functional scenarios are very similar to the features described in the canvas. However, those scenarios are more verbose, and contain more "real" data and context. When describing the functional scenarios you must impersonate a persona. You can use the same templates we described previously for listing features in the context canvas. Functional scenarios must describe a path followed by a persona through single or multiple features.
@@ -744,9 +746,10 @@ Quality scenarios are described using the following template:
 
 https://se4ma.gitbook.io/book/chapter4/on-the-scene-describing-how-personas-interact-with-your-app
 
-### Quality and functional scenarios
+
 
 ### Design processes and artifact to convert observations into solutions
+
 
 ## Pablo Méndez
 
