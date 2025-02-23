@@ -412,6 +412,50 @@ Laura needs a specific economics textbook but wants to avoid unreliable sellers 
 
 **Outcome:** Laura purchases the textbook from a trusted seller quickly, avoiding scams or inflated prices.
 
+## Isabella Sarquis Buitrago 
+
+### Functional Scenario 9
+
+Searching for a rare textbook through bidding
+
+**Persona:** Carlos, an economics student struggles to find a rare textbook for his Macreeconomics class. 
+
+**Scenario Description:**
+Carlos searches for the book in the marketplace but as he can not find it, he creates a bid to insentivate possible sellers. 
+
+**Steps:**
+
+	1.	Carlos selects "Request an item" and enters the book title, auther and edition.
+	2.	He sets the price he is willing to pay (70.000COP)
+	3.	After 2 days, Raul responds and offers him the book for 70.000COP
+	4.	Daniela makes another offer to Carlos and gives him the book for 65.000COP.
+	5.	Carlos selects Daniela's book as it is cheaper. 
+	6.	He contacts Daniela and completes the payment process. 
+
+**Outcome:** Carlos gets the book he needs at a fair after not finding it. 
+
+### Functional Scenario 10
+
+Dealing with a dispute for a damage item
+
+**Persona:** Emma, a student who bought a used calculator but recieved a broken one
+
+**Scenario Description:**
+Emma bought a calculator for 50.000 COP but when she tried to used it, the display was not working correctly. She files a dispute in the app via comments.
+
+**Steps:**
+
+	1.	Emma gives a bad review to the seller and uploads a comment on the his profile.
+	2.	She uploads evidence that the calculator does not work well and asks for her money back.
+	3.	The seller denies responsability.
+	4.	Emma writes to the app regulators asking for a refund.
+	5.	The app moderators check Emma's case and the evidence she has provided. 
+	6.	Emma recieves a refund. 
+	7.	The seller is warned and banned if he does not refund the money.
+ 
+
+**Outcome:** Emma gets her money back and the seller is punished for scamming a buyer. 
+
 # QS Quality Scenarios
 ## David Zamora
 ### Quality Scenario 1
