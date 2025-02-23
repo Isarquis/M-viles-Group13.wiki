@@ -751,12 +751,16 @@ https://se4ma.gitbook.io/book/chapter4/on-the-scene-describing-how-personas-inte
 
 
 
-## Pablo Méndez
+## Isabella Sarquis Buitrago
+## Questions 
+Questions are made thinking of the user experience and the conditions the app will have to respond to. Each type of question was fundamental to either add and evaluate features or understand how the app should work considering the environment and the context.  
+The VD map helped us to visualize the features the app needed to have in a technical way. It structured ideas and integrated information bases to organize data. 
+
 
 ### Empathy Maps, PAS, Context Canvas
-
+Personas, empathy maps, PAS and context canvas were made from the interviews made to the user. This allowed us to understand the problems and the actual necessities of the client. The context canvas reunites all the findings from the personas, empathy maps and PAS, reflecting the use of smart features with specific purposes to support the user’s needs. 
 ### Quality and functional scenarios
-
+With the purpose of designing a functional application, the scenarios where key to deciding the quality attributes that each feature needs to accomplish. As our app is a university marketplace it was important to identify which aspects are non-negotiable, such as availability and usability. Also, the functional scenarios where useful to understand what the user wants and how he interacts with the application, this was reinforced with the guerilla interviewing methodology made in class, which gave us feedback on how the user works with the application and who he expects it to work. 
 ### Design processes and artifact to convert observations into solutions
 
 
