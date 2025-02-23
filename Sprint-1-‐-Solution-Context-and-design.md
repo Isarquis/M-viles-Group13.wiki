@@ -528,7 +528,7 @@ Internet Disconnection While Placing a Bid
 
 ### Quality and functional scenarios
 
-**Functional scenarios **
+**Functional scenarios**
 
 * One example is Requesting a Second-Hand Textbook (Laura), which helps students find affordable books and connect with sellers more easily. The decision to include the "Request an Item" feature was made to handle cases where a search is unsuccessful, whether because the item is currently rented or unavailable. The moment it becomes available, the system notifies the user, reducing the need for repeated searches.
 
