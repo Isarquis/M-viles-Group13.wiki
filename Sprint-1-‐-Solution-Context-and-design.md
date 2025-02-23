@@ -524,7 +524,7 @@ Internet Disconnection While Placing a Bid
 |---------------|---------------|
 |Scenario name| Seller's phone runs out of storage when uploading a product image |
 |Quality attributes| Availability |
-|App status and context| A seller is uploading photos of the object he wants to sell; The seller's phone has low storage space, which afeccts the image uploading process |
+|App status and context| A seller is uploading photos of the object he wants to sell; The seller's phone has low storage space, which afects the image uploading process |
 |Changes in the context| The user tries to upload multiple high resolution images but he can not select all of them due to lack of storage |
 |System reaction| The app compresses the images before uploading them, saves the images that were able to be uploaded and notifies the user that he has not enough space to upload more photos |
 
@@ -532,9 +532,9 @@ Internet Disconnection While Placing a Bid
 
 | **Item**       | **Description** |
 |---------------|---------------|
-|Scenario name| International studen faces language barriers when using the app |
+|Scenario name| International student faces language barriers when using the app |
 |Quality attributes| Usability |
-|App status and context| An exchange student from Russia wants to rent a calulus book to study for his midterm. |
+|App status and context| An exchange student tries to use the app.|
 |Changes in the context| The student has difficulties to understand the description of the item, navigate the app and contact the seller. |
 |System reaction| The app detects the language of the user's phone and translates the interface to make it easier for the student to navigate. |
 
