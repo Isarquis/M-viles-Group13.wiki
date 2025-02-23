@@ -528,6 +528,18 @@ Internet Disconnection While Placing a Bid
 
 ### Quality and functional scenarios
 
+**Functional scenarios **
+
+* One example is Requesting a Second-Hand Textbook (Laura), which helps students find affordable books and connect with sellers more easily. The decision to include the "Request an Item" feature was made to handle cases where a search is unsuccessful, whether because the item is currently rented or unavailable. The moment it becomes available, the system notifies the user, reducing the need for repeated searches.
+
+* Another example is Selling Homemade Cookies (Daniel), designed to support student entrepreneurship through promoted listings and customer engagement tools. Sales tracking and order management features were added to help entrepreneurs grow their businesses more effectively.
+
+**Quality scenarios**
+
+* User Gets Confused About How to Place a Bid addresses usability issues that could lead to frustration and abandonment. To improve clarity, we implemented step-by-step guided tutorials and pop-up hints for first-time users.
+
+* Similarly, User Is Uncertain About a Seller’s Trustworthiness tackles the issue of low transaction completion rates due to a lack of trust. To boost confidence, we highlight verified sellers, display seller ratings, and showcase successful past transactions, ensuring a more reliable marketplace experience.
+
 ### Design processes and artifact to convert observations into solutions
 
 
