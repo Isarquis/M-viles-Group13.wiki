@@ -550,6 +550,18 @@ Internet Disconnection While Placing a Bid
 
 ### Design processes and artifact to convert observations into solutions
 
+
+## Nicolas Riveros Velandia
+
+### Questions + VD map
+
+### Persona, empathy maps, PAS, context canvas
+
+### Quality and functional scenarios
+
+### Design processes and artifact to convert observations into solutions
+
+
 # Kanban Board
 https://sharing.clickup.com/9013611725/b/h/4-90132484080-2/5692e7208db9dc9
 
