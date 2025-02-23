@@ -660,8 +660,64 @@ This app transforms academic resource management by solving real problems, savin
 
 
 ### Questions + VD map
+The questions were formulated given the basic principles for each type. 
+Type 1: App’s telemetry
+Type 2: Direct user experience improvement
+Type 3: New or deprecated/updated features
+Type 4: Benefits from data
+Type 5: combination of two or more types
+
+https://se4ma.gitbook.io/book/chapter4/information_knowledge_in_our_mobile_context
+
+The visualization data map was created using the best practices described in 
+https://se4ma.gitbook.io/book/chapter4/the-visualization-data-map
+
+You can start by determining the "business objectives" and a simple way for defining the objectives is to make a list of the questions that should be answered with the analytics engine. For example, if you are designing an app for bikers, some of the questions supported by the analytics engine are: what are the most frequent paths followed by bikers?, What are the rush hours in Bogotá for bikers? What are the most dangerous routes/zones for bikers?, etc.. .
+Given the questions you expect to answer with your analytics engine, in a first iteration of the map each question is represented by a question node; the question can be answered with a chart, message, notification, or a textual report that is the visualization node. Then you have to identify what information, what sources you need to answer the question, raw data node. Then, you have to identify what type of processing you need to do from this raw source to make possible the visualization, with a aggregated/generated information node, this node can represent, filtering information, deleting information, adding information, calculating averages, maximums and minimums, etc..
+
+
 
 ### Persona, empathy maps, PAS, context canvas
+Personas
+
+The personas were defined according to the definition 
+A persona is a fictional profile that represents a particular audience segment (i.e., a users group). It is a way to personify your users with the purpose of promoting collaborative work in your team around a given persona. A "persona" helps you to empathize and to create "hypotheses" about a set of representative users that will contribute to identify situations problems that are suitable for being improved/fixed. … 
+https://se4ma.gitbook.io/book/chapter3/personas
+
+Empathy maps
+We define our users in a canvas from the point of view of what they think, see, feel, and do
+
+https://se4ma.gitbook.io/book/chapter3/empathy-map
+
+Context canvas
+
+The context canvas helps us understand the context on which personas will use our product. The context canvas is organized in three columns, that describe aspects related to the personas, the app, and the backend services required by the app. Its purpose is to help you to identify how your app interacts with the context, i.e., (i) how the app is used by the personas and how is the interaction (e.g., via gestures, sensors), (ii) how the app interacts with the device and other apps in the device, and (iii) how the app interacts with the backend services. The context canvas is also a design artifact very useful to identify quality/contextual scenarios and the constraints imposed on the app.
+
+https://se4ma.gitbook.io/book/chapter3/the-context-canvas
+
+
+PAS
+
+We defined PAS as a list in which problem, alternatives and the solution that personas take.  Each solution has a value proposition and the sum of all value propositions (of each solution for each problem) is the whole system value proposition.  
+
+![image](https://github.com/user-attachments/assets/1368c4d8-df0c-4605-a3f8-f342b9812549)
+
+A value proposition is a positioning statement that explains what benefit you provide, for whom, and how you do it uniquely well. It describes your target buyer, the pain point you solve, and why you’re distinctly better than the alternatives.
+
+https://bloqueneon.uniandes.edu.co/d2l/le/lessons/334343/topics/2377224
+
+A scenario contain three key elements: (i) what the persona is doing, (ii) the system reaction, (iii) the execution context (or context at runtime). Remember that the internal state (e.g., variables states) of an app is also part of its context. Lets take a look in the definition of both types of scenarios:
+Functional scenarios are described like user stories (easy cake), i.e., functional scenarios are focused more on how a persona uses the app. So, functional scenarios are very similar to the features described in the canvas. However, those scenarios are more verbose, and contain more "real" data and context. When describing the functional scenarios you must impersonate a persona. You can use the same templates we described previously for listing features in the context canvas. Functional scenarios must describe a path followed by a persona through single or multiple features.
+Quality scenarios should be described from a potential race condition: what if the phone is running out of memory? what if the luminosity is very low? what if a lot of data is pushed to the server? what if the user is blind? what if...? Your scenarios must cover all the quality attributes related to your app (i.e., accessibility, usability, performance, eventual connectivity, resilience, availability, scalability, security, internationalization, GUI responsiveness, etc.).
+
+Quality scenarios are described using the following template:
+•	Scenario name
+•	Quality attributes involved in the scenario
+•	App status and context
+•	Changes in the context (includes what the persona is doing)
+•	System reaction to the changes in the context
+
+https://se4ma.gitbook.io/book/chapter4/on-the-scene-describing-how-personas-interact-with-your-app
 
 ### Quality and functional scenarios
 
