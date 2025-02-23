@@ -456,6 +456,41 @@ Emma bought a calculator for 50.000 COP but when she tried to used it, the displ
 
 **Outcome:** Emma gets her money back and the seller is punished for scamming a buyer. 
 
+## Pablo Méndez
+### Functional Scenario 11
+Buying leftover materials from another student
+Persona: Esteban, first semester design student
+
+Scenario Description:
+Esteban needs to buy some specific materials for his classes and doesn't mind if they are not new.
+
+Steps:.
+
+	1.	Esteban opesn the app and goes to the search tab, there he looks for what he needs.
+	2.	He looks for the available options and their characteristics.
+	3.	He finds a great offer for the materials he is looking for, he detail page tells him that they have been used.
+	4.	He contacts the seller.
+	5.	He is able to buy the materials on time allowing him to be ready for his course.
+
+Outcome: He aquires the materials he needs at a fraction of their usual cost and at basically the same quality.
+
+### Functional Scenario 12
+A student has leftover cables from a circuits class and sells them
+Persona: Jose, third semester of Electrical engineering
+
+Scenario Description:
+He bought several parts for a class he had a couple of semesters ago, currently they are laying around and not seeing to much use. He would like to get rid of them.
+
+Steps:.
+
+	1.	He opens the app and goes to the "Listing" part.
+	2.	Then he fills the info and lists the parts he wants to sell.
+	3.	After a while, he recieves an offer that he accepts.
+	4.	The buyer and him agree on a metting place and the transaction takes place.
+	5.	He returns home after this meeting.
+
+Outcome: He is able to get rid of the Materials while also having a profit.
+
 # QS Quality Scenarios
 ## David Zamora
 ### Quality Scenario 1
@@ -632,7 +667,7 @@ This app transforms academic resource management by solving real problems, savin
 
 ### Design processes and artifact to convert observations into solutions
 
-## Pablo R Santiago Peñaranda Urbina
+## Pablo Méndez
 
 ### Empathy Maps, PAS, Context Canvas
 
