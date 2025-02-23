@@ -637,7 +637,29 @@ This app transforms academic resource management by solving real problems, savin
 
 ### Questions + VD map
 
+Type 1: Performance and scalability that evaluates the system’s efficiency in handling queries.
+Type 2: User Experience and Process optimization identifies friction points in product searches, rentals, and the checkout process.
+Type 3: Feature Engagement and Security, Measures how users interact with marketplace tools and the level of trust in transactions.
+Type 4: Market Trends and pricing that Helps sellers adjust their strategies based on demand.
+Type 5: Engagement and optimization and analyzes user behavior to improve navigation and increase conversions.
+
+The VD Map was structured using a combination of Top-down and Bottom-up approaches to define key questions and ensure data is properly aggregated into meaningful insights. The three main databases supporting this analysis are User DB, which tracks interactions, feature usage, and session durations, Product DB, which records listings, searches, and user engagement., Transactions DB, which monitors payments, completed purchases, abandoned carts, and fraud reports.
+
 ### Persona, empathy maps, PAS, context canvas
+
+The solution’s context was defined through user research, using Personas, Empathy Maps, PAS (Problem-Alternative-Solution), and the Context Canvas. These elements structured the app’s user-centered design.
+
+**Personas**
+Representative user profiles were created, including Andrea Torres (academic materials seller), Alejandro Ríos (data analyst), and a computer science student looking for a second-hand laptop. These profiles helped identify key needs, motivations, and frustrations.
+
+**Empathy Maps**
+User thoughts, feelings, and behaviors were analyzed to uncover issues such as lack of trust in sellers, disorganized social media listings, and difficulties finding affordable products.
+
+**PAS (Problem-Alternative-Solution)**
+Real problems were documented, such as the struggle to rent lab coats or sell textbooks, along with current alternatives like WhatsApp and Facebook groups. The analysis confirmed these options were inefficient and unreliable, validating the need for a centralized marketplace.
+
+**Context Canvas**
+Key factors were mapped, including market competitors (Facebook Marketplace, WhatsApp, MercadoLibre), necessary integrations (calendar, maps, messaging), and technical constraints. This helped define differentiating features, such as user verification, advanced filters, and a notification system.
 
 ### Quality and functional scenarios
 
