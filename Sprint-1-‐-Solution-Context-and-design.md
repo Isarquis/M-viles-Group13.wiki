@@ -767,6 +767,13 @@ https://se4ma.gitbook.io/book/chapter4/on-the-scene-describing-how-personas-inte
 
 ### Design processes and artifact to convert observations into solutions
 
+This app addresses the inefficiencies students face when buying, selling, or renting academic materials. Students often waste hours in disorganized social media groups or negotiating unreliable deals. For example, as an example of a PAS setting, students struggle with renting lab equipment, like lab coats, or selling books and materials they no longer need. The app solves these problems by creating an organized marketplace with features like bidding, geolocation, and verified seller badges, making transactions easier and more trustworthy.
+
+The design of the app is based on real user needs identified through Personas and Empathy Maps. This led to the creation of features like a bidding system and keyword-based business discovery tools, which help students find what they're looking for. Additionally, features like the rental agreements address trust issues, making the platform safer and more reliable for users.
+
+The app also promotes sustainability by allowing students to rent and reuse materials, reducing waste. The algorithms ensure fair visibility for student entrepreneurs, encouraging a culture of reusing and giving items a second life. This not only helps students save money but also supports student-driven businesses within the app's ecosystem.
+
+Functional and quality scenarios are designed to improve the user experience. Features like requesting second-hand textbooks or selling homemade products help students find what they need more easily. The app also includes tools like sales tracking and seller ratings to build trust between buyers and sellers. To reduce confusion, step-by-step guides and pop-up hints are included to help users understand how to use the app, ensuring smooth and successful transactions.
 
 # Kanban Board
 https://sharing.clickup.com/9013611725/b/h/4-90132484080-2/5692e7208db9dc9
