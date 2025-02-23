@@ -549,9 +549,10 @@ The app’s design was driven by user pain points uncovered in Personas and Empa
 Ethically, the app promotes sustainability by reducing waste through rentals and reuse, while algorithms ensure fair visibility for student startups, promoting a culture where students can think of the idea of reusing or giving something a 2nd chance or a new life.
 
 
-In conclusion, this app transforms academic resource management by solving real problems, saving time, building trust, and empowering student entrepreneurship all within a secure, student focused centralized ecosystem.
+This app transforms academic resource management by solving real problems, saving time, building trust, and empowering student entrepreneurship all within a secure, student focused centralized ecosystem.
+
 ---
-***
+
 
 ## Natalia A. Ricaurte Pacheco
 
