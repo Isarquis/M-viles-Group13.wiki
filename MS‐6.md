@@ -18,19 +18,20 @@ Stratis UI Icons - 1000+ Free Figma icons - https://www.figma.com/design/X0DOVDI
 
 Images:
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DGufcAlEtzEE&psig=AOvVaw1opwGy2fk9nwvJFCyIdpL9&ust=1740883264988000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJiduNbt54sDFQAAAAAdAAAAABAZ
+[Libro Probabilidad](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.buscalibre.com.co%2Flibro-probabilidad-y-estadistica-para-ingenieros-y-ciencias-9ed%2F9786073214179%2Fp%2F15243060&psig=AOvVaw37d2sEmXNRZk5OIq4-YVDJ&ust=1740883740106000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJi6oLnv54sDFQAAAAAdAAAAABAE)
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fanyflip.com%2Fvede%2Frkbm%2Fbasic&psig=AOvVaw0Sxdr66T9xhbpCw1HIK2LU&ust=1740883309527000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLisqOvt54sDFQAAAAAdAAAAABAE
+[Libro Análisis y Diseño de Algoritmos](https://www.google.com/url?sa=i&url=https%3A%2F%2Fanyflip.com%2Fvede%2Frkbm%2Fbasic&psig=AOvVaw0Sxdr66T9xhbpCw1HIK2LU&ust=1740883309527000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLisqOvt54sDFQAAAAAdAAAAABAE)
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fpapelerialagran12.com%2Fproductos%2Fcalculadora-casio-cientifica-ref-fx-82-es-plus-bk%2F&psig=AOvVaw1QAD5oRxRwDfPtXaGsdR25&ust=1740883319727000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCID0oPHt54sDFQAAAAAdAAAAABAE
+[Calculadora](https://www.google.com/url?sa=i&url=https%3A%2F%2Fpapelerialagran12.com%2Fproductos%2Fcalculadora-casio-cientifica-ref-fx-82-es-plus-bk%2F&psig=AOvVaw1QAD5oRxRwDfPtXaGsdR25&ust=1740883319727000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCID0oPHt54sDFQAAAAAdAAAAABAE)
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fsobrebiotech.com%2Fproductos%2Fgafas-de-laboratorio-mejores%2F&psig=AOvVaw0qeItYEvujnRNoO66sXfsY&ust=1740883500043000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLCZtMbu54sDFQAAAAAdAAAAABAE
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.eater.com%2F21551096%2Fhalloween-candy-expiration-date-chocolate-expire&psig=AOvVaw2p3BxlJ3A1EywNy1UY4vGC&ust=1740883545833000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOCImd3u54sDFQAAAAAdAAAAABAE
+[Gafas de Laboratorio](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsobrebiotech.com%2Fproductos%2Fgafas-de-laboratorio-mejores%2F&psig=AOvVaw0qeItYEvujnRNoO66sXfsY&ust=1740883500043000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLCZtMbu54sDFQAAAAAdAAAAABAE)
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fedimeinter.com%2Fcatalogo%2Fbiologia%2Fbiologia-celular-1a-edicion-2022%2F&psig=AOvVaw22ejuZEyHpFgIOr2OMc9Vr&ust=1740883586680000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJiGv-_u54sDFQAAAAAdAAAAABAE
+[Dulces]( https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.eater.com%2F21551096%2Fhalloween-candy-expiration-date-chocolate-expire&psig=AOvVaw2p3BxlJ3A1EywNy1UY4vGC&ust=1740883545833000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOCImd3u54sDFQAAAAAdAAAAABAE)
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fmeaningfuleats.com%2Fthe-best-gluten-free-chocolate-chip-cookies%2F&psig=AOvVaw26lesxfCBQYtu-WXfnQIAa&ust=1740883624198000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDX9YLv54sDFQAAAAAdAAAAABAE
+[Biologia Celular Libro]( https://www.google.com/url?sa=i&url=https%3A%2F%2Fedimeinter.com%2Fcatalogo%2Fbiologia%2Fbiologia-celular-1a-edicion-2022%2F&psig=AOvVaw22ejuZEyHpFgIOr2OMc9Vr&ust=1740883586680000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJiGv-_u54sDFQAAAAAdAAAAABAE)
+
+[Galletas](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmeaningfuleats.com%2Fthe-best-gluten-free-chocolate-chip-cookies%2F&psig=AOvVaw26lesxfCBQYtu-WXfnQIAa&ust=1740883624198000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDX9YLv54sDFQAAAAAdAAAAABAE)
 
 ## UI prototype;
 
