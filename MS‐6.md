@@ -2,7 +2,7 @@
 
 
 ## colour palette and its rationale;
-![image](https://github.com/user-attachments/assets/03e807e0-a9d0-48a4-a6de-5eabffa45f03)
+![image](https://github.com/user-attachments/assets/7a3d4b5b-d770-4791-a1f9-c5af30c900ff)
 
 ## fonts; 
 - Lexend bold
