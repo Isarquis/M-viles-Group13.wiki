@@ -1,7 +1,7 @@
 [MS6 activity description.pdf](https://github.com/user-attachments/files/19034404/MS6.activity.description.pdf)
 
 
-## colour palette and its rationale;
+## Colour palette and its rationale;
 ![image](https://github.com/user-attachments/assets/7a3d4b5b-d770-4791-a1f9-c5af30c900ff)
 
 We want to be associated serenity, calm and trust. Those are values that are associated with blue color.
@@ -36,9 +36,10 @@ Images:
 
 [Galletas](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmeaningfuleats.com%2Fthe-best-gluten-free-chocolate-chip-cookies%2F&psig=AOvVaw26lesxfCBQYtu-WXfnQIAa&ust=1740883624198000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDX9YLv54sDFQAAAAAdAAAAABAE)
 
+[Bata Laboratorio](https://www.google.com/search?sca_esv=aa178feae440f60e&sxsrf=AHTn8zokXYv8M1zDx38EIArnlL9NXvYBGA:1740795703867&q=lab+coat&udm=2&fbs=ABzOT_BnMAgCWdhr5zilP5f1cnRvK9uZj3HA_MTJAA6lXR8yQHNGH3ZsMTDAwt3AcRkz7p4PtbNEW114GWEzqYkHZouYxhZuthbQdU1Mj9DPS3u9axt6PZTG3d1vPvfhzfNiZqszZWdRwIQ1UgIBXim1OO8fQJaj0ed6Hhahdym2Y9HwxMMsSHOhmY9gENbhBqO2Bl_vMRMF1H3PM34lUisMx9FwRsPJVg&sa=X&ved=2ahUKEwjZx7is6eeLAxWITDABHUpCFysQtKgLegQIERAB&biw=1242&bih=617&dpr=1.1#vhid=npa4ByZgRZJEYM&vssid=mosaic)
 ## UI prototype;
 
 https://www.figma.com/design/z6imXCSzE31zHsyhgDIIKe/Untitled?node-id=0-1&t=MDtbE7A8gv7eqyzJ-1
 
-## navigational patterns
+## Navigational patterns
 We developed the design over a flat navigational pattern. This is due to the fact that there is a single navbar with Home, Discover, Earn and Profile pages. However, glimpses of hierarchical navigations can be found, as the Profile allows the user to navigate to other pages
