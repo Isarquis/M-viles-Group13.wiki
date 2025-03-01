@@ -6,14 +6,15 @@
 
 We want to be associated serenity, calm and trust. Those are values that are associated with blue color.
 
-## fonts; 
+## Fonts
 - Lexend bold
 
 - Plus jakarta sans
 
 - work sans
 
-## icons and images; 
+## Icons and Images
+Stratis UI Icons - 1000+ Free Figma icons - https://www.figma.com/design/X0DOVDI3LusHU4T8B7ANAm/Stratis-UI-Icons---1000%2B-Free-Figma-icons-(Community)?node-id=0-1&p=f&t=waUbDAAdNNXBvg2J-0
 
 ## UI prototype;
 
