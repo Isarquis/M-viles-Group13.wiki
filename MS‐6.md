@@ -4,6 +4,8 @@
 ## colour palette and its rationale;
 ![image](https://github.com/user-attachments/assets/7a3d4b5b-d770-4791-a1f9-c5af30c900ff)
 
+We want to be associated serenity, calm and trust. Those are values that are associated with blue color.
+
 ## fonts; 
 - Lexend bold
 
