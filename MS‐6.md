@@ -5,9 +5,11 @@
 ![image](https://github.com/user-attachments/assets/03e807e0-a9d0-48a4-a6de-5eabffa45f03)
 
 ## fonts; 
--Lexend bold
--Plus jakarta sans
--work sans
+- Lexend bold
+
+- Plus jakarta sans
+
+- work sans
 
 ## icons and images; 
 
