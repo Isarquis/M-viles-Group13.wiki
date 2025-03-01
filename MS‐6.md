@@ -1,5 +1,5 @@
 [MS6 activity description.pdf](https://github.com/user-attachments/files/19034404/MS6.activity.description.pdf)
-#You must define important aspects of the UI/UX design: (i)
+# You must define important aspects of the UI/UX design: (i)
 colour palette and its rationale; (ii) fonts; (iii) icons and images; (iv) UI prototype;
 (v) navigational patterns 
 
