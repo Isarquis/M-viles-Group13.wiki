@@ -20,3 +20,4 @@ We want to be associated serenity, calm and trust. Those are values that are ass
 https://www.figma.com/design/z6imXCSzE31zHsyhgDIIKe/Untitled?node-id=0-1&t=MDtbE7A8gv7eqyzJ-1
 
 ## navigational patterns
+We developed the design over a flat navigational pattern. This is due to the fact that there is a single navbar with Home, Discover, Earn and Profile pages. However, glimpses of hierarchical navigations can be found, as the Profile allows the user to navigate to other pages
