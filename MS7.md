@@ -53,22 +53,22 @@ Icons:
 
 Images:
 
-[Libro Probabilidad](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.buscalibre.com.co%2Flibro-probabilidad-y-estadistica-para-ingenieros-y-ciencias-9ed%2F9786073214179%2Fp%2F15243060&psig=AOvVaw37d2sEmXNRZk5OIq4-YVDJ&ust=1740883740106000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJi6oLnv54sDFQAAAAAdAAAAABAE)
+[Libro Probabilidad](https://www.buscalibre.com.co/libro-probabilidad-y-estadistica-para-ingenieros-y-ciencias-9ed/9786073214179/p/15243060)
 
-[Libro Análisis y Diseño de Algoritmos](https://www.google.com/url?sa=i&url=https%3A%2F%2Fanyflip.com%2Fvede%2Frkbm%2Fbasic&psig=AOvVaw0Sxdr66T9xhbpCw1HIK2LU&ust=1740883309527000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLisqOvt54sDFQAAAAAdAAAAABAE)
+[Libro Análisis y Diseño de Algoritmos](https://anyflip.com/vede/rkbm/basic)
 
-[Calculadora](https://www.google.com/url?sa=i&url=https%3A%2F%2Fpapelerialagran12.com%2Fproductos%2Fcalculadora-casio-cientifica-ref-fx-82-es-plus-bk%2F&psig=AOvVaw1QAD5oRxRwDfPtXaGsdR25&ust=1740883319727000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCID0oPHt54sDFQAAAAAdAAAAABAE)
+[Calculadora](https://papelerialagran12.com/productos/calculadora-casio-cientifica-ref-fx-82-es-plus-bk/)
 
+[Gafas de Laboratorio](https://sobrebiotech.com/productos/gafas-de-laboratorio-mejores/)
 
-[Gafas de Laboratorio](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsobrebiotech.com%2Fproductos%2Fgafas-de-laboratorio-mejores%2F&psig=AOvVaw0qeItYEvujnRNoO66sXfsY&ust=1740883500043000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLCZtMbu54sDFQAAAAAdAAAAABAE)
+[Dulces](https://www.eater.com/21551096/halloween-candy-expiration-date-chocolate-expire)
 
-[Dulces]( https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.eater.com%2F21551096%2Fhalloween-candy-expiration-date-chocolate-expire&psig=AOvVaw2p3BxlJ3A1EywNy1UY4vGC&ust=1740883545833000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOCImd3u54sDFQAAAAAdAAAAABAE)
+[Biologia Celular Libro](https://edimeinter.com/catalogo/biologia/biologia-celular-1a-edicion-2022/)
 
-[Biologia Celular Libro]( https://www.google.com/url?sa=i&url=https%3A%2F%2Fedimeinter.com%2Fcatalogo%2Fbiologia%2Fbiologia-celular-1a-edicion-2022%2F&psig=AOvVaw22ejuZEyHpFgIOr2OMc9Vr&ust=1740883586680000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJiGv-_u54sDFQAAAAAdAAAAABAE)
+[Galletas](https://meaningfuleats.com/the-best-gluten-free-chocolate-chip-cookies/)
 
-[Galletas](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmeaningfuleats.com%2Fthe-best-gluten-free-chocolate-chip-cookies%2F&psig=AOvVaw26lesxfCBQYtu-WXfnQIAa&ust=1740883624198000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDX9YLv54sDFQAAAAAdAAAAABAE)
+[Bata Laboratorio](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ubuy.com.co%2Fsp%2Fproduct%2F53BIIM9ZQ-united-scientific-lcml01-men-lab-coats-large-size-44&psig=AOvVaw2JShUd6t8eVbJmM1iKXgfr&ust=1741438101451000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOjkg82A-IsDFQAAAAAdAAAAABAE)
 
-[Bata Laboratorio](https://www.google.com/search?sca_esv=aa178feae440f60e&sxsrf=AHTn8zokXYv8M1zDx38EIArnlL9NXvYBGA:1740795703867&q=lab+coat&udm=2&fbs=ABzOT_BnMAgCWdhr5zilP5f1cnRvK9uZj3HA_MTJAA6lXR8yQHNGH3ZsMTDAwt3AcRkz7p4PtbNEW114GWEzqYkHZouYxhZuthbQdU1Mj9DPS3u9axt6PZTG3d1vPvfhzfNiZqszZWdRwIQ1UgIBXim1OO8fQJaj0ed6Hhahdym2Y9HwxMMsSHOhmY9gENbhBqO2Bl_vMRMF1H3PM34lUisMx9FwRsPJVg&sa=X&ved=2ahUKEwjZx7is6eeLAxWITDABHUpCFysQtKgLegQIERAB&biw=1242&bih=617&dpr=1.1#vhid=npa4ByZgRZJEYM&vssid=mosaic)
 ## UI prototype;
 
 https://www.figma.com/design/z6imXCSzE31zHsyhgDIIKe/Untitled?node-id=0-1&t=MDtbE7A8gv7eqyzJ-1
