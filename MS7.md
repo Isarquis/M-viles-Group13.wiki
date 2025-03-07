@@ -1,8 +1,37 @@
 # Value Proposition
+The university marketplace app provides a structured, secure, and efficient platform for students to buy, sell, and rent academic materials. Unlike fragmented social media groups, it centralizes transactions, making it easier to find and exchange items while ensuring trust and security through verified student accounts.
+
+Beyond traditional listings, the app supports rentals, student businesses, and bidding, allowing users to request specific items and propose competitive prices. Smart features like photo-based listing uploads and fraud detection enhance usability and security, ensuring users can easily sell products while maintaining a trustworthy marketplace.
+
+The platform promotes sustainability by reducing waste and encouraging the reuse of academic materials. Additionally, it fosters student entrepreneurship by providing visibility for student-run businesses, equipping them with tools to promote and sell their products effectively.
 
 # How Do Smart Features Generate Value?
 
+**1. Photo-Based Listing Uploads**
+* Sellers can easily upload pictures of their items using their phone camera, streamlining the listing process.
+* Ensures authenticity by requiring live photo uploads, reducing misleading product descriptions.
+
+**2. Fraud Detection System**
+* Monitors transaction patterns and user behavior to flag potential scams.
+* Builds trust within the marketplace, reducing fraudulent activity and ensuring safe transactions.
+
 # How Do CAS Features Generate Value?
+
+**1. Location-Based Suggestions **
+* Displays nearby available items to reduce delivery time and costs.
+* Encourages local transactions, making exchanges more convenient for students.
+
+**2. Availability Alerts**
+* Notifies users when a desired item is listed, based on their saved searches.
+* Ensures users don’t miss out on relevant listings for satisfaction and engagement.
+
+**3. Pickup Coordination**
+* Suggests ideal meeting points for transactions based on users locations.
+* Streamlines the logistics of exchanging items, making it easier for both buyers and sellers.
+
+**4.Smart Bidding Optimization**
+* Analyzes bidding patterns to suggest the best offer for an item.
+
 
 ## Colour palette
 ![image](https://github.com/user-attachments/assets/7a3d4b5b-d770-4791-a1f9-c5af30c900ff)
