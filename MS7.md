@@ -17,7 +17,7 @@ The platform promotes sustainability by reducing waste and encouraging the reuse
 
 # How Do CAS Features Generate Value?
 
-**1. Location-Based Suggestions **
+**1. Location-Based Suggestions**
 * Displays nearby available items to reduce delivery time and costs.
 * Encourages local transactions, making exchanges more convenient for students.
 
