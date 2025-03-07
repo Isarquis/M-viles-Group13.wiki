@@ -69,7 +69,7 @@ Images:
 
 [Bata Laboratorio](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ubuy.com.co%2Fsp%2Fproduct%2F53BIIM9ZQ-united-scientific-lcml01-men-lab-coats-large-size-44&psig=AOvVaw2JShUd6t8eVbJmM1iKXgfr&ust=1741438101451000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOjkg82A-IsDFQAAAAAdAAAAABAE)
 
-## UI prototype;
+## UI prototype
 
 https://www.figma.com/design/z6imXCSzE31zHsyhgDIIKe/Untitled?node-id=0-1&t=MDtbE7A8gv7eqyzJ-1
 
