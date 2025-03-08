@@ -14,6 +14,7 @@ Welcome to the Group13 wiki!
 * [MS3](https://github.com/Isarquis/M-viles-Group13/wiki/MS3)
 * [MS4](https://github.com/Isarquis/M-viles-Group13/wiki/MS4)
 * [MS6](https://github.com/Isarquis/M-viles-Group13/wiki/MS%E2%80%906)
+* [MS7](https://github.com/Isarquis/M-viles-Group13/wiki/MS7)
 
 # Sprints:
 * [Sprint 1 - Solution Context and Design](https://github.com/Isarquis/M-viles-Group13/wiki/Sprint-1-%E2%80%90-Solution-Context-and-design)
