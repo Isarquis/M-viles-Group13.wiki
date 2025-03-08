@@ -38,6 +38,11 @@ The platform promotes sustainability by reducing waste and encouraging the reuse
 
 We want to be associated serenity, calm and trust. Those are values that are associated with blue color.
 
+To reflect prices, declines and the end of the product arrival there are different colors to bring more the important text or bottoms.
+
+![image](https://github.com/user-attachments/assets/dcb700b9-9e67-4276-918a-baa96e2a33fa)
+
+
 ## Fonts
 - Lexend bold
 
