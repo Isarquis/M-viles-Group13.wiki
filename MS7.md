@@ -5,6 +5,9 @@ Beyond traditional listings, the app supports rentals, student businesses, and b
 
 The platform promotes sustainability by reducing waste and encouraging the reuse of academic materials. Additionally, it fosters student entrepreneurship by providing visibility for student-run businesses, equipping them with tools to promote and sell their products effectively.
 
+# Difference
+Our university marketplace app stands out from other platforms like Facebook Marketplace and WhatsApp Groups by offering a structured, student-focused solution designed for academic needs. Unlike general marketplaces, our app ensures trust through verified student accounts, reducing scams and unreliable transactions. Key differentiators include built-in rental options, bidding functionality, and dedicated spaces for student entrepreneurs to showcase their businesses.
+
 # How Do Smart Features Generate Value?
 
 **1. Photo-Based Listing Uploads**
