@@ -46,9 +46,9 @@ We want to be associated serenity, calm and trust. Those are values that are ass
 - work sans
 
 Size:
-**First Title:** 25
-**Second Title:** 20
-**Body:** 16
+* **First Title:** 25
+* **Second Title:** 20
+* **Body:** 16
 
 ## Icons and Images
 Icons:
