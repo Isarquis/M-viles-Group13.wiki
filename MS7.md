@@ -45,6 +45,11 @@ We want to be associated serenity, calm and trust. Those are values that are ass
 
 - work sans
 
+Size:
+**First Title:** 25
+**Second Title:** 20
+**Body:** 16
+
 ## Icons and Images
 Icons:
 - [Stratis UI Icons - 1000+ Free Figma icons](https://www.figma.com/design/X0DOVDI3LusHU4T8B7ANAm/Stratis-UI-Icons---1000%2B-Free-Figma-icons-(Community)?node-id=0-1&t=lFGQ4eaDfemQ1I3s-0)
