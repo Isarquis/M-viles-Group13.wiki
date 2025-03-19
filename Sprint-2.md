@@ -1,6 +1,6 @@
 # 1. Business Questions (BQs) 
 ## Implemented Business Questions
-### ProductList View
+### ProductList View - Natalia Ricaurte
 
 | Business Question                                                                                          | Type  | Rationale                                                                                                         |
 |-------------|--------|------------|
