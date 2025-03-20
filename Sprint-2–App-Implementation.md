@@ -8,7 +8,7 @@
 | How does the app handle multiple users searching for the same material simultaneously?                     | 1 | Evaluates system scalability when users use search and filter features in the ProductList screen.                 |
 | How easy was it for you to find the product you were looking for? Did it take more than 5 seconds?          | 2 | Measures efficiency of search/filtering mechanisms inside the ProductList screen to identify UX improvements.     |
 
-### ProductList View - David Zamora
+### ProductDetail View - David Zamora
 | Business Question | Type  | Rationale|
 |-------------|--------|------------|
 | How many steps did you go through before completing a purchase? Did you feel any were unnecessary?    | 2 | The detail screen is one of the main steps before checkout, helping us track user drop-off or friction points. |
