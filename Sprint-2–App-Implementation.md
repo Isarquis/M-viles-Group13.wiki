@@ -21,7 +21,7 @@
 # 4. Implemented Features (IF)
 
 # Kanban Board
-https://sharing.clickup.com/9013611725/b/h/4-90132484080-2/5692e7208db9dc9
+https://sharing.clickup.com/9013611725/b/h/6-901308794051-2/d94c788a001df88
 
 # Ethics Video
 
