@@ -2,18 +2,18 @@
 ## Implemented Business Questions
 ### ProductList View - Natalia Ricaurte
 
-| Business Question | Type  | Rationale|
+| Business Question | Type   | Rationale|
 |-------------|--------|------------|
-| How much time does it take for the material list to be available for users? Is it under 100ms on average?   | Type 1 | Measures system performance and ensures fast query response time for a seamless user experience in the product list. |
-| How does the app handle multiple users searching for the same material simultaneously?                     | Type 1 | Evaluates system scalability when users use search and filter features in the ProductList screen.                 |
-| How easy was it for you to find the product you were looking for? Did it take more than 5 seconds?          | Type 2 | Measures efficiency of search/filtering mechanisms inside the ProductList screen to identify UX improvements.     |
+| How much time does it take for the material list to be available for users? Is it under 100ms on average?   | Type-1 | Measures system performance and ensures fast query response time for a seamless user experience in the product list. |
+| How does the app handle multiple users searching for the same material simultaneously?                     | Type-1 | Evaluates system scalability when users use search and filter features in the ProductList screen.                 |
+| How easy was it for you to find the product you were looking for? Did it take more than 5 seconds?          | Type-2 | Measures efficiency of search/filtering mechanisms inside the ProductList screen to identify UX improvements.     |
 
 ### ProductList View - David Zamora
 | Business Question | Type  | Rationale|
 |-------------|--------|------------|
-| How many steps did you go through before completing a purchase? Did you feel any were unnecessary?    | Type 2 | The detail screen is one of the main steps before checkout, helping us track user drop-off or friction points. |
-| Which listing attributes (images, descriptions, seller rating) impact purchase decisions the most?    | Type 5 | The detail view contains images, descriptions, and price; this allows analysis of which attributes users value.|
-| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?    | Type 3 | From this screen, we can track how often users interact with "Rent", "Buy Now", or "Place a Bid" options.      |
+| How many steps did you go through before completing a purchase? Did you feel any were unnecessary?    | Type-2 | The detail screen is one of the main steps before checkout, helping us track user drop-off or friction points. |
+| Which listing attributes (images, descriptions, seller rating) impact purchase decisions the most?    | Type-5 | The detail view contains images, descriptions, and price; this allows analysis of which attributes users value.|
+| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?    | Type-3 | From this screen, we can track how often users interact with "Rent", "Buy Now", or "Place a Bid" options.      |
 
 
 # 2. Analytics Pipeline (AP)
