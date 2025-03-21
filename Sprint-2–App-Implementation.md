@@ -26,12 +26,17 @@
 # 2. Analytics Pipeline (AP)
 # 3. Architectural Design (AD) 
 ## Component Diagram
+![image](https://github.com/user-attachments/assets/111392d7-cc43-4607-9f16-ba387a30b8e9)
+
 **1.	Three-Layer Modularization:**
 **Rationale:** The architecture follows a clear separation into three layers: Presentation, Business Logic, and Data. This promotes clean separation of concerns, improves code readability, and facilitates maintenance and feature expansion.
+
 **2.	Monolithic Architecture:**
+
 **Rationale:** All three layers are contained within a single Flutter application (monolith). This provides faster development, simpler deployment, and easier debugging compared to distributed architectures. Scalability is achieved through the distribution platform (App Store, Google Play) and the external services used (e.g., Firestore, Stripe).
 
 **3.	Architecture Attributes:**
+
 **Scalability:**
 The app’s scalability relies on the distribution platform (e.g., App Store, Google Play) and external services (e.g., *Firestore, Stripe). The Flutter app itself runs on the user’s device and does not scale horizontally like a backend system. Scalability primarily occurs at the backend level, where services like Firestore or Stripe handle increased load and traffic.
 
