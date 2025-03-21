@@ -19,6 +19,8 @@
 # 2. Analytics Pipeline (AP)
 # 3. Architectural Design (AD) 
 ## Component Diagram
+![UI Components](https://github.com/user-attachments/assets/7a05fa88-578c-446a-9772-606848e6c82c)
+
 
 # 4. Implemented Features (IF)
 
