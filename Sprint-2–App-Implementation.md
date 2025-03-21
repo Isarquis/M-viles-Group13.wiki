@@ -20,8 +20,17 @@
 # 3. Architectural Design (AD) 
 # 4. Implemented Features (IF)
 
-# Kanban Board
-https://sharing.clickup.com/9013611725/b/h/6-901308794051-2/d94c788a001df88
+https://drive.google.com/file/d/1rij_Q6hYZU0AKEn9HRdewbJ1BzahEju1/view?usp=sharing 
 
+## Product listing Natalia Ricaurte
+<img width="372" alt="image" src="https://github.com/user-attachments/assets/6fb147c7-7fbe-49f6-afa3-fb7c9a44c42f" />
+
+## Product details and bids David Zamora
+<img width="359" alt="image" src="https://github.com/user-attachments/assets/08c3b6c8-cb2f-479e-8044-b7766f4c9745" />
+<img width="378" alt="image" src="https://github.com/user-attachments/assets/78ac644d-fef9-4e6f-b61c-11e4f66eddf7" />
+<img width="361" alt="image" src="https://github.com/user-attachments/assets/a055c49b-00d7-4a08-823b-acecd68e74cd" />
+
+
+# Kanban Board
 # Ethics Video
 
