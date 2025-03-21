@@ -31,7 +31,7 @@
 Rationale: Clear separation between presentation, business logic, and the data layer.
 These allowing components to evolve independently and promotes clean separation of concerns.
 
-**2. Microservices:**
+**2. Services:**
 Rationale: Components are organized by domain like products, users, bids, transactions rather than technical function.
 Team can work on different domains independently, and changes to one domain minimize impact on others.
 
