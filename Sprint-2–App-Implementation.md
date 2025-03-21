@@ -50,7 +50,7 @@ Clear separation into layers ensures that each part (UI, business logic, data) c
 The system is organized by domains (Products, Users, Bids, Transactions), improving clarity and reducing coupling within the monolithic structure.
 
 **Security:** 
-By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled through well-defined APIs and security protocols.
+By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled.
 
 ## Deployment Design
 
