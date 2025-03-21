@@ -27,13 +27,13 @@
 # 3. Architectural Design (AD) 
 ## Component Diagram
 ![UI Components](https://github.com/user-attachments/assets/7a05fa88-578c-446a-9772-606848e6c82c)
-1. Three Tier Architecture: 
+**1. Three Tier Architecture: **
 Rationale: Clear separation between presentation, business logic, and the data layer.
 These allowing components to evolve independently and promotes clean separation of concerns.
-2. Microservices:
+**2. Microservices:**
 Rationale: Components are organized by domain like products, users, bids, transactions rather than technical function.
 Team can work on different domains independently, and changes to one domain minimize impact on others.
-3. Architecture Attributes:
+**3. Architecture Attributes:**
 
 **Scalability:** The architecture is designed to scale horizontally. Each microservice can be scaled independently based on the load and demand. This ensures that the application can handle increased traffic and data volume without compromising performance.
 
@@ -43,7 +43,7 @@ Team can work on different domains independently, and changes to one domain mini
 
 **Resilience:** The architecture is designed to be resilient to failures. By isolating services, a failure in one service does not necessarily impact the others. This improves the overall reliability and availability of the application.
 
-**Security: **By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled through well-defined APIs and security protocols.
+**Security:** By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled through well-defined APIs and security protocols.
 
 
 # 4. Implemented Features (IF)
