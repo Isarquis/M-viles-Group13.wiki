@@ -15,6 +15,13 @@
 | Which listing attributes (images, descriptions, seller rating) impact purchase decisions the most?    | 5 | The detail view contains images, descriptions, and price; this allows analysis of which attributes users value.|
 | Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?    | 3 | From this screen, we can track how often users interact with "Rent", "Buy Now", or "Place a Bid" options.      |
 
+### MainPage View - Pablo Méndez
+
+| Business Question | Type   | Rationale|
+|-------------|--------|------------|
+| How much time does it take for the material list to be available for users? Is it under 100ms on average?   | 1 | Measures system performance and ensures fast query response time for a seamless user experience in the product list. |
+| How does the app handle multiple users searching for the same material simultaneously?                     | 1 | Evaluates system scalability when users use search and filter features in the ProductList screen.                 |
+
 
 # 2. Analytics Pipeline (AP)
 # 3. Architectural Design (AD) 
@@ -34,6 +41,8 @@ https://drive.google.com/file/d/1rij_Q6hYZU0AKEn9HRdewbJ1BzahEju1/view?usp=shari
 <img width="378" alt="image" src="https://github.com/user-attachments/assets/78ac644d-fef9-4e6f-b61c-11e4f66eddf7" />
 <img width="361" alt="image" src="https://github.com/user-attachments/assets/a055c49b-00d7-4a08-823b-acecd68e74cd" />
 
+## Main Page Pablo Méndez
+![image](https://github.com/user-attachments/assets/abb696bd-6803-4911-85b7-f91ae61bccb6)
 
 # Kanban Board
 # Ethics Video
