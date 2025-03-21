@@ -18,6 +18,8 @@
 
 # 2. Analytics Pipeline (AP)
 # 3. Architectural Design (AD) 
+## Component Diagram
+
 # 4. Implemented Features (IF)
 
 https://drive.google.com/file/d/1rij_Q6hYZU0AKEn9HRdewbJ1BzahEju1/view?usp=sharing 
