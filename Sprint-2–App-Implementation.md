@@ -30,9 +30,11 @@
 **1. Three Tier Architecture:**
 Rationale: Clear separation between presentation, business logic, and the data layer.
 These allowing components to evolve independently and promotes clean separation of concerns.
+
 **2. Microservices:**
 Rationale: Components are organized by domain like products, users, bids, transactions rather than technical function.
 Team can work on different domains independently, and changes to one domain minimize impact on others.
+
 **3. Architecture Attributes:**
 
 **Scalability:** The architecture is designed to scale horizontally. Each microservice can be scaled independently based on the load and demand. This ensures that the application can handle increased traffic and data volume without compromising performance.
