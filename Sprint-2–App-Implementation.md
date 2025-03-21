@@ -26,26 +26,26 @@
 # 2. Analytics Pipeline (AP)
 # 3. Architectural Design (AD) 
 ## Component Diagram
-![UI Components](https://github.com/user-attachments/assets/7a05fa88-578c-446a-9772-606848e6c82c)
-**1. Three Tier Architecture:**
-Rationale: Clear separation between presentation, business logic, and the data layer.
-These allowing components to evolve independently and promotes clean separation of concerns.
+**1.	Three-Layer Modularization:**
+**Rationale:** The architecture follows a clear separation into three layers: Presentation, Business Logic, and Data. This promotes clean separation of concerns, improves code readability, and facilitates maintenance and feature expansion.
+**2.	Monolithic Architecture:**
+**Rationale:** All three layers are contained within a single Flutter application (monolith). This provides faster development, simpler deployment, and easier debugging compared to distributed architectures. Scalability is achieved through the distribution platform (App Store, Google Play) and the external services used (e.g., Firestore, Stripe).
 
-**2. Services:**
-Rationale: Components are organized by domain like products, users, bids, transactions rather than technical function.
-Team can work on different domains independently, and changes to one domain minimize impact on others.
+**3.	Architecture Attributes:**
+**Scalability:**
+The app’s scalability relies on the distribution platform (e.g., App Store, Google Play) and external services (e.g., *Firestore, Stripe). The Flutter app itself runs on the user’s device and does not scale horizontally like a backend system. Scalability primarily occurs at the backend level, where services like Firestore or Stripe handle increased load and traffic.
 
-**3. Architecture Attributes:**
+**Flexibility:**
+Modular structure allows easy integration of new services or replacement of existing backends without major changes to the app’s architecture.
 
-**Scalability:** The architecture is designed to scale horizontally. Each microservice can be scaled independently based on the load and demand. This ensures that the application can handle increased traffic and data volume without compromising performance.
+**Maintainability:**
+Clear separation into layers ensures that each part (UI, business logic, data) can be updated and maintained independently.
 
-**Maintainability:** By separating concerns into different layers and services, the codebase becomes more manageable. Each service can be developed, tested, and deployed independently, reducing the complexity of the overall system and making it easier to maintain and update.
+**Modularity:**
+The system is organized by domains (Products, Users, Bids, Transactions), improving clarity and reducing coupling within the monolithic structure.
 
-**Flexibility:** The use of microservices and a three-tier architecture allows for greater flexibility in technology choices. Different services can use different technologies and frameworks best suited for their specific requirements. This also allows for easier integration of new features and technologies in the future.
-
-**Resilience:** The architecture is designed to be resilient to failures. By isolating services, a failure in one service does not necessarily impact the others. This improves the overall reliability and availability of the application.
-
-**Security:** By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled through well-defined APIs and security protocols.
+**Security:** 
+By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled through well-defined APIs and security protocols.
 
 ## Deployment Design
 
