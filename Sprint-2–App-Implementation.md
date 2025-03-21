@@ -47,6 +47,33 @@ Team can work on different domains independently, and changes to one domain mini
 
 **Security:** By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled through well-defined APIs and security protocols.
 
+## Deployment Design
+
+* **Mobile Clients:**
+
+**iOS Application(Flutter):** Developed with flutter, this app runs iOS devices and communicates with backend and storage services.
+
+**Android Application (Kotlin):** Natively developed in Kotlin, this app runs on Android devices and also interacts with the same backend and storage services.
+
+* **Backend Services:**
+
+**Cloud Firestore:** acts as the real-time database, storing and synchronizing structured app data such as user information, products and transactions.
+
+**Cloud Fucntions:** Contains the business logic, allowing functions to be executed in the cloud in response to events, such as placing bid or managing transactions.
+
+* **Image Storage:**
+
+**AWS S3 Bucket:** Securely stores images and other multimedia files uploaded by users. The mobile app access this storages to upload and download multimedia.
+
+* **Rationale**
+
+**Cloud-Native Architecture:** by utilizing services like Firebase and AWS S3, the app benefits from the scalability and flexibility of the cloud, reducing the need to manage a difficult infraestructure.
+
+**Serverless Architecture:** there is no need for dedicated servers for business logic, simplifying the maintenance.
+
+**Distributed Storage:** separating storage of structured data from multimedia file storage optimizes performances and efficiency in handling types of data.
+
+
 ## Design and Architecture Patterns
 
 * **MVVM architecture:** it provides a clear separation of concerns between the user interface and business logic, making the codebase more modular and easier to maintain. By isolating the ViewModel, it allows for reusability across different views, reducing code duplication and promoting efficient code reuse. Additionally, MVVM enhances testability by enabling the ViewModel to be tested independently of the view, facilitating the creation of unit tests for both business and presentation logic.
