@@ -49,29 +49,29 @@ Team can work on different domains independently, and changes to one domain mini
 
 ## Deployment Design
 
-* **Mobile Clients:**
+### **Mobile Clients:**
 
-**iOS Application(Flutter):** Developed with flutter, this app runs iOS devices and communicates with backend and storage services.
+* **iOS Application(Flutter):** Developed with flutter, this app runs iOS devices and communicates with backend and storage services.
 
-**Android Application (Kotlin):** Natively developed in Kotlin, this app runs on Android devices and also interacts with the same backend and storage services.
+* **Android Application (Kotlin):** Natively developed in Kotlin, this app runs on Android devices and also interacts with the same backend and storage services.
 
-* **Backend Services:**
+### **Backend Services:**
 
-**Cloud Firestore:** acts as the real-time database, storing and synchronizing structured app data such as user information, products and transactions.
+* **Cloud Firestore:** acts as the real-time database, storing and synchronizing structured app data such as user information, products and transactions.
 
-**Cloud Fucntions:** Contains the business logic, allowing functions to be executed in the cloud in response to events, such as placing bid or managing transactions.
+* **Cloud Fucntions:** Contains the business logic, allowing functions to be executed in the cloud in response to events, such as placing bid or managing transactions.
 
-* **Image Storage:**
+### **Image Storage:**
 
-**AWS S3 Bucket:** Securely stores images and other multimedia files uploaded by users. The mobile app access this storages to upload and download multimedia.
+* **AWS S3 Bucket:** Securely stores images and other multimedia files uploaded by users. The mobile app access this storages to upload and download multimedia.
 
-* **Rationale**
+### **Rationale**
 
-**Cloud-Native Architecture:** by utilizing services like Firebase and AWS S3, the app benefits from the scalability and flexibility of the cloud, reducing the need to manage a difficult infraestructure.
+* **Cloud-Native Architecture:** by utilizing services like Firebase and AWS S3, the app benefits from the scalability and flexibility of the cloud, reducing the need to manage a difficult infraestructure.
 
-**Serverless Architecture:** there is no need for dedicated servers for business logic, simplifying the maintenance.
+* **Serverless Architecture:** there is no need for dedicated servers for business logic, simplifying the maintenance.
 
-**Distributed Storage:** separating storage of structured data from multimedia file storage optimizes performances and efficiency in handling types of data.
+* **Distributed Storage:** separating storage of structured data from multimedia file storage optimizes performances and efficiency in handling types of data.
 
 
 ## Design and Architecture Patterns
