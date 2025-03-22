@@ -69,6 +69,7 @@ The system is organized by domains (Products, Users, Bids, Transactions), improv
 By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled.
 
 ## Deployment Design
+![asr1](https://github.com/user-attachments/assets/b7496d1e-fc39-4347-854e-0ee8e5cb6c72)
 
 ### **Mobile Clients:**
 
@@ -80,7 +81,6 @@ By separating the presentation, business logic, and data layers, the architectur
 
 * **Cloud Firestore:** acts as the real-time database, storing and synchronizing structured app data such as user information, products and transactions.
 
-* **Cloud Fucntions:** Contains the business logic, allowing functions to be executed in the cloud in response to events, such as placing bid or managing transactions.
 
 ### **Image Storage:**
 
