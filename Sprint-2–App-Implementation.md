@@ -65,10 +65,11 @@ Implementación pantallas: https://github.com/Isarquis/M-viles-Group13
 
 * **Visualization Layer (Dashboard):** The service generates a web dashboard using Chart.js or any visualization library to graphically display the calculated metrics.
 
-## BQ: Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? 
-![image](https://github.com/user-attachments/assets/aed4f933-519f-4df5-9c0a-d8522f10b408)
+BQ: Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? 
 
-## BQ: How much time does it take for the material list to be available for users? Is it under 100ms on average?
+BQ: How much time does it take for the material list to be available for users? Is it under 100ms on average?
+
+![image](https://github.com/user-attachments/assets/20644603-1ec5-4da6-9e21-4411e00e4020)
 
 # 3. Architectural Design (AD) 
 ## Component Diagram
