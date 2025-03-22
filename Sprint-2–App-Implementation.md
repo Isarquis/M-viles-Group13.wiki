@@ -57,7 +57,7 @@ Implementación pantallas: https://github.com/Isarquis/M-viles-Group13
 
 # Implementation Visual BQ
 
-## Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? 
+## BQ: Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? 
 ![image](https://github.com/user-attachments/assets/aed4f933-519f-4df5-9c0a-d8522f10b408)
 
 
