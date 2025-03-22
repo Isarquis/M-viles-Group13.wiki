@@ -44,9 +44,9 @@ Implementación pantallas: https://github.com/Isarquis/M-viles-Group13
 
 | Business Question | Type | Rationale |
 |-------------------|------|-----------|
-| How many steps did you go through before completing a purchase? Did you feel any were unnecessary? | 2 | Although originally focused on purchasing, this question also applies to the post flow. Understanding user friction in the "Post a Product" process helps optimize UX and reduce drop-offs. |
-| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? | 3 | Posting a product is one of the core features. Measuring its usage frequency helps determine whether it needs UX improvements, onboarding guides, or better visibility. |
-| Given the data recompiled from the marketplace, which materials/type of materials are being sold the most? | 4 | Posting a product includes selecting a category and type. Analyzing this data reveals trends in what users post, helping inform marketing strategies and third-party partnerships. |     
+| How many steps did you go through before completing a purchase? Did you feel any were unnecessary? | 2 | Although its originally focused on purchasing, this question also applies to the post flow. Understanding user interaction in the "Post a Product" process helps optimize UX. |
+| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? | 3 | Posting a product is one of the core features. Measuring its usage frequency helps determine whether it needs UX improvements or better visibility. |
+| Given the data recompiled from the marketplace, which materials/type of materials are being sold the most? | 4 | Posting a product includes selecting a category and type. Analyzing this data reveals trends in what users post, helping inform marketing strategies and partnerships. |     
 
 # 2. Analytics Pipeline (AP)
 ![Data Source](https://github.com/user-attachments/assets/0f3ba86d-8b2a-431a-94bf-8e96dd7cc6b5)
