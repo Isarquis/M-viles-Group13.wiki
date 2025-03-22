@@ -41,8 +41,9 @@ Implementación pantallas: https://github.com/Isarquis/M-viles-Group13
 **Presentation Layer:** The final layer is the presentation layer, where data is visualized and reported. Power BI allows for the creation of interactive dashboards, reports, and visualizations. This layer provides stakeholders with actionable insights.
 
 # 3. Architectural Design (AD) 
-## Component Diagram - Flutter
-![image](https://github.com/user-attachments/assets/111392d7-cc43-4607-9f16-ba387a30b8e9)
+## Component Diagram
+![UI Components](https://github.com/user-attachments/assets/6cdc1d76-0b2d-4026-9611-4d7d74543d9d)
+
 
 **1.	Three-Layer Modularization:**
 **Rationale:** The architecture follows a clear separation into three layers: Presentation, Business Logic, and Data. This promotes clean separation of concerns, improves code readability, and facilitates maintenance and feature expansion.
@@ -67,9 +68,6 @@ The system is organized by domains (Products, Users, Bids, Transactions), improv
 
 **Security:** 
 By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled.
-
-## Component Diagram - Kotlin
-![UI Components (1)](https://github.com/user-attachments/assets/29e22f91-8ae0-4878-a5de-5a0d0086bb26)
 
 
 ## Deployment Design
