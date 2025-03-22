@@ -184,7 +184,7 @@ https://drive.google.com/file/d/1rij_Q6hYZU0AKEn9HRdewbJ1BzahEju1/view?usp=shari
 <img width="330" alt="register" src="https://github.com/ppenaranda/personal-attachment/blob/main/Register.png" />
 
 ## 5. Map Isabella Sarquis
-![Imagen1](https://github.com/user-attachments/assets/7c3349eb-3c5f-42b8-99d6-192334628045)
+<img width="330"![Imagen2](https://github.com/user-attachments/assets/90eb7ebc-da88-47b4-8c4c-9f32914f52ef)/>
 
 
 ## 6. Post Product View Nicolas Riveros
