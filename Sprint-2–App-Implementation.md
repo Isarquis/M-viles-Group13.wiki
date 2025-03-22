@@ -28,9 +28,9 @@ Implementación pantallas: https://github.com/Isarquis/M-viles-Group13
 
 | Business Question | Type   | Rationale|
 |-------------|--------|------------|
-| How easy is it for you to coordinate and complete the pickup process when renting or buying an item? | 2 | |
-| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?  | 3 |                 |
-| Where do users spend the most time within the app, and how can we optimize these sections for better engagement?| 5 | |
+| How easy is it for you to coordinate and complete the pickup process when renting or buying an item? | 2 |From this view we can see if being close to  a possible seller makes faster the pickup proccess.|
+| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?  | 3 |  This view is one of the differentiators with our competitors, evaluting if this feature is used, can give us valuable information to keep developing it or search a better differentiator.     |
+| Where do users spend the most time within the app, and how can we optimize these sections for better engagement?| 5 | If people spent too much time on the map, maybe there is some bug that needs to be solved, as currently its main use is to contact sellers close to you. |
 
 ### Login & Register - Pablo R Santiago Peñaranda Urbina
 
