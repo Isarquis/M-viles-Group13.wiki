@@ -155,6 +155,10 @@ https://drive.google.com/file/d/1rij_Q6hYZU0AKEn9HRdewbJ1BzahEju1/view?usp=shari
 ## 3. Main Page Pablo Méndez
 ![image](https://github.com/user-attachments/assets/abb696bd-6803-4911-85b7-f91ae61bccb6)
 
+## 4. Login & Register Pablo Peñaranda (Kotlin)
+![Login](https://github.com/ppenaranda/personal-attachment/blob/main/Login.png)
+![Register](https://github.com/ppenaranda/personal-attachment/blob/main/Register.png)
+
 # Kanban Board
 https://sharing.clickup.com/9013611725/b/h/4-90133350236-2/9a79c7bf2a0ca47
 
