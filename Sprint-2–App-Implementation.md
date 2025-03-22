@@ -55,6 +55,12 @@ Implementación pantallas: https://github.com/Isarquis/M-viles-Group13
 
 **Presentation Layer:** The final layer is the presentation layer, where data is visualized and reported. Power BI allows for the creation of interactive dashboards, reports, and visualizations. This layer provides stakeholders with actionable insights.
 
+# Implementation Visual BQ
+
+## Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? 
+![image](https://github.com/user-attachments/assets/aed4f933-519f-4df5-9c0a-d8522f10b408)
+
+
 # 3. Architectural Design (AD) 
 ## Component Diagram
 ![UI Components](https://github.com/user-attachments/assets/6cdc1d76-0b2d-4026-9611-4d7d74543d9d)
