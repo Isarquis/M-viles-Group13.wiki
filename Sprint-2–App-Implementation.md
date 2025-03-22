@@ -82,7 +82,9 @@ The Observer pattern is used to update the UI automatically when required.
 * Data Layer
 > There is a repository per main entity, product and user. Each entity is represented in a Model. This layer is responsible for managing the persistence. The repository pattern is used to ensure the business logic does not interact directly with data sources. 
 
-
+By using the MVVM architectural pattern it ensures scalability, as the modular structure allows easier expansion and mantainability, because the IU, business logic and data layers can be modified independently.
+Addiotionally, by using the repository pattern, there is data abstraction, which separates the business logic from the data layer and makes more mantainable the app in case the data base changes. 
+Finally, by using external data sources like firebase, security is garanteed. 
 
 ## Deployment Design
 ![asr1](https://github.com/user-attachments/assets/b7496d1e-fc39-4347-854e-0ee8e5cb6c72)
