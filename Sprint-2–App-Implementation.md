@@ -28,7 +28,7 @@
 
 
 # 3. Architectural Design (AD) 
-## Component Diagram
+## Component Diagram - Flutter
 ![image](https://github.com/user-attachments/assets/111392d7-cc43-4607-9f16-ba387a30b8e9)
 
 **1.	Three-Layer Modularization:**
