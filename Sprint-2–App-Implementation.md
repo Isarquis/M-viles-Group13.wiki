@@ -68,6 +68,10 @@ The system is organized by domains (Products, Users, Bids, Transactions), improv
 **Security:** 
 By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled.
 
+## Component Diagram - Kotlin
+![UI Components (1)](https://github.com/user-attachments/assets/29e22f91-8ae0-4878-a5de-5a0d0086bb26)
+
+
 ## Deployment Design
 ![asr1](https://github.com/user-attachments/assets/b7496d1e-fc39-4347-854e-0ee8e5cb6c72)
 
