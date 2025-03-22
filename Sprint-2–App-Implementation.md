@@ -57,6 +57,14 @@ Implementación pantallas: https://github.com/Isarquis/M-viles-Group13
 
 # Implementation Visual BQ
 
+Event Logging in App (Data Source): Each time a user interacts with the application, the frontend sends a structured log to Firestore.
+
+Ingestion Layer (Firestore): Firestore serves as the real-time ingestion point, storing the logs in the "logs" collection.
+
+Processing Layer (Serverless or FastAPI Service): A FastAPI service is implemented to read logs from Firestore, group, filter, or calculate metrics based on business questions (e.g., average load time, most used feature).
+
+Visualization Layer (Dashboard): The service generates a web dashboard using Chart.js or any visualization library to graphically display the calculated metrics.
+
 ## BQ: Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? 
 ![image](https://github.com/user-attachments/assets/aed4f933-519f-4df5-9c0a-d8522f10b408)
 
