@@ -177,6 +177,10 @@ https://drive.google.com/file/d/1rij_Q6hYZU0AKEn9HRdewbJ1BzahEju1/view?usp=shari
 ## 5. Map Isabela
 
 ## 6. Post Product View Nicolas Riveros
+<img width="409" alt="image" src="https://github.com/user-attachments/assets/50a86fbb-696b-4e98-9a39-141015d9a64f" />
+
+<img width="416" alt="image" src="https://github.com/user-attachments/assets/bd947e58-0959-4b34-aa8e-c2357dfa4d3c" />
+
 
 
 # Kanban Board
