@@ -24,6 +24,13 @@ Implementación pantallas: https://github.com/Isarquis/M-viles-Group13
 | How much time does it take for the material list to be available for users? Is it under 100ms on average?   | 1 | Measures system performance and ensures fast query response time for a seamless user experience in the product list. |
 | How does the app handle multiple users searching for the same material simultaneously?                     | 1 | Evaluates system scalability when users use search and filter features in the ProductList screen.                 |
 
+### MapView - Isabella Sarquis Buitrago
+
+| Business Question | Type   | Rationale|
+|-------------|--------|------------|
+| How easy is it for you to coordinate and complete the pickup process when renting or buying an item? | 2 | |
+| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?  | 3 |                 |
+| Where do users spend the most time within the app, and how can we optimize these sections for better engagement?| 5 | |
 
 # 2. Analytics Pipeline (AP)
 ![Data Source](https://github.com/user-attachments/assets/0f3ba86d-8b2a-431a-94bf-8e96dd7cc6b5)
