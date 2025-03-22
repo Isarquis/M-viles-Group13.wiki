@@ -44,7 +44,7 @@ Implementación pantallas: https://github.com/Isarquis/M-viles-Group13
 ## Component Diagram
 ![UI Components](https://github.com/user-attachments/assets/6cdc1d76-0b2d-4026-9611-4d7d74543d9d)
 
-
+### Flutter
 **1.	Three-Layer Modularization:**
 **Rationale:** The architecture follows a clear separation into three layers: Presentation, Business Logic, and Data. This promotes clean separation of concerns, improves code readability, and facilitates maintenance and feature expansion.
 
@@ -68,6 +68,20 @@ The system is organized by domains (Products, Users, Bids, Transactions), improv
 
 **Security:** 
 By separating the presentation, business logic, and data layers, the architecture enhances security. Sensitive data can be isolated in the data layer, and access can be controlled.
+
+### Kotlin
+UniMarketplace follows a Three-Layer MVVM Architecture to ensure scalability, maintainability, and modularity and maintain a clean separation of responsabilities. The system is designed using MVVM (Model-View-ViewModel), integrating key design patterns such as Observer, Repository, and Service-Oriented Design. 
+
+The app uses the following layers: 
+* Presentation Layer
+> It uses a Main Activity to depploy the app and fragments for each designed activity, this separates de UI from the logic. 
+The Observer pattern is used to update the UI automatically when required. 
+
+* Business Logic Layer
+> It uses a ViewModel per fragment, they are responsible for updating the view when needed. There are also services, which are there to handle the logic. 
+* Data Layer
+> There is a repository per main entity, product and user. Each entity is represented in a Model. This layer is responsible for managing the persistence. The repository pattern is used to ensure the business logic does not interact directly with data sources. 
+
 
 
 ## Deployment Design
