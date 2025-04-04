@@ -33,6 +33,7 @@ Local (Caché) - last known location, Remote (Firebase)
 ### **Stored data type:** 
 Latitude-longitude in doubles
 
+### Eventual connectivity diagram
 ![Untitled_2025-04-04_22-25-08](https://github.com/user-attachments/assets/77854daf-8718-49f9-80f4-a948ff8134b2)
 
 ## 2. No Connectivity for Product List Search (Filtering and Display)
@@ -60,6 +61,6 @@ The user opens the product list and attempts to search or filter products, but t
 ### **Stored Data Type**
 
 * **Basic product info:** Strings for product names and categories; numbers for prices and product IDs.
-* ** Image data:** URLs (AWS-S3). 
+* **Image data:** URLs (AWS-S3). 
 
-
+### Eventual connectivity diagram
