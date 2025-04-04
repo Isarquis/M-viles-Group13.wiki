@@ -11,13 +11,55 @@
 | **Bid Information**           | Necessary to track bidding progress and update users accordingly. | **Hybrid**. Local: SQL DB. Remote: SQL DB. |
 
 # Eventual Connectivity Scenarios
-### 1. No location access for map feature (filtering and centering)
-* **Event description:** The user opens the map feature, but their device location is turned off. 
-* **System response:** The center map button does not work and all the items are displayed, instead of only the ones nearby.
-* **Possible antipatterns:**
+## 1. No location access for map feature (filtering and centering)
+
+### **Event description** 
+The user opens the map feature, but their device location is turned off. 
+
+### **System response**
+The center map button does not work and all the items are displayed, instead of only the ones nearby.
+
+### **Possible antipatterns**
+
 1. **Lost content (Lost functionality):** The user can press the center map button, but the functionality will not work.
 2.  **Non-existent Result Notification (Nonexistent notification of problem when performing an action):** The user is not notified of what is happening and that the device's location is off. 
-* **Caching and retrieving strategy:** Save the last known location of the user to center the map and filtering the items. Also, ask the user to turn off the device's location to show the updated produts around him. 
-* **Storage type:** Local (Caché) - last known location, Remote (Firebase) - 
-* **Stored data type:** Latitude-longitude in doubles
+
+### **Caching and retrieving strategy** 
+Save the last known location of the user to center the map and filtering the items. Also, ask the user to turn off the device's location to show the updated produts around him. 
+
+### **Storage type:** 
+Local (Caché) - last known location, Remote (Firebase)
+
+### **Stored data type:** 
+Latitude-longitude in doubles
+
 ![Untitled_2025-04-04_22-25-08](https://github.com/user-attachments/assets/77854daf-8718-49f9-80f4-a948ff8134b2)
+
+## 2. No Connectivity for Product List Search (Filtering and Display)
+
+### **Event Description**
+
+The user opens the product list and attempts to search or filter products, but there is no active internet connection or connectivity is unstable.
+
+### **System Response** 
+* If previously viewed products are cached, the system displays them.
+* If no cache exists, the product list appears empty or partially loaded.
+* Search functionality may be limited to locally stored data.
+
+### **Possible Antipatterns**  
+* Lost Content: The search bar is usable, but doesn't return results because there's no connection and no data locally.
+
+* Non-existent Result Notification: The user isn’t informed that results may be incomplete due to lack of internet.
+
+* Misleading UI State: Images may not load, making products look broken or missing, without explanation.
+
+### **Caching and Retrieving Strategy**  
+* Local Storage (Cache): Store a snapshot of product data (name, price, ID, thumbnail) for offline access.
+* Remote Storage (Firebase): Full product data including high-resolution images and real-time availability.
+
+### **Stored Data Type**
+
+* **Basic product info:** Strings for product names and categories; numbers for prices and product IDs.
+* ** Image data:** URLs (AWS-S3). 
+
+
