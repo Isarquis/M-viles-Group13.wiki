@@ -18,5 +18,5 @@
 1. **Lost content (Lost functionality):** The user can press the center map button, but the functionality will not work.
 2.  **Non-existent Result Notification (Nonexistent notification of problem when performing an action):** The user is not notified of what is happening and that the device's location is off. 
 * **Caching and retrieving strategy:** Save the last known location of the user to center the map and filtering the items. Also, ask the user to turn off the device's location to show the updated produts around him. 
-* Storage type
-* Stored data type
+* **Storage type:** Local (Caché) - last known location, Remote (Firebase) - 
+* **Stored data type:** Latitude-longitude in doubles
