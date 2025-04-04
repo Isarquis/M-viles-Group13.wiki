@@ -20,3 +20,4 @@
 * **Caching and retrieving strategy:** Save the last known location of the user to center the map and filtering the items. Also, ask the user to turn off the device's location to show the updated produts around him. 
 * **Storage type:** Local (Caché) - last known location, Remote (Firebase) - 
 * **Stored data type:** Latitude-longitude in doubles
+![Untitled_2025-04-04_22-25-08](https://github.com/user-attachments/assets/77854daf-8718-49f9-80f4-a948ff8134b2)
