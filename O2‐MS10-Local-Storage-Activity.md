@@ -52,7 +52,7 @@ The user opens the product list and attempts to search or filter products, but t
 
 * Non-existent Result Notification: The user isn’t informed that results may be incomplete due to lack of internet.
 
-* Misleading UI State: Images may not load, making products look broken or missing, without explanation.
+* Lost Content – Blank Image (BI): The app attempts to load product images from the network. When offline or under poor connectivity, the image containers remain blank, and the user is not notified that the image failed to load. This can lead to the impression that content is missing or the product does not exist.
 
 ### **Caching and Retrieving Strategy**  
 * Local Storage (Cache): Store a snapshot of product data (name, price, ID, thumbnail) for offline access.
