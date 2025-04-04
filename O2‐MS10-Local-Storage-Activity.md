@@ -1,3 +1,5 @@
+# Storage Strategies
+
 | What is saved?                 | Why is it saved? | Where is it saved? |
 |--------------------------------|------------------|---------------------|
 | **User Credentials**          | Sensitive data required for authentication and security. | **Hybrid**. Local: app-specific files. Remote: secure storage server. |
@@ -7,3 +9,13 @@
 | **Location of the User**      | Used to show nearby products and services relevant to the user. | **Local**: cached. |
 | **Product Photos**            | Displayed when required, fetched once, and available until the app is closed. | **Local**: cached. |
 | **Bid Information**           | Necessary to track bidding progress and update users accordingly. | **Hybrid**. Local: SQL DB. Remote: SQL DB. |
+
+# Eventual Connectivity Scenarios
+### 1. 
+* Title/ID
+* Event description
+* System response
+* Possible antipatterns
+* Caching and retrieving strategy
+* Storage type
+* Stored data type
