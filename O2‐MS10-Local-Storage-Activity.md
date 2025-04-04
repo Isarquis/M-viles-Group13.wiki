@@ -64,3 +64,39 @@ The user opens the product list and attempts to search or filter products, but t
 * **Image data:** URLs (AWS-S3). 
 
 ### Eventual connectivity diagram
+
+
+## 4. No Connectivity for Profile Photo Update
+
+### Event Description
+The user attempts to update their profile photo while offline or with unstable connectivity.
+
+### System Response
+
+The new photo is saved locally and marked as "pending upload."
+
+The UI immediately displays the updated photo from the local cache.
+
+A subtle banner informs the user that the photo will sync to their profile once connectivity resumes.
+
+### Possible Antipatterns
+
+Lost Content: The app fails to save the photo locally, causing the change to disappear after app restart.
+
+Non-existent Result Notification: The user is unaware the photo hasn’t synced to the server, leading to confusion on other devices.
+
+Misleading UI State: The photo appears updated locally but remains unchanged for other users or devices.
+
+### Caching and Retrieving Strategy
+
+Local Storage (Shared Preferences): Save the file path to the cached image and flag it for synchronization.
+
+Remote Storage (Firebase): Automatically upload the image file and update the profile photo URL once online.
+
+Conflict Handling: If the user updates the photo again before syncing, prioritize the most recent version.
+
+### Stored Data Type
+
+Local: Image file (byte array or cached file path).
+
+Remote: Image URL (AWS-S3) linked to the user profile.
