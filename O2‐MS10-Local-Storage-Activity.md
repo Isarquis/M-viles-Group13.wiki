@@ -64,6 +64,7 @@ The user opens the product list and attempts to search or filter products, but t
 * **Image data:** URLs (AWS-S3). 
 
 ### Eventual connectivity diagram
+![Empathy map Template_2025-04-05_00-02-18](https://github.com/user-attachments/assets/fc680e54-94dc-46b8-afd5-bca684948134)
 
 
 ## 4. No Connectivity for Profile Photo Update
