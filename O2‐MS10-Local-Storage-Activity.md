@@ -101,3 +101,6 @@ The user attempts to update their profile photo while offline or with unstable c
 * **Local:** Image file (byte array or cached file path).
 
 * **Remote:** Image URL (AWS-S3) linked to the user profile.
+
+### Eventual Connectivity Diagram
+![Connectivity diagram](https://github.com/ppenaranda/personal-attachment/blob/main/Connectivity%20Diagram_2025-04-05_00-40-06.png)
