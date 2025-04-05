@@ -158,12 +158,13 @@ The user attempts to place a bid on a product, but their device has no active in
 * **Bid Conflict:** The user places multiple offline bids, which all sync at once, causing logic errors.
 
 ### **Caching and Retrieving Strategy**  
-* **Cache then network:** Save the bid locally first and provide visual feedback that the bid is pending, not confirmed, until the app is able to sync it to the server.
+* **Cache then network:** Save the bid locally first and provide visual feedback that the bid is pending, not confirmed, until it is synced.  
+* **Local Storage (SQL DB):** Save bid details (product ID, user ID, bid amount, status = "pending").  
+* **Remote Storage (Firebase):** Sync pending bids once online, validate if the bid is still valid, and update the bid status accordingly.
 
 ### **Stored Data Type**  
 * **Local:** productID (int), userID (int), bidAmount (float), status (string: "pending")  
 * **Remote:** Full bid info + timestamp + server confirmation status
 
 ### Eventual Connectivity Diagram
-
 
