@@ -148,7 +148,7 @@ The user attempts to place a bid on a product, but their device has no active in
 
 ### **System Response**  
 * The system saves the bid request locally as a “pending bid.”  
-* The UI displays the bid as "pending" and notifies the user that it will sync once connectivity resumes.  
+* The UI displays a clear message indicating that the bid is pending and will be submitted once connectivity is restored.  
 * The product is temporarily locked for re-bidding by the same user until confirmation or failure is received after reconnection.
 
 ### **Possible Antipatterns**  
@@ -158,11 +158,12 @@ The user attempts to place a bid on a product, but their device has no active in
 * **Bid Conflict:** The user places multiple offline bids, which all sync at once, causing logic errors.
 
 ### **Caching and Retrieving Strategy**  
-* **Local Storage (SQL DB):** Save bid details (product ID, user ID, bid amount, status = "pending").  
-* **Remote Storage (Firebase):** Sync pending bids once online, validate if the bid is still valid, and update the bid status accordingly.
+* **Cache then network:** Save the bid locally first and provide visual feedback that the bid is pending, not confirmed, until the app is able to sync it to the server.
 
 ### **Stored Data Type**  
 * **Local:** productID (int), userID (int), bidAmount (float), status (string: "pending")  
 * **Remote:** Full bid info + timestamp + server confirmation status
+
+### Eventual Connectivity Diagram
 
 
