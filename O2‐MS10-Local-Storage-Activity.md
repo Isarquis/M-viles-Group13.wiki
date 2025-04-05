@@ -139,6 +139,7 @@ The user attempts to purchase a product, but their device has no active internet
 * **Remote Storage (Firebase):** Complete transaction data, including purchase confirmation, order number, payment status, and product inventory updates.
 
 ### Eventual Connectivity Diagram
+<img width="949" alt="image" src="https://github.com/user-attachments/assets/395009bf-893a-4302-8230-09dc7ff3e617" />
 
 
 
