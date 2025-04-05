@@ -190,3 +190,4 @@ The user attempts to place a bid on a product, but their device has no active in
 * **Remote:** Full bid info + timestamp + server confirmation status
 
 ### Eventual Connectivity Diagram
+<img width="730" alt="image" src="https://github.com/user-attachments/assets/d0f64b30-efd3-40e8-a6bc-c570890a0cd8" />
