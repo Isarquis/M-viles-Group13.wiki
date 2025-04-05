@@ -104,3 +104,42 @@ The user attempts to update their profile photo while offline or with unstable c
 
 ### Eventual Connectivity Diagram
 ![Connectivity diagram](https://github.com/ppenaranda/personal-attachment/blob/main/Connectivity%20Diagram_2025-04-05_00-40-06.png)
+
+
+## 5. No Connectivity for Product Purchase
+
+
+### Event Description
+The user attempts to purchase a product, but their device has no active internet connection or the connection is unstable at the time of purchase.
+
+### System Response
+
+* The system saves the purchase request locally as a “pending purchase” and shows a confirmation screen stating that the transaction will be completed once connectivity is restored.
+
+* The UI immediately displays the pending status and notifies the user that the purchase is in process and will sync to the server once back online.
+
+### Possible Antipatterns
+
+* **Lost Content:** The user does not see the pending purchase stored locally after attempting the transaction without connectivity.
+
+* **Non-existent Result Notification:** The user is not informed about the inability to complete the purchase due to connectivity issues, leading to frustration when they try to complete the action again.
+
+* **Misleading UI State:** The purchase appears successful in the UI but fails to reflect on the server once connectivity is restored, causing inconsistencies across devices.
+
+### Caching and Retrieving Strategy
+
+* **Local Storage (Cache):** Save a snapshot of the product details (product ID, price, user information) and the “pending” purchase status for offline access.
+
+* **Remote Storage (Firebase):** Once connectivity is restored, sync the “pending” purchase request to the server, including the user and product data, and update the purchase status.
+
+### Stored Data Type
+
+* **Local Storage:** Product ID, user ID, product price, and purchase status (pending).
+
+* **Remote Storage (Firebase):** Complete transaction data, including purchase confirmation, order number, payment status, and product inventory updates.
+
+### Eventual Connectivity Diagram
+
+
+
+
