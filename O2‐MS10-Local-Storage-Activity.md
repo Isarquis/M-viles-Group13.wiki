@@ -66,6 +66,28 @@ The user opens the product list and attempts to search or filter products, but t
 ### Eventual connectivity diagram
 ![Empathy map Template_2025-04-05_00-02-18](https://github.com/user-attachments/assets/fc680e54-94dc-46b8-afd5-bca684948134)
 
+## 3. No connectivity to access user credentials
+
+### **Event description** 
+The user attempts to login but their device doesn't have an internec connection.
+
+### **System response**
+The app should try to verify the users login information but, upon a connection time-out, it needs to notify the user of the lack of connection.
+
+### **Possible antipatterns**
+
+1. **Non informative message:** The app notifies about the failure of a process but not that is the login nor the lack of connection.
+2.  **Stuck progress notification:** The app gets stuck trying to retrieve the users credentials. 
+
+### **Caching and retrieving strategy** 
+Remote storage, notify of the unavailability and queue the query to the database.
+
+### **Stored data type:** 
+Strings with the username and password, properly encripted due to security concerns. 
+
+### Eventual connectivity diagram
+![EventualConectivityUserCredentials drawio](https://github.com/user-attachments/assets/4ce5ea1c-a966-433c-8332-28d66e7319e4)
+
 
 ## 4. No Connectivity for Profile Photo Update
 
