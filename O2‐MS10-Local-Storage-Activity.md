@@ -181,7 +181,7 @@ The user attempts to place a bid on a product, but their device has no active in
 
 ### **Caching and Retrieving Strategy**  
 * **Why is it saved?** To guarantee that the bid action is not lost when the user is offline, and to ensure it gets processed once connectivity is restored.  
-* **Cache then network:** Save the bid locally first and provide visual feedback that the bid is pending, not confirmed, until it is synced.  
+* **Cache then network:** If there is no conection, it Saves the bid locally first and provide visual feedback that the bid is pending, not confirmed, until it is synced.  
 * **Local Storage (SQL DB):** Save bid details (product ID, user ID, bid amount, status = "pending").  
 * **Remote Storage (Firebase):** Sync pending bids once online, validate if the bid is still valid, and update the bid status accordingly.
 
