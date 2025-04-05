@@ -141,6 +141,28 @@ The user attempts to purchase a product, but their device has no active internet
 ### Eventual Connectivity Diagram
 <img width="949" alt="image" src="https://github.com/user-attachments/assets/395009bf-893a-4302-8230-09dc7ff3e617" />
 
+## 6. No Connectivity for Bid Submission
 
+### **Event Description**  
+The user attempts to place a bid on a product, but their device has no active internet connection or the connection is unstable at the time of bidding.
+
+### **System Response**  
+* The system saves the bid request locally as a “pending bid.”  
+* The UI displays the bid as "pending" and notifies the user that it will sync once connectivity resumes.  
+* The product is temporarily locked for re-bidding by the same user until confirmation or failure is received after reconnection.
+
+### **Possible Antipatterns**  
+* **Lost Content:** The bid is not saved locally and disappears after app restart.  
+* **Non-existent Result Notification:** The user is not informed that the bid hasn’t been submitted.  
+* **Misleading UI State:** The bid appears accepted, but no record exists in the backend.  
+* **Bid Conflict:** The user places multiple offline bids, which all sync at once, causing logic errors.
+
+### **Caching and Retrieving Strategy**  
+* **Local Storage (SQL DB):** Save bid details (product ID, user ID, bid amount, status = "pending").  
+* **Remote Storage (Firebase):** Sync pending bids once online, validate if the bid is still valid, and update the bid status accordingly.
+
+### **Stored Data Type**  
+* **Local:** productID (int), userID (int), bidAmount (float), status (string: "pending")  
+* **Remote:** Full bid info + timestamp + server confirmation status
 
 
