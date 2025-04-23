@@ -20,9 +20,9 @@ Nicolas Riveros - Features
 
 # Eventual connectivity strategies
 
-## PPOFS
+## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
-## David Zamora
+### **POOF**
 
 We identified a performance point of failure in the widget where the product list is defined, specifically in the _loadProducts function. The app is requesting all products from the database, regardless of their availability status, and then filtering them in the client-side to keep only those marked as "available". This results in unnecessary data being transferred and processed, which can impact both network usage and memory consumption on the user’s device.
 
@@ -39,9 +39,25 @@ To fix this performance issue, the query should be optimized to retrieve only pr
 
 ![image](https://github.com/user-attachments/assets/cd45d289-1da3-48ff-a658-36a2ebf61513)
 
+### **POOF:** Homepage & Product List, No Offline Fallback When Fetching Products
+
+In the _loadProducts() method (used in HomePage and ProductList), the app fetches all products from Firestore every time the screen is rendered. However, it doesn’t implement any kind of fallback or recovery in case the device is offline or loses connection, there’s no error message or user feedback indicating that connectivity is the issue.
+
+<img width="519" alt="Captura de pantalla 2025-04-23 a la(s) 7 41 09 a m" src="https://github.com/user-attachments/assets/1b6a32ee-dd8c-4cf1-b1f7-133daee8cc65" />
+
+### **POOF:** Login/Auth - Fails Silently
+
+Login and registration rely on Firebase Authentication, which performs network requests. If a user is offline and tries to log in or register, nothing happens visibly. There’s no loading state, error dialog, or retry mechanism. This method silently fails on network issues. The user receives no clue that their action failed due to being offline.
+
+<img width="549" alt="Captura de pantalla 2025-04-23 a la(s) 7 35 41 a m" src="https://github.com/user-attachments/assets/bab976ec-f8c3-4936-b302-869cf4357374" />
+
+### **POOF:** Login/Auth - Recently Added Products on Home
+
+The homepage displays a list of “Recently Added” products. These are calculated from _allProducts loaded via _loadProducts(). If there is no connection, _allProducts will be empty (or null), and the "Recently Added" section will be blank, potentially causing layout issues or bad UX. Like we see in the code But it doesn’t account for the case where _allProducts is empty because Firestore couldn’t load.
+
+<img width="329" alt="Captura de pantalla 2025-04-23 a la(s) 7 49 06 a m" src="https://github.com/user-attachments/assets/a6b8d012-6884-44d5-a222-a76eb6c2457d" />
 
 
-## Flutter - iOS
 
 ## Kotlin - Android
 
