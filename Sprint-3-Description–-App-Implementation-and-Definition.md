@@ -48,4 +48,6 @@
 ## Milestone and issues 
 https://github.com/Isarquis/M-viles-Group13/milestones
 
+# Kanban Board
+
 ## Ethics Video
