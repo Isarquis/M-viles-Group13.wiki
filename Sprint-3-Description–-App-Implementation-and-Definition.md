@@ -63,8 +63,6 @@ The homepage displays a list of “Recently Added” products. These are calcula
 
 # Business questions (BQ)
 
-# Eventual connectivity scenarios and behavior of the map
-
 # Local storage strategies
 
 ## Flutter - iOS
