@@ -1,5 +1,3 @@
-# Eventual connectivity scenarios and behavior of the map
-
 # List of all the features
 
 ## Flutter - iOS
@@ -26,6 +24,8 @@
 ## Flutter - iOS
 
 ## Kotlin - Android
+
+# Eventual connectivity scenarios and behavior of the map
 
 # Local storage strategies
 
