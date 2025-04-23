@@ -20,6 +20,8 @@ Nicolas Riveros - Features
 
 # Eventual connectivity strategies
 
+
+
 ## Flutter - iOS
 
 ## Kotlin - Android
