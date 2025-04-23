@@ -18,13 +18,13 @@ Nicolas Riveros - Features
 ## Kotlin - Android
 
 
-# Business questions (BQ)
-
 # Eventual connectivity strategies
 
 ## Flutter - iOS
 
 ## Kotlin - Android
+
+# Business questions (BQ)
 
 # Eventual connectivity scenarios and behavior of the map
 
