@@ -20,7 +20,7 @@ Nicolas Riveros - Features
 
 # Eventual connectivity strategies
 
-PPOFS
+## PPOFS
 
 ## David Zamora
 
