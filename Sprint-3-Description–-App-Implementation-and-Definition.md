@@ -45,4 +45,7 @@
 
 ## Kotlin - Android
 
+## Milestone and issues 
+https://github.com/Isarquis/M-viles-Group13/milestones
 
+## Ethics Video
