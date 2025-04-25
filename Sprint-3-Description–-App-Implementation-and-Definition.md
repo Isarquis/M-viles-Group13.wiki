@@ -101,5 +101,7 @@ The homepage displays a list of “Recently Added” products. These are calcula
 https://github.com/Isarquis/M-viles-Group13/milestones
 
 # Kanban Board
+https://github.com/users/Isarquis/projects/2
+
 
 ## Ethics Video
