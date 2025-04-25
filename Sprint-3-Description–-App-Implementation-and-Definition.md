@@ -62,7 +62,7 @@ Login and registration rely on Firebase Authentication, which performs network r
 
 <img width="549" alt="Captura de pantalla 2025-04-23 a la(s) 7 35 41 a m" src="https://github.com/user-attachments/assets/bab976ec-f8c3-4936-b302-869cf4357374" />
 
-### **POOF:** Login/Auth - Recently Added Products on Home
+### **POOF:** Homepage - Recently Added Products on Home
 
 The homepage displays a list of “Recently Added” products. These are calculated from _allProducts loaded via _loadProducts(). If there is no connection, _allProducts will be empty (or null), and the "Recently Added" section will be blank, potentially causing layout issues or bad UX. Like we see in the code But it doesn’t account for the case where _allProducts is empty because Firestore couldn’t load.
 
