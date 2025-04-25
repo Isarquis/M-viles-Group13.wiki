@@ -158,6 +158,8 @@ If the user lost connection after initially loading the map, the app would remai
 **Improved System Behavior Strategy**  
 
 **Improved Implementation**  
+![image](https://github.com/user-attachments/assets/0f432526-f24b-4fa6-8d40-b06330eea67b)
+
 
 The app now gracefully handles connectivity changes:
 
