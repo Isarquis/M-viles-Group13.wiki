@@ -116,24 +116,24 @@ The app is blank in the map's space. No location markers are placed. The user is
 3. Map File Embedded Incorrectly: The map is not loaded. 
 
 **Improved System Behavior Strategy**
-First, using the Room library, local entities are created for product an user, in order to save the data. 
+* First, using the Room library, local entities are created for product an user, in order to save the data. 
 
 ![image](https://github.com/user-attachments/assets/9f51e9f6-99dc-4c3c-a35c-9391b2e12b1c)
 
 This entities are used in the DAO's, which work as a layer to abstract data for the bussiness layer to work easier. 
 ![image](https://github.com/user-attachments/assets/11d454d4-afa3-4114-ba01-6ec2e41154b0)
 
-Finally, a local database is created in the app. It includes the DAOs previously created.
+* Finally, a local database is created in the app. It includes the DAOs previously created.
 ![image](https://github.com/user-attachments/assets/52ffcae5-de94-48a3-9c52-7aac0f716af6)
 
-After this implementation, the repositories were modify to use the DAO's functions in case there is no internet connection. For example, to get a product by user: 
+* After this implementation, the repositories were modify to use the DAO's functions in case there is no internet connection. For example, to get a product by user: 
 ![image](https://github.com/user-attachments/assets/24d2b2d8-1ef3-4510-86d7-67913b3667aa)
 
-Regarding the Map caching, by using google maps, once the map is created, it is automatically cached, assuring it can be shown when the is no internet connection. 
+* Regarding the Map caching, by using google maps, once the map is created, it is automatically cached, assuring it can be shown when the is no internet connection. 
 ![image](https://github.com/user-attachments/assets/55c76c31-ff04-4e4a-ade8-b1d1dde9a236)
 
 **Eventual connectivity diagram**
-![Untitled_2025-04-04_22-25-08](https://github.com/user-attachments/assets/77854daf-8718-49f9-80f4-a948ff8134b2)
+![Untitled_2025-04-25_14-04-11](https://github.com/user-attachments/assets/ff2b7cd9-2fc0-4aa9-af02-6991e4b3feb4)
 
 ### **POOF:** No location access for map feature
 
@@ -160,7 +160,7 @@ The app shows a whole world map with no specific focus. The centering button doe
 
 **Improved System Behavior Strategy**
 ![image](https://github.com/user-attachments/assets/ecaa539e-ef5f-47ba-b9ea-23b0120c2270)
-The location is saved in the caché. In case the app needs the user location and the location is not enabled, the app will use the cached one in the last connection. If the user has never allowed the location access, the app will show a default map and will notify the user that there is not a known location. 
+* The location is saved in the caché. In case the app needs the user location and the location is not enabled, the app will use the cached one in the last connection. If the user has never allowed the location access, the app will show a default map and will notify the user that there is not a known location. 
 
 **Eventual connectivity diagram**
 ![Untitled_2025-04-04_22-25-08](https://github.com/user-attachments/assets/77854daf-8718-49f9-80f4-a948ff8134b2)
