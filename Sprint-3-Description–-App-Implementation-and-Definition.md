@@ -22,23 +22,6 @@ Nicolas Riveros - Features
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
-### **POOF**
-
-We identified a performance point of failure in the widget where the product list is defined, specifically in the _loadProducts function. The app is requesting all products from the database, regardless of their availability status, and then filtering them in the client-side to keep only those marked as "available". This results in unnecessary data being transferred and processed, which can impact both network usage and memory consumption on the user’s device.
-
-The issue arises because the Firestore query does not include any filtering criteria, so it retrieves all documents in the collection. This is inefficient, especially as the database grows over time, because it transfers a large volume of irrelevant data that must then be filtered in memory on the client side.
-Filtering code:
-
-![image](https://github.com/user-attachments/assets/e9368e2c-8790-4ae4-bba4-3dedd548c2a8)
-
-Current DB access:
-
-![image](https://github.com/user-attachments/assets/ec5e43e8-2667-4f50-ae65-c48cac6289cb)
-
-To fix this performance issue, the query should be optimized to retrieve only products with "available" status directly from Firestore. This reduces both network usage and client-side processing, significantly improving performance.
-
-![image](https://github.com/user-attachments/assets/cd45d289-1da3-48ff-a658-36a2ebf61513)
-
 ### **POOF:** Homepage & Product List, No Offline Fallback When Fetching Products
 
 In the _loadProducts() method (used in HomePage and ProductList), the app fetches all products from Firestore every time the screen is rendered. However, it doesn’t implement any kind of fallback or recovery in case the device is offline or loses connection, there’s no error message or user feedback indicating that connectivity is the issue.
@@ -58,13 +41,44 @@ In the _loadProducts() method (used in HomePage and ProductList), the app fetche
 
 ### **POOF:** Login/Auth
 
+**SCENARIO BEFORE IMPROVEMENTS**
+
 **Event Description**
 
 When the user attempts to log in or register through Firebase Authentication and the internet connection is lost (the device enters airplane mode), the app initially accepted the login attempt without providing feedback. The operation silently failed, with no visual indicators (such as loading spinners) or user-facing error messages. As a result, users remained on the login page with no indication of whether their request was processed, failed, or queued.
 
+<img width="549" alt="Captura de pantalla 2025-04-23 a la(s) 7 35 41 a m" src="https://github.com/user-attachments/assets/bab976ec-f8c3-4936-b302-869cf4357374" />
+
 **System Response (Before Improvements)**
 
-<img width="549" alt="Captura de pantalla 2025-04-23 a la(s) 7 35 41 a m" src="https://github.com/user-attachments/assets/bab976ec-f8c3-4936-b302-869cf4357374" />
+* The app did not notify users of connectivity failure.
+
+* There was no cancelation mechanism or retry option.
+
+* The interface remained static, appearing unresponsive or broken.
+
+**Data Involved**
+
+* Stored Data Type: User credentials (email/password) entered in form fields.
+
+* Storage Location: No local storage was used to persist this action or provide recovery.
+
+**Caching and Retry Strategy:** None, The login operation was not deferred or cached. No attempt to resume was made.
+
+* Antipattern: Message with Exception Trace (MET)
+This antipattern occurs when technical error messages intended for debugging (such as Firebase or HTTP exception traces) are shown directly to end users. These messages contain internal exception names, bracketed codes, or raw error formats that confuse non-technical users.
+
+The previous implementation violated good UX practices by exposing raw exception messages from FirebaseAuth, such as [firebase_auth/network-request-failed]..., directly to the user. This represents the “Message with Exception Trace (MET)” antipattern. These messages are technical, confusing, and provide no actionable guidance. 
+
+**Improved System Behavior Strategy**
+
+* The system now checks for network availability via connectivity_plus.
+* Authentication attempts are wrapped in a try-catch block to trap exceptions like network-request-failed.
+* A modal AlertDialog is displayed to the user, explaining the connectivity issue clearly.
+* A loading indicator (CircularProgressIndicator) is used during the network operation to provide visual feedback.
+
+
+
 
 ### **POOF:** Homepage - Recently Added Products on Home
 
