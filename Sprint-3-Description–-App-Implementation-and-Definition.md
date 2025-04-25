@@ -56,9 +56,13 @@ In the _loadProducts() method (used in HomePage and ProductList), the app fetche
 **Connectivity Strategy **
 
 
-### **POOF:** Login/Auth - Fails Silently
+### **POOF:** Login/Auth
 
-Login and registration rely on Firebase Authentication, which performs network requests. If a user is offline and tries to log in or register, nothing happens visibly. There’s no loading state, error dialog, or retry mechanism. This method silently fails on network issues. The user receives no clue that their action failed due to being offline.
+**Event Description**
+
+When the user attempts to log in or register through Firebase Authentication and the internet connection is lost (the device enters airplane mode), the app initially accepted the login attempt without providing feedback. The operation silently failed, with no visual indicators (such as loading spinners) or user-facing error messages. As a result, users remained on the login page with no indication of whether their request was processed, failed, or queued.
+
+**System Response (Before Improvements)**
 
 <img width="549" alt="Captura de pantalla 2025-04-23 a la(s) 7 35 41 a m" src="https://github.com/user-attachments/assets/bab976ec-f8c3-4936-b302-869cf4357374" />
 
