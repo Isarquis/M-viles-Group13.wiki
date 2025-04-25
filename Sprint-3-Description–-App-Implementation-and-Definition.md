@@ -128,7 +128,19 @@ To solve this issue, the system now incorporates offline-first resilience with a
 
 **APP RESULTS - OFFLINE**
 
+### PPOF Map
+**Event description **
 
+When the user accessed the Nearby Products Map, if the device lost internet connection, the app immediately failed to load the map tiles and product markers.
+The system either displayed a blank (gray) map without clear error messaging, or simply failed to load product data.
+If the user lost connection after initially loading the map, the app would refresh and display an error, removing all loaded content, forcing the user to reload everything from scratch once connection was restored.
+
+**System response before improvements **
+
+The Google Map background appeared blank or gray.
+	•	No user-friendly message was shown when there was no connection.
+	•	Losing connection forced the loss of all previously loaded map and product data.
+	•	No graceful fallback or offline behavior.
 ## Kotlin - Android
 ### **POOF:** No internet access for map feature
 
@@ -138,7 +150,10 @@ To solve this issue, the system now incorporates offline-first resilience with a
 When the user is on airplane mode or turns of the device's wifi, the map will not load. Also, the closest products and users are not shown as there is no connection to the remote database. 
 
 **System Response (Before Improvements)**
-The app is blank in the map's space. No location markers are placed. The user is not notified about what is happening and why is not working the functionality. 
+
+The app keeps loading the map's space. It will never load.
+No location markers are showed. 
+The user is not notified about what is happening and why is not working the functionality. 
 
 
 **Data Involved**
