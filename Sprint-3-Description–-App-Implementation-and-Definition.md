@@ -123,6 +123,8 @@ This antipattern occurs when an app fails to perform a connectivity-dependent op
 
 To solve this issue, the system now incorporates offline-first resilience with appropriate feedback mechanisms, uses connectivity_plus to check for internet access before fetching products from Firestore. On successful online fetch, products are persisted locally using Hive (offline_products box). If the device is offline, the app attempts to load cached data instead.If no network and no cached data exist, _allProducts is set to empty, _isOffline is flagged as true, and a clear message ("Not internet connection") is displayed.
 
+<img width="422" alt="image" src="https://github.com/user-attachments/assets/929ed8f5-3b93-4271-95da-47e0897706e1" />
+
 
 **APP RESULTS - OFFLINE**
 
