@@ -99,6 +99,9 @@ The homepage displays a list of “Recently Added” products. These are calcula
 
 <img width="329" alt="Captura de pantalla 2025-04-23 a la(s) 7 49 06 a m" src="https://github.com/user-attachments/assets/a6b8d012-6884-44d5-a222-a76eb6c2457d" />
 
+<img width="370" alt="image" src="https://github.com/user-attachments/assets/02a9d0c4-eabb-4f53-85a5-8dee28b1e1a1" />
+
+
 **Data Involved**
 
 * Stored Data Type: List of Product objects with fields like title, price, image, category, createdAt.
