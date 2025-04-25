@@ -52,6 +52,9 @@ This antipattern occurs when technical error messages intended for debugging (su
 
 The previous implementation violated good UX practices by exposing raw exception messages from FirebaseAuth, such as [firebase_auth/network-request-failed]..., directly to the user. This represents the “Message with Exception Trace (MET)” antipattern. These messages are technical, confusing, and provide no actionable guidance. 
 
+![image](https://github.com/user-attachments/assets/fc4256b5-ebc2-4358-8a0f-3c49f5c17d13)
+
+
 **APP**
 
 <img src="https://github.com/user-attachments/assets/1a79558c-bcd6-4337-9fb3-bcc7832b8551" width="200"/>
