@@ -64,18 +64,22 @@ The previous implementation violated good UX practices by exposing raw exception
 
 * A modal AlertDialog is displayed to the user, explaining the connectivity issue clearly, and catch errors gracefully and show a user-friendly message instead of raw Firebase exception traces.
 
-<img src"https://github.com/user-attachments/assets/a74b4bb3-427e-45dc-8f67-fea0a598b140" width="200"/>
-
+<img src="https://github.com/user-attachments/assets/a74b4bb3-427e-45dc-8f67-fea0a598b140" width="200"/>
 ### **POOF:** Homepage & Product List, No Offline Fallback When Fetching Products
 
 In the _loadProducts() method (used in HomePage and ProductList), the app fetches all products from Firestore every time the screen is rendered. However, it doesn’t implement any kind of fallback or recovery in case the device is offline or loses connection, there’s no error message or user feedback indicating that connectivity is the issue.
 
-<img width="519" alt="Captura de pantalla 2025-04-23 a la(s) 7 41 09 a m" src="https://github.com/user-attachments/assets/1b6a32ee-dd8c-4cf1-b1f7-133daee8cc65" width="200" />
-
+<img width="519" alt="Captura de pantalla 2025-04-23 a la(s) 7 41 09 a m" src="https://github.com/user-attachments/assets/1b6a32ee-dd8c-4cf1-b1f7-133daee8cc65" width="200"/>
 
 **APP RESULTS - OFFLINE**
+
 <img src="https://github.com/user-attachments/assets/af9ffcce-98c8-4457-a714-f5c16e44f513" width="200"/>
 <img src="https://github.com/user-attachments/assets/c98f3618-a282-437d-8317-b6262940c75d" width="200"/>
+
+
+
+
+
 
 ### **POOF:** Homepage - Recently Added Products on Home
 
