@@ -18,7 +18,7 @@ Nicolas Riveros - Features
 ## Kotlin - Android
 
 
-# Eventual connectivity strategies
+# Eventual Connectivity Strategy Design
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
@@ -44,6 +44,17 @@ To fix this performance issue, the query should be optimized to retrieve only pr
 In the _loadProducts() method (used in HomePage and ProductList), the app fetches all products from Firestore every time the screen is rendered. However, it doesn’t implement any kind of fallback or recovery in case the device is offline or loses connection, there’s no error message or user feedback indicating that connectivity is the issue.
 
 <img width="519" alt="Captura de pantalla 2025-04-23 a la(s) 7 41 09 a m" src="https://github.com/user-attachments/assets/1b6a32ee-dd8c-4cf1-b1f7-133daee8cc65" />
+
+**Scenario Handled**
+
+1. User launches the app with no internet.
+
+2. User navigates to HomePage or ProductList and loses connection mid-session.
+
+3. Firestore response times out due to poor network.
+
+**Connectivity Strategy **
+
 
 ### **POOF:** Login/Auth - Fails Silently
 
