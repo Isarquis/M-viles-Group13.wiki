@@ -22,13 +22,6 @@ Nicolas Riveros - Features
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
-### **POOF:** Homepage & Product List, No Offline Fallback When Fetching Products
-
-In the _loadProducts() method (used in HomePage and ProductList), the app fetches all products from Firestore every time the screen is rendered. However, it doesn’t implement any kind of fallback or recovery in case the device is offline or loses connection, there’s no error message or user feedback indicating that connectivity is the issue.
-
-<img width="519" alt="Captura de pantalla 2025-04-23 a la(s) 7 41 09 a m" src="https://github.com/user-attachments/assets/1b6a32ee-dd8c-4cf1-b1f7-133daee8cc65" />
-
-
 ### **POOF:** Login/Auth
 
 **SCENARIO BEFORE IMPROVEMENTS**
@@ -53,10 +46,15 @@ When the user attempts to log in or register through Firebase Authentication and
 
 **Caching and Retry Strategy:** None, The login operation was not deferred or cached. No attempt to resume was made.
 
-* Antipattern: Message with Exception Trace (MET)
+
+**Antipattern: Message with Exception Trace (MET)**
+
 This antipattern occurs when technical error messages intended for debugging (such as Firebase or HTTP exception traces) are shown directly to end users. These messages contain internal exception names, bracketed codes, or raw error formats that confuse non-technical users.
 
 The previous implementation violated good UX practices by exposing raw exception messages from FirebaseAuth, such as [firebase_auth/network-request-failed]..., directly to the user. This represents the “Message with Exception Trace (MET)” antipattern. These messages are technical, confusing, and provide no actionable guidance. 
+
+**APP**
+![image](https://github.com/user-attachments/assets/1a79558c-bcd6-4337-9fb3-bcc7832b8551)
 
 **Improved System Behavior Strategy**
 
@@ -67,6 +65,19 @@ The previous implementation violated good UX practices by exposing raw exception
 * A modal AlertDialog is displayed to the user, explaining the connectivity issue clearly, and catch errors gracefully and show a user-friendly message instead of raw Firebase exception traces.
 
 <img width="469" alt="image" src="https://github.com/user-attachments/assets/a74b4bb3-427e-45dc-8f67-fea0a598b140" />
+
+### **POOF:** Homepage & Product List, No Offline Fallback When Fetching Products
+
+In the _loadProducts() method (used in HomePage and ProductList), the app fetches all products from Firestore every time the screen is rendered. However, it doesn’t implement any kind of fallback or recovery in case the device is offline or loses connection, there’s no error message or user feedback indicating that connectivity is the issue.
+
+<img width="519" alt="Captura de pantalla 2025-04-23 a la(s) 7 41 09 a m" src="https://github.com/user-attachments/assets/1b6a32ee-dd8c-4cf1-b1f7-133daee8cc65" />
+
+**APP RESULTS - OFFLINE**
+
+![image](https://github.com/user-attachments/assets/af9ffcce-98c8-4457-a714-f5c16e44f513)
+
+![IMG_5433](https://github.com/user-attachments/assets/c98f3618-a282-437d-8317-b6262940c75d)
+
 ### **POOF:** Homepage - Recently Added Products on Home
 
 The homepage displays a list of “Recently Added” products. These are calculated from _allProducts loaded via _loadProducts(). If there is no connection, _allProducts will be empty (or null), and the "Recently Added" section will be blank, potentially causing layout issues or bad UX. Like we see in the code But it doesn’t account for the case where _allProducts is empty because Firestore couldn’t load.
