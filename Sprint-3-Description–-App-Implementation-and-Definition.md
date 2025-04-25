@@ -87,10 +87,41 @@ In the _loadProducts() method (used in HomePage and ProductList), the app fetche
 
 ### **POOF:** Homepage - Recently Added Products on Home
 
+**SCENARIO BEFORE IMPROVEMENTS**
+
+**Event Description**
+
 The homepage displays a list of “Recently Added” products. These are calculated from _allProducts loaded via _loadProducts(). If there is no connection, _allProducts will be empty (or null), and the "Recently Added" section will be blank, potentially causing layout issues or bad UX. Like we see in the code But it doesn’t account for the case where _allProducts is empty because Firestore couldn’t load.
+
+**System Response (Before Improvements)**
+
+* No verification of network connectivity. No fallback logic in case of offline mode or server failure.  No user feedback shown when products fail to load. The system proceeds with rendering, even if _allProducts is empty.
 
 <img width="329" alt="Captura de pantalla 2025-04-23 a la(s) 7 49 06 a m" src="https://github.com/user-attachments/assets/a6b8d012-6884-44d5-a222-a76eb6c2457d" />
 
+**Data Involved**
+
+* Stored Data Type: List of Product objects with fields like title, price, image, category, createdAt.
+
+* Storage Location: Initially fetched from Firestore, no local storage used before.
+
+**Caching and Retry Strategy:** 
+No caching strategy or retry logic existed. The app tried to fetch directly from Firestore and silently failed if offline. Not implemented prior to improvements. Users had to manually reopen the app or retry later.
+
+**Antipattern: Nonexistent Notification of Problem when Performing an Action (NNPPA)**
+
+Nonexistent notification of a problem when performing an action. This antipattern occurs when the app performs a connectivity-dependent action, such as fetching data from a remote backend, fails due to lack of connection, but does not inform the user that the action failed or why. As a result, the interface behaves silently, leading the user to misinterpret the state of the system.
+
+This antipattern occurs when an app fails to perform a connectivity-dependent operation and does not notify the user of the problem, offering no context, retry suggestion, or visual feedback. In this case, the app silently fails to retrieve data from Firestore. The "Recently Added" and "Recommended" section appears empty. The user is not informed that the issue stems from lack of connectivity.
+
+**APP**
+
+**Improved System Behavior Strategy**
+
+To solve this issue, the system now incorporates offline-first resilience with appropriate feedback mechanisms, uses connectivity_plus to check for internet access before fetching products from Firestore. On successful online fetch, products are persisted locally using Hive (offline_products box). If the device is offline, the app attempts to load cached data instead.If no network and no cached data exist, _allProducts is set to empty, _isOffline is flagged as true, and a clear message ("Not internet connection") is displayed.
+
+
+**APP RESULTS - OFFLINE**
 
 
 ## Kotlin - Android
