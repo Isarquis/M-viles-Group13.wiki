@@ -91,6 +91,79 @@ The homepage displays a list of “Recently Added” products. These are calcula
 
 
 ## Kotlin - Android
+### **POOF:** No internet access for map feature
+
+**SCENARIO BEFORE IMPROVEMENTS**
+
+**Event Description**
+When the user is on airplane mode or turns of the device's wifi, the map will not load. Also, the closest products and users are not shown as there is no connection to the remote database. 
+
+**System Response (Before Improvements)**
+The app is blank in the map's space. No location markers are placed. The user is not notified about what is happening and why is not working the functionality. 
+
+
+**Data Involved**
+
+* Stored Data Type: map, close products and users. 
+
+* Storage Location: The map is cached. Products and users are stored locally using the room library. This creates a local relational database. 
+
+**Caching and Retry Strategy:** 
+
+* Antipattern: 
+1. Nonexistent notification of problem when performing an action
+2. Lost content: The user and products information can not be fetched from the Firebase database. 
+3. Map File Embedded Incorrectly: The map is not loaded. 
+
+**Improved System Behavior Strategy**
+First, using the Room library, local entities are created for product an user, in order to save the data. 
+
+![image](https://github.com/user-attachments/assets/9f51e9f6-99dc-4c3c-a35c-9391b2e12b1c)
+
+This entities are used in the DAO's, which work as a layer to abstract data for the bussiness layer to work easier. 
+![image](https://github.com/user-attachments/assets/11d454d4-afa3-4114-ba01-6ec2e41154b0)
+
+Finally, a local database is created in the app. It includes the DAOs previously created.
+![image](https://github.com/user-attachments/assets/52ffcae5-de94-48a3-9c52-7aac0f716af6)
+
+After this implementation, the repositories were modify to use the DAO's functions in case there is no internet connection. For example, to get a product by user: 
+![image](https://github.com/user-attachments/assets/24d2b2d8-1ef3-4510-86d7-67913b3667aa)
+
+Regarding the Map caching, by using google maps, once the map is created, it is automatically cached, assuring it can be shown when the is no internet connection. 
+![image](https://github.com/user-attachments/assets/55c76c31-ff04-4e4a-ade8-b1d1dde9a236)
+
+**Eventual connectivity diagram**
+![Untitled_2025-04-04_22-25-08](https://github.com/user-attachments/assets/77854daf-8718-49f9-80f4-a948ff8134b2)
+
+### **POOF:** No location access for map feature
+
+**SCENARIO BEFORE IMPROVEMENTS**
+
+**Event Description**
+When the user is on airplane mode or turns of the device's location, the map will not show the users location and the user is not notified about the irregular behavior. 
+
+**System Response (Before Improvements)**
+The app shows a whole world map with no specific focus. The centering button does not work. The app does not notify the user about the unexpected behaviour. 
+
+
+**Data Involved**
+
+* Stored Data Type: last location known.
+
+* Storage Location: No local storage was used.
+
+**Caching and Retry Strategy:** 
+
+* Antipattern: 
+1. Nonexistent notification of problem when performing an action
+2. Lost content (Lost functionality): The user can press the center map button, but the functionality will not work.
+
+**Improved System Behavior Strategy**
+![image](https://github.com/user-attachments/assets/ecaa539e-ef5f-47ba-b9ea-23b0120c2270)
+The location is saved in the caché. In case the app needs the user location and the location is not enabled, the app will use the cached one in the last connection. If the user has never allowed the location access, the app will show a default map and will notify the user that there is not a known location. 
+
+**Eventual connectivity diagram**
+![Untitled_2025-04-04_22-25-08](https://github.com/user-attachments/assets/77854daf-8718-49f9-80f4-a948ff8134b2)
 
 # Business questions (BQ)
 
