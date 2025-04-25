@@ -173,6 +173,7 @@ The app now gracefully handles connectivity changes:
 
 **Before**  
 ![image](https://github.com/user-attachments/assets/9ac285be-53f5-4e62-9ce6-da992f8b6e80)
+
 This implementation did not validate internet connection before loading the map.
 It also did not handle offline states correctly, leading to infinite loading behavior when the network was unavailable.
 Additionally, markers and selected product details would fail silently without user feedback.
