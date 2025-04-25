@@ -288,19 +288,34 @@ The app shows a whole world map with no specific focus. The centering button doe
 
 # Local storage strategies
 
-## Flutter - iOS
+## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
+
+### Key/Value Database - Hive - Feature HomePage
+
+1. In the Functionalities unctionalities include consulting and displaying products on the Homepage. To guarantee data availability without relying on constant network access, Hive was integrated to locally persist products retrieved from Firestore.
+
+Implementation
+* Database used: Hive (Key/Value NoSQL database for Flutter)
+* Box created: offline_products
+* Saving moment: Every time the application detects an active internet connection, products fetched from Firestore are saved locally.
+* Reading moment: When offline, the app automatically loads products from the local Hive storage.
+* Data stored: Each product is converted into a map (Map<String, dynamic>) format, maintaining key fields such as id, title, price, category, image, createdAt, among others.
+
+<img width="734" alt="image" src="https://github.com/user-attachments/assets/420fd067-13c8-4bde-abc3-ed72886c3643" />
+
+So like this users can browse products even without internet access.Reduces network requests to Firestore, saving data usage and speeding up the UI. Displays an explicit message like "You are offline. Showing store data" to inform users.
 
 ## Kotlin - Android
 
 # Multi-threading strategies
 
-## Flutter - iOS
+## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
 ## Kotlin - Android
 
 # Caching strategies
 
-## Flutter - iOS
+## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
 ## Kotlin - Android
 
