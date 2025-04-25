@@ -28,16 +28,6 @@ In the _loadProducts() method (used in HomePage and ProductList), the app fetche
 
 <img width="519" alt="Captura de pantalla 2025-04-23 a la(s) 7 41 09 a m" src="https://github.com/user-attachments/assets/1b6a32ee-dd8c-4cf1-b1f7-133daee8cc65" />
 
-**Scenario Handled**
-
-1. User launches the app with no internet.
-
-2. User navigates to HomePage or ProductList and loses connection mid-session.
-
-3. Firestore response times out due to poor network.
-
-**Connectivity Strategy **
-
 
 ### **POOF:** Login/Auth
 
