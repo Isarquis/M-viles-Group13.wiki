@@ -51,11 +51,9 @@ When the user attempts to log in or register through Firebase Authentication and
 
 **System Response (Before Improvements)**
 
-* The app did not notify users of connectivity failure.
+* The app did not notify users of connectivity failure. The interface remained static, appearing unresponsive or broken.
 
-* There was no cancelation mechanism or retry option.
-
-* The interface remained static, appearing unresponsive or broken.
+<img width="379" alt="image" src="https://github.com/user-attachments/assets/8911c407-719f-49ed-9264-e68d2186e15e" />
 
 **Data Involved**
 
@@ -72,13 +70,13 @@ The previous implementation violated good UX practices by exposing raw exception
 
 **Improved System Behavior Strategy**
 
-* The system now checks for network availability via connectivity_plus.
-* Authentication attempts are wrapped in a try-catch block to trap exceptions like network-request-failed.
-* A modal AlertDialog is displayed to the user, explaining the connectivity issue clearly.
-* A loading indicator (CircularProgressIndicator) is used during the network operation to provide visual feedback.
+* The system now checks for network availability via connectivity_plus, Authentication attempts are wrapped in a try-catch block to trap exceptions like network-request-failed, A loading indicator (CircularProgressIndicator) is used during the network operation to provide visual feedback.
 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/faba5d15-8b33-40b1-9a74-80a6d5f65f3f" />
 
+* A modal AlertDialog is displayed to the user, explaining the connectivity issue clearly, and catch errors gracefully and show a user-friendly message instead of raw Firebase exception traces.
 
+<img width="676" alt="image" src="https://github.com/user-attachments/assets/e15708aa-0dd6-4a04-bd88-9d6ba8022069" />
 
 ### **POOF:** Homepage - Recently Added Products on Home
 
