@@ -76,8 +76,7 @@ The previous implementation violated good UX practices by exposing raw exception
 
 * A modal AlertDialog is displayed to the user, explaining the connectivity issue clearly, and catch errors gracefully and show a user-friendly message instead of raw Firebase exception traces.
 
-<img width="676" alt="image" src="https://github.com/user-attachments/assets/e15708aa-0dd6-4a04-bd88-9d6ba8022069" />
-
+<img width="469" alt="image" src="https://github.com/user-attachments/assets/a74b4bb3-427e-45dc-8f67-fea0a598b140" />
 ### **POOF:** Homepage - Recently Added Products on Home
 
 The homepage displays a list of “Recently Added” products. These are calculated from _allProducts loaded via _loadProducts(). If there is no connection, _allProducts will be empty (or null), and the "Recently Added" section will be blank, potentially causing layout issues or bad UX. Like we see in the code But it doesn’t account for the case where _allProducts is empty because Firestore couldn’t load.
