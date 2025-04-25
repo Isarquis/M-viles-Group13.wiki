@@ -190,7 +190,7 @@ The state is only updated if the widget is still mounted, preventing errors duri
 
 **Screenshots**
 
-![image](https://github.com/user-attachments/assets/0d1ce017-6943-4b3d-a746-6ef68e423871)
+![image](https://github.com/user-attachments/assets/55de8e04-24ef-4e03-ad40-98c83e02f176)
 The map kept loading forever.
 
 **Now**
