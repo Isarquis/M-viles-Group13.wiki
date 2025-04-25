@@ -183,6 +183,8 @@ Additionally, markers and selected product details would fail silently without u
 
 ![image](https://github.com/user-attachments/assets/da769c62-f847-457a-b8b6-1af4c0a7348c)
 ![image](https://github.com/user-attachments/assets/41814d3a-f34b-4f4c-9437-28c6dda918c6)
+
+
 This improved implementation checks for internet connectivity before attempting to load the map or products.
 It preserves already loaded data across page transitions using AutomaticKeepAliveClientMixin, and shows a friendly offline message when necessary.
 The state is only updated if the widget is still mounted, preventing errors during asynchronous operations.
