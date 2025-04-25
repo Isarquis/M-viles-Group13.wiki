@@ -64,7 +64,7 @@ The previous implementation violated good UX practices by exposing raw exception
 
 * A modal AlertDialog is displayed to the user, explaining the connectivity issue clearly, and catch errors gracefully and show a user-friendly message instead of raw Firebase exception traces.
 
-<img src"https://github.com/user-attachments/assets/a74b4bb3-427e-45dc-8f67-fea0a598b140" width="200"//>
+<img src"https://github.com/user-attachments/assets/a74b4bb3-427e-45dc-8f67-fea0a598b140" width="200"/>
 
 ### **POOF:** Homepage & Product List, No Offline Fallback When Fetching Products
 
