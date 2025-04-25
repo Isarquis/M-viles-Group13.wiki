@@ -128,19 +128,73 @@ To solve this issue, the system now incorporates offline-first resilience with a
 
 **APP RESULTS - OFFLINE**
 
-### PPOF Map
-**Event description **
+## PPOF Map
+
+### Event Description
 
 When the user accessed the Nearby Products Map, if the device lost internet connection, the app immediately failed to load the map tiles and product markers.
-The system either displayed a blank (gray) map without clear error messaging, or simply failed to load product data.
+
+The system either displayed a blank (gray) map without clear error messaging, or simply failed to load product data.  
 If the user lost connection after initially loading the map, the app would refresh and display an error, removing all loaded content, forcing the user to reload everything from scratch once connection was restored.
 
-**System response before improvements **
+---
 
-The Google Map background appeared blank or gray.
-	•	No user-friendly message was shown when there was no connection.
-	•	Losing connection forced the loss of all previously loaded map and product data.
-	•	No graceful fallback or offline behavior.
+### System Response Before Improvements
+
+- The Google Map background appeared blank or gray.
+- No user-friendly message was shown when there was no connection.
+- Losing connection forced the loss of all previously loaded map and product data.
+- No graceful fallback or offline behavior.
+
+---
+
+### Data Involved
+
+- Stored Data Type: Product markers, user's current location, selected product details.
+- Storage Location: Only in memory (RAM), not persisted or cached across sessions.
+- Caching and Retry Strategy: None. Once connection was lost, all data was discarded without retry.
+
+---
+
+### Antipatterns
+
+- Loading Screen without Guidance:  
+  No informative message for users when internet was unavailable. The app kept loading the map indefinitely with no resolution.
+
+---
+
+## Improved System Behavior Strategy
+
+### Improved Implementation
+
+The app now gracefully handles connectivity changes:
+
+- If the device has no internet before loading, a friendly message is shown instead of an infinite loading map.
+- If the device loses connection after map and markers are already loaded, the content persists on screen without disappearing.
+- When a user taps a product marker without internet, an informative offline message appears instead of attempting to fetch new data.
+- The app uses `connectivity_plus` to listen to real-time connection status.
+- `AutomaticKeepAliveClientMixin` was implemented to preserve the loaded map and markers across navigation changes.
+
+---
+
+## Code Changes
+
+### Before (Problematic Behavior)
+![image](https://github.com/user-attachments/assets/9ac285be-53f5-4e62-9ce6-da992f8b6e80)
+This fragment:
+- Did not validate internet connectivity.
+- Removed previously loaded data when switching pages or losing connection.
+- Used a `FutureBuilder` that silently failed when offline, without fallback.
+
+### After (Improved)
+
+![image](https://github.com/user-attachments/assets/da769c62-f847-457a-b8b6-1af4c0a7348c)
+![image](https://github.com/user-attachments/assets/41814d3a-f34b-4f4c-9437-28c6dda918c6)
+ the map is loaded but there is no connection, and a marker is clicked, the overlay displays a message.
+![image](https://github.com/user-attachments/assets/5c099183-0d32-4eb2-822e-931803a623b0)
+ 
+If there is no connection and the map is not loaded yet, the app lets the user know that he needs to connect to the internet before using the map feature.
+
 ## Kotlin - Android
 ### **POOF:** No internet access for map feature
 
