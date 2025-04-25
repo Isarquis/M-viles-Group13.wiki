@@ -189,13 +189,17 @@ The state is only updated if the widget is still mounted, preventing errors duri
 
 
 **Screenshots**
+
 ![image](https://github.com/user-attachments/assets/0d1ce017-6943-4b3d-a746-6ef68e423871)
 The map kept loading forever.
 
-Now, a message is shown
+**Now**
+A message is shown
+
 ![image](https://github.com/user-attachments/assets/e5683de4-973c-4612-bf13-e66056dc1b19)
 
 if the map was loaded, we use wantKeepAlive true to persist the information, and when a marker is clicked on, the overlays lets the user know that there is no connection. 
+
 ![image](https://github.com/user-attachments/assets/1e24bf79-d8df-4b03-9ee2-01fc9bda3845)
 
  The map is loaded but there is no connection, and a marker is clicked, the overlay displays a message.
