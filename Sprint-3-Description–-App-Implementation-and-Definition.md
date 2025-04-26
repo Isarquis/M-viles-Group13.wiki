@@ -608,6 +608,7 @@ The app shows a whole world map with no specific focus. The centering button doe
 # Business questions (BQ)
 
 * **David Zamora** What is the most popular price range for different academic materials? type 4
+Purpose: It Allows distributors or sellers to price items competitively and offer promotions. 
 
 
 ### PostProduct - Nicolas Riveros Velandia
