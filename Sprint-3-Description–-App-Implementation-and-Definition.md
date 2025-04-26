@@ -25,6 +25,10 @@ Nicolas Riveros - Features
 
 ## Kotlin - Android
 
+Pablo Peñaranda - Features
+
+* Authetication: email/password based login and register. Registration creates the profile of the user. There is validation, pesistance of the session and logout.
+
 Pablo Méndez - Features
 
 *  Product list:Display of all available products, meant to show general details.
