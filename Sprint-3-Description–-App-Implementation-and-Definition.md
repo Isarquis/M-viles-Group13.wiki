@@ -25,6 +25,9 @@ Nicolas Riveros - Features
 
 ## Kotlin - Android
 
+Pablo Méndez - Features
+
+*  Product list:Display of all available products, meant to show general details.
 
 # Eventual Connectivity Strategy Design
 
