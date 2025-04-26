@@ -381,7 +381,7 @@ The app shows a whole world map with no specific focus. The centering button doe
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
-### Key/Value Database – SharedPreferences – Feature: User Profile Persistence
+### Key/Value Database – SharedPreferences – Feature: User Profile Persistence David Zamora
 
 **Functionalities**
 
@@ -419,6 +419,22 @@ So like this users can browse products even without internet access.Reduces netw
 ## Kotlin - Android
 
 # Multi-threading strategies
+
+### Concurrency Strategy – compute() Function – Feature: Nearby Products Loading Optimization David Zamora
+
+**Functionalities**
+
+The app must optimize the loading of nearby products on the map by offloading the processing of product data to a background isolate. This ensures that even as the number of nearby products grows, the UI remains smooth and responsive, without lag during map rendering or marker placement.
+
+**Implementation**
+
+* **Concurrency method used:** `compute()` (Flutter's built-in helper for running functions in a background isolate).
+* **Task type:** Transforming raw Firestore product data into lightweight marker objects for display on the map.
+* **Data flow:**  
+  - Load raw product data asynchronously from Firestore.
+  - Pass the data to a separate isolate using `compute()`.
+  - The isolate processes the data into `Marker` objects.
+  - The main isolate receives the processed markers and updates the Google Map widget without blocking the UI.
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
