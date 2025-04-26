@@ -607,6 +607,9 @@ The app shows a whole world map with no specific focus. The centering button doe
 
 # Business questions (BQ)
 
+* **David Zamora** What is the most popular price range for different academic materials? type 4
+
+
 ### PostProduct - Nicolas Riveros Velandia
 
 Business questions to implement
