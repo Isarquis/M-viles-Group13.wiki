@@ -749,6 +749,41 @@ The app must optimize the loading of nearby products on the map by offloading th
   - The main isolate receives the processed markers and updates the Google Map widget without blocking the UI.
 
 
+### Concurrency Future - Searchbar - Natalia Ricaurte
+
+**Scope**
+
+In this feature, Dart’s Future was used to handle asynchronous tasks such as querying Firestore for products, saving search terms to SQLite, and writing backup files.This approach prevents the UI from freezing and ensures a smooth interaction by offloading time-consuming operations from the main thread.
+
+Main Use Cases:
+* Fetching product data from Firestore (FirestoreService.getAllProducts())
+* Saving search terms locally into SQLite (SearchDatabaseService.insertSearchTerm())
+* Writing search backups into local files (SearchFileService.appendSearchTerm())
+
+Future was selected for its simplicity, native support in Dart, seamless integration with Flutter’s asynchronous lifecycle, and its efficiency for I/O-bound operations.This strategy significantly improves the responsiveness and performance of the app.
+
+**Decisions of Implementation**
+* Future was chosen because it is the fundamental async primitive in Dart.
+* It is ideal for I/O-bound operations like network calls, database queries, and file operations.
+* Using Future keeps the UI thread free, enhancing user experience without manual thread management.
+* Integrates cleanly with Flutter’s setState and lifecycle methods like initState().
+* Chaining .then() or using async/await syntax improves readability and error handling
+
+**Coding Examples **
+
+* **FirestoreService:** Fetching Products, a network call to Firestore is performed without blocking the main thread ,and the result is returned as a Future<List<Product>>
+
+<img width="447" alt="image" src="https://github.com/user-attachments/assets/c5b5dddf-cbc5-46b3-99e7-7fff8e6b9baa" />
+
+* **Saving Search Terms into SQLite: **Accesses the SQLite database asynchronously and the app remains responsive while the search term is saved.
+
+<img width="407" alt="image" src="https://github.com/user-attachments/assets/39aad94a-4608-4c96-9ef8-8cae95c4f8c9" />
+
+* **Writing a Backup File:** so writes search terms to a backup text file asynchronously and avoids UI lags during file I/O operations.
+
+<img width="472" alt="image" src="https://github.com/user-attachments/assets/394c346a-699d-4db9-aee0-4cecb19cc23d" />
+
+
 ## Kotlin - Android
 
 # Caching strategies
