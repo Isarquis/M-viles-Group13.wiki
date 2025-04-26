@@ -440,6 +440,28 @@ This is implemented for the offline readiness once an image has been downloaded 
 
 ### Data Caching with Hive and LRU Eviction Strategy - Feature: HomePage
 
+To enhance performance and relevance in delivering personalized recommendations, the app uses a custom in-memory LRU (Least Recently Used) cache to store a limited number of recently matched recommended products based on user searches. This avoids redundant filtering operations and ensures relevant data is quickly accessible.
+
+**Structure:**
+
+The LRU cache is implemented using a LinkedHashMap, which maintains insertion order and allows constant-time access and removal. The cache stores key-value pairs where the product ID is the key, and the Product object is the value. The cache automatically removes the least recently accessed product when the defined capacity is reached.
+
+**Parameters:**
+
+* **Capacity:** The cache holds up to 5 products.
+* **Eviction Policy:** When full, the oldest (least recently accessed) entry is removed to insert a new one (LRU).
+* **Access Update:** Every get or put operation updates the order, making it the most recently used.
+
+**Decisions of Implementation**
+
+This caching strategy was chosen for recommended products, which are filtered based on recent user searches. The cache avoids recalculating recommendations every time and ensures fast display in the UI. It improves performance by limiting re-filtering logic.
+
+**Coding using cached_network_image in ProductList:**
+
+<img width="382" alt="Captura de pantalla 2025-04-25 a la(s) 10 48 20 p m" src="https://github.com/user-attachments/assets/2bd2d160-a455-46a4-9bd6-d89f227b9923" />
+<img width="407" alt="image" src="https://github.com/user-attachments/assets/cd7890de-1188-4b2e-83d7-d303f330efd2" />
+
+
 ## Kotlin - Android
 
 ## Milestone and issues 
