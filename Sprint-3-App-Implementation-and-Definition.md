@@ -813,7 +813,7 @@ The app must optimize the loading of nearby products on the map by offloading th
 
 ---
 
-### Concurrency Future - Searchbar - Natalia Ricaurte
+### Concurrency  Future + Async/Await (Best Practice) - Searchbar - Natalia Ricaurte
 
 **Scope**
 
