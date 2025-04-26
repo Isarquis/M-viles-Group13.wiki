@@ -607,9 +607,9 @@ The app shows a whole world map with no specific focus. The centering button doe
 
 # Business questions (BQ)
 
-* **David Zamora** What is the most popular price range for different academic materials? type 4
-Purpose: It Allows distributors or sellers to price items competitively and offer promotions. 
-
+| Business Question | Type | Rationale |
+|-------------------|------|-----------|
+| What is the most popular price range for different academic materials? | 4 | Understanding popular price ranges allows distributors or sellers to price items competitively and design better promotions. |
 
 ### PostProduct - Nicolas Riveros Velandia
 
