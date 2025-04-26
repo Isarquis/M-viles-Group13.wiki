@@ -381,6 +381,18 @@ The app shows a whole world map with no specific focus. The centering button doe
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
+### Key/Value Database – SharedPreferences – Feature: User Profile Persistence
+
+**Functionalities**
+
+The app must persist the logged-in user's profile along with their posted, sold, rented products, bids, and rent offers across sessions. This ensures that the user's basic information and activity history are available immediately, even without an active internet connection.
+
+**Implementation**
+
+* **Database used:** SharedPreferences (key-value storage for Flutter backed by native mechanisms).
+* **Storage type:** String-based key/value pairs.
+* **Data format:** JSON-encoded string representing the user profile and related data.
+
 ### Key/Value Database - Hive - Feature HomePage
 
 1. In the Functionalities unctionalities include consulting and displaying products on the Homepage. To guarantee data availability without relying on constant network access, Hive was integrated to locally persist products retrieved from Firestore.
