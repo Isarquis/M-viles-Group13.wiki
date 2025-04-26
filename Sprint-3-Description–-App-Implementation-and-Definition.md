@@ -508,6 +508,16 @@ The app shows a whole world map with no specific focus. The centering button doe
 **Eventual connectivity diagram**
 ![Untitled_2025-04-04_22-25-08](https://github.com/user-attachments/assets/77854daf-8718-49f9-80f4-a948ff8134b2)
 
+
+### **POOF:** Login/Auth Improvement - Pablo Peñaranda
+-
+-
+-
+-
+-
+-
+-
+
 # Business questions (BQ)
 
 # Local storage strategies
