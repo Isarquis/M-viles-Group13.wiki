@@ -73,7 +73,6 @@ The previous implementation violated good UX practices by exposing raw exception
 
 <img src="https://github.com/user-attachments/assets/a74b4bb3-427e-45dc-8f67-fea0a598b140" width="200"/>
 
-
 **APP RESULTS - OFFLINE**
 
 <img src="https://github.com/user-attachments/assets/af9ffcce-98c8-4457-a714-f5c16e44f513" width="200"/>
@@ -115,6 +114,7 @@ System Response (Before Improvements)
 * Stuck Progress Notification (SPN) (mild):The loading spinner stays longer when offline because Firestore loading is attempted first.
 
 **APP**
+
 <img src="https://github.com/user-attachments/assets/e9ce8908-3503-4128-aa84-f59673cd4027" width="200"/>
 <img src="https://github.com/user-attachments/assets/1a425ab7-eed3-4e6a-9ac7-c3188138853d" width="200"/>
 
@@ -122,7 +122,16 @@ System Response (Before Improvements)
 
 A proper connectivity_plus check is now performed before attempting to fetch products from Firestore. If the device has no internet connection, the app avoids calling Firestore immediately and relies on cached data if available.When the app detects offline status, a visible offline warning (a small red banner saying "You are offline. Showing stored products.") is now shown to inform the user clearly about the network state. This solves the problem of non-informative behavior. Product images are cached using cached_network_image, ensuring that even if the app is offline, previously viewed images are still displayed. This caching uses a disk cache and an LRU (Least Recently Used) eviction policy automatically managed by the library.
 
+Here we can see the check connectivity and the cached network  image.
+
+<img width="446" alt="Captura de pantalla 2025-04-25 a la(s) 8 45 09 p m" src="https://github.com/user-attachments/assets/fbe525a6-3ea3-421f-9988-68f30f87b3f5" />
+<img width="473" alt="Captura de pantalla 2025-04-25 a la(s) 8 45 56 p m" src="https://github.com/user-attachments/assets/532611a6-7eb9-4509-bb8f-1b33eecce38d" />
+
+
 **APP RESULTS - OFFLINE**
+
+![IMG_5484](https://github.com/user-attachments/assets/5f4adb74-02bf-4b2f-8a78-6dd401949d02)
+![IMG_5485](https://github.com/user-attachments/assets/7f33c129-4e11-44d3-92a4-a8c9bafe80fe)
 
 
 ### **POOF:** Homepage - Recently Added Products on Home
