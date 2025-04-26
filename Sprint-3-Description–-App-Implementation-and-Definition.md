@@ -727,6 +727,12 @@ This local file storage strategy offers a lightweight and resilient backup for u
 
 ---
 
+### Local Data - Hive - Feature: postProduct - Nicolas Riveros
+
+The Uni Marketplace app will adopt Hive, a lightweight NoSQL database, to enhance local storage for the productPost and earn features. For productPost, Hive will store pending product submissions in a dedicated box, including metadata like title, price, and images, enabling users to review and edit them offline before syncing, with an expiration policy to clear outdated entries. For the earn feature, Hive will save user activity data, such as points earned or rewards history, ensuring fast access and persistence even without connectivity, improving reliability and user engagement.
+
+---
+
 ## Kotlin - Android
 
 # Multi-threading strategies
@@ -806,6 +812,12 @@ Future was selected for its simplicity, native support in Dart, seamless integra
 
 ---
 
+### Concurrency Future - Isolate product Uploads - Nicolas Riveros
+
+The Uni Marketplace app will implement Dart's Isolate to improve multithreading for the productPost and earn features, enabling true parallelism for intensive tasks. In productPost, isolates will handle image compression for product uploads, ensuring the UI remains responsive during processing, while the existing async/await framework manages lighter tasks like form validation. For the earn feature, isolates will process large batches of user activity data for points calculation, preventing delays in UI updates, thus enhancing performance and user experience across both features.
+
+---
+
 ## Kotlin - Android
 
 # Caching strategies
@@ -880,6 +892,12 @@ This caching strategy was chosen for recommended products, which are filtered ba
 
 <img width="382" alt="Captura de pantalla 2025-04-25 a la(s) 10 48 20 p m" src="https://github.com/user-attachments/assets/2bd2d160-a455-46a4-9bd6-d89f227b9923" />
 <img width="407" alt="image" src="https://github.com/user-attachments/assets/cd7890de-1188-4b2e-83d7-d303f330efd2" />
+
+---
+
+### Caching Strategy – Layerd caching strategy – Feature: image Optimization on productPost -  Nicolas Riveros
+
+The Uni Marketplace app will introduce a layered caching strategy to optimize the productPost and earn features. For productPost, cached_network_image will cache product images for faster loading during offline posting. For the earn feature, an in-memory cache will store frequently accessed data, such as user points and reward statuses, and flutter_secure_storage will safeguard sensitive earn-related data, ensuring quick access and a seamless experience in low-connectivity scenarios.
 
 ---
 
