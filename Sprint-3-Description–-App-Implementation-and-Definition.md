@@ -606,6 +606,7 @@ The app shows a whole world map with no specific focus. The centering button doe
 ---
 
 # Business questions (BQ)
+### Product detail, transactions - David Zamora
 
 | Business Question | Type | Rationale |
 |-------------------|------|-----------|
