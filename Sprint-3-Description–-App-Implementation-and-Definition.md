@@ -43,6 +43,88 @@ Isabella Sarquis - Features
 # Eventual Connectivity Strategy Design
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
+### **POOF:** Profile View - Eventual Connectivity and Offline Persistence - David Zamora
+
+**SCENARIO BEFORE IMPROVEMENTS**
+
+**Event Description**
+
+When the user accessed the Profile page (ProfileView widget), the app attempted to fetch all user information and posted products directly from Firestore without validating internet connectivity. If the device was offline, no data was shown — neither the user's personal information nor their product listings — resulting in an empty, broken profile appearance.
+
+There was no mechanism for loading previously seen data or maintaining product images between sessions. If the connection was lost mid-session, the profile became unusable until reconnected.
+
+**System Response (Before Improvements)**
+
+* The profile loaded data exclusively from Firestore in real-time.
+* No user-friendly message was displayed when offline.
+* No fallback to previously cached or saved data existed.
+* All product images were loaded dynamically from online URLs without local copies.
+
+**Data Involved**
+
+* Stored Data Type: User profile info (name, email, phone, profile picture), product listings (title, price, image, status, type).
+* Storage Location: Firestore Cloud Database.
+* Local Cache: None, neither for textual data nor for images.
+
+**Caching and Retry Strategy:** None. Data was fetched directly from Firestore each time. If offline, the operation failed silently.
+
+**Antipattern**
+
+* Full Dependency on Live Data:  
+The app's functionality was entirely dependent on an active internet connection without fallback strategies.
+
+**Improved System Behavior Strategy**
+
+* The app now handles offline and online states through a combined Hive persistence and image local storage strategy.
+* Profile information and product listings are stored in Hive after the initial load.
+* Product and profile images are downloaded and stored in the device's ApplicationDocumentsDirectory.
+* If no internet connection is detected, the app loads the user's profile and product data directly from Hive without requiring Firestore access.
+* Images are loaded from local storage rather than network URLs when offline.
+
+**Code Changes**
+
+* Added downloadAndSaveImage() method to download product and profile images locally.
+
+![image](https://github.com/user-attachments/assets/e631400e-baa8-4706-851b-7510f98bd99a)
+
+Applied downloadImagesForProducts() to postedProducts, rentedProducts, boughtProducts.
+
+![image](https://github.com/user-attachments/assets/fcc7e771-f0df-4983-a560-d699a9c8bbe5)
+
+Updated loadUserData() to first check for offline mode and load from Hive if needed.
+
+![image](https://github.com/user-attachments/assets/a8a6cd34-3a61-47ea-b3c3-8756aab3901d)
+
+Stored profile info and products locally using Hive for persistence.
+
+![image](https://github.com/user-attachments/assets/af5ef0f2-e082-4b4d-b524-43871989fdee)
+
+APP RESULTS - OFFLINE
+
+* Profile details are now available offline.
+* Posted, rented, sold, and bought products are displayed even without internet.
+* Images are loaded from local storage and do not depend on network connection.
+* User experience remains consistent regardless of connectivity.
+
+
+**before**
+
+![image](https://github.com/user-attachments/assets/2f1a9946-dc4c-4e58-a012-f5d3cd6fef0f)
+
+**after**
+
+![image](https://github.com/user-attachments/assets/f9ca6304-5a5f-4268-882f-76cd3355b9ec)
+
+
+
+
+
+
+
+
+
+
+
 
 ### **POOF:** Login/Auth - Natalia Ricaurte
 
