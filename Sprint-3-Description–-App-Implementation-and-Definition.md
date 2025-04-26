@@ -138,7 +138,8 @@ In this code is easy to see the implementation of the load cache and load where 
 
 * When there is non cached information:
 
-![IMG_5443](https://github.com/user-attachments/assets/71f8b62d-2730-4b33-9976-37b23515326d)
+<img src="https://github.com/user-attachments/assets/71f8b62d-2730-4b33-9976-37b23515326d" width="200"/>
+
 
 ## PPOF Map
 
