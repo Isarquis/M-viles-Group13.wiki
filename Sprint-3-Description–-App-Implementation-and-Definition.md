@@ -399,6 +399,27 @@ So like this users can browse products even without internet access.Reduces netw
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
+### Image Caching with cached_network_image - Feature ProductList
+
+To improve the user experience and app resilience in offline scenarios, the app implements image caching using the cached_network_image Flutter package. This strategy ensures that product images are loaded quickly and persistently, even when the user is offline. This library automatically downloads images from the network and stores them in a local disk cache and memory cache (using a Least Recently Used — LRU — policy).
+
+**Structure:**
+
+The images are first cached in memory for fast immediate reuse. When the memory cache exceeds its limit, the least recently used images are removed (LRU eviction). Disk caching persists images between sessions, meaning users can reopen the app and see previously loaded images without needing an internet connection.
+
+**Parameters:**
+
+**Memory Cache:** Stores most recent images for fast UI updates.
+**Disk Cache: Stores** files on device storage for offline usage.
+**Eviction Policy:** LRU (Least Recently Used). Old images are removed when cache size limits are reached.
+
+This is implemented for the offline readiness once an image has been downloaded it is available offline via the disk cache, for the user experience to cached images render immediatly avoiding visual delays on repeated views, reducing network requests, also ached images load faster from local memory rather than refetching them online.
+
+**Coding using cached_network_image in ProductList:**
+
+<img width="456" alt="Captura de pantalla 2025-04-25 a la(s) 9 26 48 p m" src="https://github.com/user-attachments/assets/71d9e3f9-82a3-4ce4-aaad-6407430c39bf" />
+
+
 ## Kotlin - Android
 
 ## Milestone and issues 
