@@ -302,6 +302,96 @@ if the map was loaded, we use wantKeepAlive true to persist the information, and
 
  The map is loaded but there is no connection, and a marker is clicked, the overlay displays a message.
 
+
+### **POOF:** Product Posting without Internet
+
+
+## Overview
+
+The PostProduct screen in the Uni Marketplace Flutter application allows users to create and publish product listings for sale, rent, or bidding. Initially, the process lacked support for offline functionality, leaving users unable to publish products without an internet connection and providing minimal feedback. After significant improvements, the system now supports offline product publication, prevents duplicates, and provides clear user feedback, ensuring a good experience.
+
+
+## Scenario Before Improvements
+
+### Event Description
+
+When a user attempted to publish a product using the `PostProductScreen` without an internet connection (e.g., the device was in airplane mode), the app did not support offline functionality. The system simply displayed a "No internet" message and halted the operation. There was no mechanism to save the product for later upload, leaving users unable to proceed until they regained connectivity. Additionally, rapid button presses could lead to unintended duplicate submissions when the connection was restored, further complicating the process.
+
+### System Response (Before Improvements)
+
+- The app did not allow product publication without an internet connection, showing only a "No internet" message.
+- There was no option to save the product locally for later upload, forcing users to wait for a connection.
+- The interface provided minimal feedback, with no loading indicators or detailed error messages to guide the user.
+- If the user regained connectivity and pressed the "Post" button multiple times, the lack of duplicate prevention mechanisms resulted in multiple identical products being uploaded to Firestore (initially up to four duplicates, later reduced to three).
+
+### Data Involved
+
+- **Stored Data Type**: Product details entered in the form fields:
+  - Title
+  - Description
+  - Category
+  - Price
+  - Base bid (if bidding is enabled)
+  - Transaction types (Rent, Buy, Bidding)
+  - Contact email
+  - Image
+  - Location (latitude, longitude)
+- **Storage Location**: 
+  - Online: Product data and image were uploaded directly to Firestore and S3, but only if an internet connection was available.
+  - Offline: No local storage was used, meaning the product data was not saved if there was no internet.
+- **Caching and Retry Strategy**: There was no caching or retry mechanism. Without an internet connection, the publication attempt failed immediately, and no data was preserved for later upload.
+
+### Antipattern: Lack of Offline Support (LOS)
+
+The previous implementation exhibited the **Lack of Offline Support (LOS)** antipattern, where the app failed to provide functionality in the absence of an internet connection. This was evident in:
+
+- The inability to save product data locally when offline, leaving users unable to proceed.
+- The minimal feedback ("No internet") that did not offer actionable steps or alternatives.
+- The absence of duplicate prevention, which caused multiple identical products to be uploaded when the connection was restored.
+
+## Improved System Behavior Strategy
+
+To address the identified issues, the following improvements were implemented:
+
+1. **Offline Product Saving**:
+   - The app now supports offline functionality by saving product data locally in a SQLite database when there is no internet connection.
+   - A unique identifier (`attemptId`) is generated for each publication attempt to track and manage the product.
+
+2. **Automatic Synchronization**:
+   - An `OfflineSyncService` was introduced to monitor connectivity changes and automatically sync locally saved products to Firestore when the internet connection is restored.
+   - The service ensures that each product is only synced once, preventing duplicates.
+
+3. **Duplicate Prevention**:
+   - A debounce mechanism was added to the "Post" button to prevent multiple submissions from rapid clicks.
+   - The local database checks for existing `attemptId`s before saving a product, ensuring no duplicates are stored.
+
+4. **Visual Feedback**:
+   - A loading indicator is displayed during the publication process to inform the user that the app is processing their request.
+   - The "Post" button is disabled while the operation is in progress to avoid accidental multiple submissions.
+
+5. **User-Friendly Feedback**:
+   - When offline, the app saves the product locally and displays a message: "Producto guardado para subir después".
+   - Errors, such as invalid data or local storage failures, are communicated to the user in a clear, non-technical manner.
+
+## App Results - Offline
+
+### Current Behavior
+When the device is offline (e.g., in airplane mode):
+
+- The user submits a product via `PostProductScreen`.
+- A loading indicator is displayed while the app processes the request.
+- The system detects the lack of connectivity and saves the product to the local SQLite database (`pending_products` table).
+- A message is shown: "Producto guardado para subir después", informing the user that the product will be uploaded later.
+- Duplicate submissions are prevented, ensuring only one entry is saved locally per attempt.
+- When connectivity is restored, the `OfflineSyncService` automatically syncs the product to Firestore, ensuring no duplicates are created.
+
+### Benefits
+- **Offline Support**: The LOS antipattern is eliminated, allowing users to publish products without an internet connection.
+- **Duplicate Prevention**: Mechanisms like `attemptId` and button debouncing ensure only one product is published per attempt.
+- **Improved UX**: Users receive clear feedback through loading indicators and messages, keeping them informed of the process.
+- **Reliable Synchronization**: Products are automatically synced to Firestore when the connection is restored, with safeguards against duplicates.
+
+
 ## Kotlin - Android
 
 ### **POOF:** No internet access for map feature
