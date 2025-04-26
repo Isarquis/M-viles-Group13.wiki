@@ -43,6 +43,9 @@ Isabella Sarquis - Features
 # Eventual Connectivity Strategy Design
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
+
+---
+
 ### **POOF:** Profile View - Eventual Connectivity and Offline Persistence - David Zamora
 
 **SCENARIO BEFORE IMPROVEMENTS**
@@ -106,7 +109,6 @@ APP RESULTS - OFFLINE
 * Images are loaded from local storage and do not depend on network connection.
 * User experience remains consistent regardless of connectivity.
 
-
 **before**
 
 ![image](https://github.com/user-attachments/assets/2f1a9946-dc4c-4e58-a012-f5d3cd6fef0f)
@@ -115,16 +117,7 @@ APP RESULTS - OFFLINE
 
 ![image](https://github.com/user-attachments/assets/f9ca6304-5a5f-4268-882f-76cd3355b9ec)
 
-
-
-
-
-
-
-
-
-
-
+---
 
 ### **POOF:** Login/Auth - Natalia Ricaurte
 
@@ -180,6 +173,7 @@ The previous implementation violated good UX practices by exposing raw exception
 
 <img src="https://github.com/user-attachments/assets/3151b3ce-02fd-4628-a0ef-d07e7c30bf0a" width="200"/>
 
+---
 
 ### **POOF:** Product List, No Offline Fallback When Fetching Products -Natalia Ricaurte
 
@@ -233,6 +227,8 @@ Here we can see the check connectivity and the cached network  image.
 <img src="https://github.com/user-attachments/assets/5f4adb74-02bf-4b2f-8a78-6dd401949d02" width="200"/>
 <img src="https://github.com/user-attachments/assets/7f33c129-4e11-44d3-92a4-a8c9bafe80fe" width="200"/>
 
+---
+
 ### **POOF:** Homepage - Recently Added Products on Home - Natalia Ricaurte
 
 **SCENARIO BEFORE IMPROVEMENTS**
@@ -281,7 +277,6 @@ In this code is easy to see the implementation of the load cache and load where 
 <img width="423" alt="Captura de pantalla 2025-04-25 a la(s) 7 05 17 p m" src="https://github.com/user-attachments/assets/3a122b44-e1c5-48e9-84f6-1d325cabac70" />
 <img width="524" alt="Captura de pantalla 2025-04-25 a la(s) 7 04 05 p m" src="https://github.com/user-attachments/assets/04c3bb2a-3007-4abf-a5c4-fd1e13d467f4" />
 
-
 **APP RESULTS - OFFLINE**
 
 * When there is cached information:
@@ -292,6 +287,7 @@ In this code is easy to see the implementation of the load cache and load where 
 
 <img src="https://github.com/user-attachments/assets/71f8b62d-2730-4b33-9976-37b23515326d" width="200"/>
 
+---
 
 ### PPOF Map David Zamora
 
@@ -391,6 +387,7 @@ if the map was loaded, we use wantKeepAlive true to persist the information, and
 
  The map is loaded but there is no connection, and a marker is clicked, the overlay displays a message.
 
+---
 
 ### **POOF:** Product Posting without Internet
 
@@ -449,7 +446,6 @@ The previous implementation exhibited the **Lack of Offline Support (LOS)** anti
 <img width="465" alt="image" src="https://github.com/user-attachments/assets/917ecbea-a5ad-49a8-8fdc-f19a25d8522d" />
 
 
-
 To address the identified issues, the following improvements were implemented:
 
 1. **Offline Product Saving**:
@@ -485,6 +481,7 @@ The PostProductScreen uses a debounce timer and a flag to prevent multiple submi
 
 ## App Results - Offline
 
+
 ### Current Behavior
 When the device is offline (e.g., in airplane mode):
 
@@ -509,8 +506,11 @@ Uploaded after connecting to internet:
 - **Improved UX**: Users receive clear feedback through loading indicators and messages, keeping them informed of the process.
 - **Reliable Synchronization**: Products are automatically synced to Firestore when the connection is restored, with safeguards against duplicates.
 
+---
 
 ## Kotlin - Android
+
+---
 
 ### **POOF:** No internet access for map feature
 
@@ -558,6 +558,8 @@ This entities are used in the DAO's, which work as a layer to abstract data for 
 **Eventual connectivity diagram**
 ![Untitled_2025-04-25_14-04-11](https://github.com/user-attachments/assets/ff2b7cd9-2fc0-4aa9-af02-6991e4b3feb4)
 
+---
+
 ### **POOF:** No location access for map feature
 
 **SCENARIO BEFORE IMPROVEMENTS**
@@ -590,6 +592,7 @@ The app shows a whole world map with no specific focus. The centering button doe
 **Eventual connectivity diagram**
 ![Untitled_2025-04-04_22-25-08](https://github.com/user-attachments/assets/77854daf-8718-49f9-80f4-a948ff8134b2)
 
+---
 
 ### **POOF:** Login/Auth Improvement - Pablo Peñaranda
 -
@@ -599,6 +602,8 @@ The app shows a whole world map with no specific focus. The centering button doe
 -
 -
 -
+
+---
 
 # Business questions (BQ)
 
@@ -615,6 +620,8 @@ Business questions to implement
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
+---
+
 ### Key/Value Database – Hive – Feature: User Profile Persistence
 
 **Functionalities**
@@ -626,6 +633,8 @@ The app must persist the logged-in user's profile along with their posted, sold,
 * **Database used:** Hive (key-value storage for Flutter backed by native mechanisms).
 * **Storage type:** Key/Value pairs where each value is a JSON-encoded map representing lists of products.
 * **Data format:** JSON-encoded lists for posted, bought, and rented products. Each product includes fields like id, title, image, price, etc.
+
+---
 
 ### Key/Value Database - Hive - Feature HomePage - Natalia Ricaurte
 
@@ -652,6 +661,8 @@ And here is the result of the strategy where the image that are shown are save i
 
 So like this users can browse products even without internet access.Reduces network requests to Firestore, saving data usage and speeding up the UI. Displays an explicit message like "You are offline. Showing store data" to inform users.
 
+---
+
 ### LoginPage (Remember Email) - Preferences - Feature: LoginPage - Natalia Ricaurte
 
 **Functionalities**
@@ -669,6 +680,8 @@ This enhances user experience by reducing the need to manually retype credential
 In the code, the strategy can be easily seen, calling SharedPreferences.getInstance() and accessing .setString(), .getString(), or .remove() to handle the email persistence.
 
 <img width="398" alt="Captura de pantalla 2025-04-26 a la(s) 12 29 42 a m" src="https://github.com/user-attachments/assets/b4a573aa-c11b-4e33-a0db-60dbe1a959f0" />
+
+---
 
 ### SearchBar (Search History) - Relational Local Database - Feature: Product List - Natalia Ricaurte
 
@@ -693,6 +706,8 @@ Calling insertSearchTerm(term) in the SearchDatabaseService class. Calling getRe
 
 Every time a user performs a search, the app saves the search term into the local database by inserting a new row. To display recent searches or recommendations, the app queries the database and sorts the terms by timestamp descending. Users or the system can clear the search history by deleting the stored records, helping manage local storage size.
 
+---
+
 ### Search History Backup - Local File Storage - Feature: SearchBackup Product List - Natalia Ricaurte
 
 **Functionalities**
@@ -710,12 +725,15 @@ This local file storage strategy offers a lightweight and resilient backup for u
 
 <img width="570" alt="Captura de pantalla 2025-04-26 a la(s) 1 59 59 a m" src="https://github.com/user-attachments/assets/7972368f-63b5-4ac7-b94f-7728606b38d0" />
 
+---
+
 ## Kotlin - Android
 
 # Multi-threading strategies
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
+---
 ### Concurrency Strategy – compute() Function – Feature: Product Filtering Optimization
 
 **Functionalities**
@@ -731,6 +749,8 @@ The app must optimize the filtering of products in the product list screen by of
   - When the user applies a filter, pass the full list and the selected criteria to a background isolate using compute().
   - The isolate processes the filtering logic and returns the filtered list.
   - The main isolate then updates the product list UI without blocking or freezing during heavy data operations.
+
+---
 
 ### Concurrency Strategy – compute() Function – Feature: Nearby Products Loading Optimization David Zamora
 
@@ -748,6 +768,7 @@ The app must optimize the loading of nearby products on the map by offloading th
   - The isolate processes the data into `Marker` objects.
   - The main isolate receives the processed markers and updates the Google Map widget without blocking the UI.
 
+---
 
 ### Concurrency Future - Searchbar - Natalia Ricaurte
 
@@ -783,12 +804,15 @@ Future was selected for its simplicity, native support in Dart, seamless integra
 
 <img width="472" alt="image" src="https://github.com/user-attachments/assets/394c346a-699d-4db9-aee0-4cecb19cc23d" />
 
+---
 
 ## Kotlin - Android
 
 # Caching strategies
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
+
+---
 
 ### Caching Strategy – LRU Cache – Feature: User Data Optimization on Map David Zamora
 
@@ -808,6 +832,7 @@ The app must reduce redundant Firestore reads when users interact with nearby pr
 
 This implementation improves efficiency during repeated map interactions.
 
+---
 
 ### Image Caching with cached_network_image - Feature ProductList - Natalia Ricaurte
 
@@ -830,6 +855,8 @@ This is implemented for the offline readiness once an image has been downloaded 
 **Coding using cached_network_image in ProductList:**
 
 <img width="456" alt="Captura de pantalla 2025-04-25 a la(s) 9 26 48 p m" src="https://github.com/user-attachments/assets/71d9e3f9-82a3-4ce4-aaad-6407430c39bf" />
+
+---
 
 ### Data Caching with Hive and LRU Eviction Strategy - Feature: HomePage - Natalia Ricaurte
 
@@ -854,6 +881,7 @@ This caching strategy was chosen for recommended products, which are filtered ba
 <img width="382" alt="Captura de pantalla 2025-04-25 a la(s) 10 48 20 p m" src="https://github.com/user-attachments/assets/2bd2d160-a455-46a4-9bd6-d89f227b9923" />
 <img width="407" alt="image" src="https://github.com/user-attachments/assets/cd7890de-1188-4b2e-83d7-d303f330efd2" />
 
+---
 
 ## Kotlin - Android
 
