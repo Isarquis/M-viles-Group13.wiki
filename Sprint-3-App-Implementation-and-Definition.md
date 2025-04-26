@@ -772,6 +772,16 @@ The Uni Marketplace app will adopt Hive, a lightweight NoSQL database, to enhanc
 
 ## Kotlin - Android
 
+### Local Storage Strategy - Pablo R Santiago Peñaranda Urbina
+
+* Shared Preferences
+
+The implementation uses Android's SharedPreferences API as a lightweight local storage solution to persist user session data. This is particularly evident in two key components:
+
+![https://github.com/ppenaranda/personal-attachment/blob/main/Sprint%203/SharedSnippet.png](Splash Snippet Storage)
+
+![https://github.com/ppenaranda/personal-attachment/blob/main/Sprint%203/SharedPreferencesSnippet.png](Login Snippet Storage)
+
 # Multi-threading strategies
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
