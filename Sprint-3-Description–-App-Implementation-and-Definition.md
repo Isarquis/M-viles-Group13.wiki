@@ -447,3 +447,4 @@ https://github.com/users/Isarquis/projects/2
 
 
 ## Ethics Video
+https://youtu.be/C0lQ_I0e1eI
