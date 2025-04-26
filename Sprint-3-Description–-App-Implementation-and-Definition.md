@@ -462,6 +462,25 @@ The app must optimize the loading of nearby products on the map by offloading th
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
+### Caching Strategy – LRU Cache – Feature: User Data Optimization on Map David Zamora
+
+**Functionalities**
+
+The app must reduce redundant Firestore reads when users interact with nearby product markers on the map. By implementing an LRU (Least Recently Used) cache for user profiles, the system avoids repeatedly fetching the same user data, improving performance and responsiveness.
+
+**Implementation**
+
+* Caching method used: LRU Cache implemented using a `LinkedHashMap` with a fixed maximum size.
+* Cache type: In-memory, key-value structure where keys are user IDs and values are user objects.
+* Data flow:
+  - When a marker is tapped, the app calls `getUserWithCache(userId)` instead of directly querying Firestore.
+  - If the user is already in the cache, it is returned instantly and marked as recently used.
+  - If not, the user is fetched from Firestore, added to the cache, and the least recently used entry is evicted if the cache exceeds its size limit.
+* Cache size: Limited to a maximum of 20 user entries to balance memory usage and performance.
+
+This implementation improves efficiency during repeated map interactions.
+
+
 ### Image Caching with cached_network_image - Feature ProductList
 
 To improve the user experience and app resilience in offline scenarios, the app implements image caching using the cached_network_image Flutter package. This strategy ensures that product images are loaded quickly and persistently, even when the user is offline. This library automatically downloads images from the network and stores them in a local disk cache and memory cache.
