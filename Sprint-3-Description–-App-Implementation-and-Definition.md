@@ -86,9 +86,42 @@ The previous implementation violated good UX practices by exposing raw exception
 
 ### **POOF:** Homepage & Product List, No Offline Fallback When Fetching Products
 
-In the _loadProducts() method (used in HomePage and ProductList), the app fetches all products from Firestore every time the screen is rendered. However, it doesn’t implement any kind of fallback or recovery in case the device is offline or loses connection, there’s no error message or user feedback indicating that connectivity is the issue.
+When the user navigates to the Product List page (ProductList widget), the app fetches all products from Firestore using the _loadProducts() method. If the device is offline, the app shows a loading animation briefly (loading.gif) and after a short delay, it correctly displays all the previously loaded products, including titles, prices, and images. This correct loading is mainly thanks to the cached_network_image package, which keeps the images cached locally after being loaded once online. However, no explicit user feedback is given to indicate that the app is working offline.
 
 <img width="519" alt="Captura de pantalla 2025-04-23 a la(s) 7 41 09 a m" src="https://github.com/user-attachments/assets/1b6a32ee-dd8c-4cf1-b1f7-133daee8cc65" width="200"/>
+
+System Response (Before Improvements)
+* No active connectivity check is performed before trying to load Firestore products.
+* No error message, alert, or offline banner is displayed to inform the user about the network state.
+* Thanks to cached_network_image, most images are displayed normally even if offline — only if they were previously cached.
+* No true local storage database (like Hive or SQLite) was implemented for product persistence.
+* Data loading appears slow during connection issues because the app waits on Firestore first.
+
+**Data Involved**
+
+* Stored Data Type: Product objects with fields like title, price, image, type, category, and status.
+* Storage Location: Firestore Cloud Database.
+* Local Cache: Images cached temporarily by the cached_network_image package
+
+**Caching and Retry Strategy:**  There is non.
+
+* Image Caching: Done automatically by cached_network_image.
+* Data Caching: None implemented (no Hive, no SQLite).
+* Retry Strategy: None; no retries after failed fetch attempts.
+
+**Antipattern**
+
+* Non-Informative Message (NIM): There is no banner, or alert showing the user that the app is working offline.
+* Stuck Progress Notification (SPN) (mild):The loading spinner stays longer when offline because Firestore loading is attempted first.
+
+**APP**
+
+
+**Improved System Behavior Strategy**
+
+A proper connectivity_plus check is now performed before attempting to fetch products from Firestore. If the device has no internet connection, the app avoids calling Firestore immediately and relies on cached data if available.When the app detects offline status, a visible offline warning (e.g., a small red banner saying "You are offline. Showing stored products.") is now shown to inform the user clearly about the network state. This solves the problem of non-informative behavior. Product images are cached using cached_network_image, ensuring that even if the app is offline, previously viewed images are still displayed. This caching uses a disk cache and an LRU (Least Recently Used) eviction policy automatically managed by the library.
+
+**APP RESULTS - OFFLINE**
 
 
 ### **POOF:** Homepage - Recently Added Products on Home
@@ -248,7 +281,6 @@ When the user is on airplane mode or turns of the device's wifi, the map will no
 The app keeps loading the map's space. It will never load.
 No location markers are showed. 
 The user is not notified about what is happening and why is not working the functionality. 
-
 
 **Data Involved**
 
