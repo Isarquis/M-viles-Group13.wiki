@@ -655,6 +655,15 @@ Business questions to implement
 | How easy was it for you to find the product you were looking for? Did it take more than 5 seconds?          | 2 | Measures efficiency of search/filtering mechanisms inside the ProductList screen to identify UX improvements.     |
 # Local storage strategies
 
+### Authentication - Pablo Peñaranda
+
+
+
+| Business Question | Type | Rationale |
+|-------------------|------|-----------|
+|  How does the system handle 100+ concurrent login attempts while maintaining sub-second response times? | 1 | This question evaluates the coroutine architecture's efficiency when managing burst traffic. The rationale examines whether Firebase Auth's backend quotas align with the local SharedPreferences caching strategy, particularly during peak usage. It probes thread contention risks in the Dispatchers.Main implementation and whether await() suspension scales linearly with request volume. |
+| What percentage of users abandon the registration flow when encountering >2 form validation errors? | 2 | Focused on UX friction points, this investigates how field-level validation errors impact conversion rates. The analysis considers whether error messages clearly guide corrective actions, and if the sequential validation approach (versus bulk validation) creates cumulative frustration. Special attention goes to password complexity rules and email format checks as common dropout triggers. |
+
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
 ---
