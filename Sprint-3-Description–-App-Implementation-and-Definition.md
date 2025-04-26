@@ -247,7 +247,33 @@ Additionally, markers and selected product details would fail silently without u
 
 
 **After**  
+![image](https://github.com/user-attachments/assets/38ac888f-f199-4680-860f-579790722a3e)
 
+This method checks the internet status as soon as the widget is initialized. It sets the hasConnection variable based on whether the device is connected or not. This prevents the UI from attempting to fetch or render data when offline, ensuring that the app avoids unnecessary Firestore requests or widget building when the user has no internet access.
+ 
+![image](https://github.com/user-attachments/assets/35743cbf-459b-4688-844e-819f9edf7cf3)
+
+This function listens to real-time connectivity changes and updates the hasConnection flag accordingly. It enables the app to dynamically respond to changes, such as showing a reconnection message or restoring interactivity once the user regains internet access.
+
+![image](https://github.com/user-attachments/assets/c74b8322-c814-4127-a2b2-fc75b86dbf79)
+
+This block ensures that if the user opens the map screen without an internet connection and the map has not been loaded before, a clear offline message is shown instead of trying to build the map or access Firestore. This condition improves the UX by preventing confusion and maintaining the stability of the view.
+
+**State preservation strategy**
+
+![image](https://github.com/user-attachments/assets/2eb95545-e32f-4114-9b4b-26e14255a9d8)
+
+This mixin ensures that the widget and its state are not disposed of when the user navigates away and returns to the screen. It keeps everything in memory, including the map controller, product list, and connectivity flags, so that the user doesn’t experience a reload or reset when returning to the page.
+
+![image](https://github.com/user-attachments/assets/69a034d5-9094-4f8c-8a3e-fe7a63da3d19)
+
+This asynchronous block ensures that product data is loaded right after the widget is inserted into the tree. Wrapping it in Future.microtask prevents race conditions with BuildContext, and avoids blocking the UI thread. Once the data is loaded, it sets mapLoaded = true, but only if the widget is still mounted.
+
+![image](https://github.com/user-attachments/assets/0d78eb1e-db60-4506-aa49-7460849242db)
+
+This logic prevents the app from attempting to fetch and render seller details when there is no internet connection. It replaces the overlay with a simple message, which avoids potential exceptions and ensures the user understands the limitation caused by offline mode.
+
+AAAAAAAAA
 ![image](https://github.com/user-attachments/assets/da769c62-f847-457a-b8b6-1af4c0a7348c)
 ![image](https://github.com/user-attachments/assets/41814d3a-f34b-4f4c-9437-28c6dda918c6)
 
@@ -257,9 +283,10 @@ It preserves already loaded data across page transitions using AutomaticKeepAliv
 The state is only updated if the widget is still mounted, preventing errors during asynchronous operations.
 
 
+
 ![image](https://github.com/user-attachments/assets/5c099183-0d32-4eb2-822e-931803a623b0)
 
-
+AAAAAAAA
 **Screenshots**
 
 <img src="https://github.com/user-attachments/assets/55de8e04-24ef-4e03-ad40-98c83e02f176" width="200"/>
