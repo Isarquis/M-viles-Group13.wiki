@@ -653,18 +653,19 @@ Business questions to implement
 |-------------------|------|-----------|
 | How does the app handle multiple users searching for the same material simultaneously?                     | 1 | Evaluates system scalability when users use search and filter features in the ProductList screen.                 |
 | How easy was it for you to find the product you were looking for? Did it take more than 5 seconds?          | 2 | Measures efficiency of search/filtering mechanisms inside the ProductList screen to identify UX improvements.     |
-# Local storage strategies
 
 ### Authentication - Pablo Peñaranda
-
-
 
 | Business Question | Type | Rationale |
 |-------------------|------|-----------|
 |  How does the system handle 100+ concurrent login attempts while maintaining sub-second response times? | 1 | Tests whether coroutine threading and Firebase Auth can sustain performance during traffic spikes without degrading local SharedPreferences caching efficiency. |
-| What percentage of users abandon the registration flow when encountering >2 form validation errors? | 2 | FMeasures UX friction caused by validation design, identifying if error messaging or validation sequencing drives user dropouts.
+| What percentage of users abandon the registration flow when encountering >2 form validation errors? | 2 | FMeasures UX friction caused by validation design, identifying if error messaging or validation sequencing drives user dropouts.|
 
- |
+# Local storage strategies
+
+
+
+ 
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
