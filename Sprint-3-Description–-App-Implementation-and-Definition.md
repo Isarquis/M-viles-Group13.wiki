@@ -324,7 +324,9 @@ When a user attempted to publish a product using the `PostProductScreen` without
 - The interface provided minimal feedback, with no loading indicators or detailed error messages to guide the user.
 - If the user regained connectivity and pressed the "Post" button multiple times, the lack of duplicate prevention mechanisms resulted in multiple identical products being uploaded to Firestore (initially up to four duplicates, later reduced to three).
 
+
 <img width="632" alt="image" src="https://github.com/user-attachments/assets/c274c63a-c321-46e0-a5a4-d18f52a9e25a" />
+
 
 
 ### Data Involved
@@ -353,6 +355,11 @@ The previous implementation exhibited the **Lack of Offline Support (LOS)** anti
 - The absence of duplicate prevention, which caused multiple identical products to be uploaded when the connection was restored.
 
 ## Improved System Behavior Strategy
+
+
+<img width="465" alt="image" src="https://github.com/user-attachments/assets/917ecbea-a5ad-49a8-8fdc-f19a25d8522d" />
+
+
 
 To address the identified issues, the following improvements were implemented:
 
