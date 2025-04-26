@@ -519,7 +519,7 @@ The app must persist the logged-in user's profile along with their posted, sold,
 * **Storage type:** Key/Value pairs where each value is a JSON-encoded map representing lists of products.
 * **Data format:** JSON-encoded lists for posted, bought, and rented products. Each product includes fields like id, title, image, price, etc.
 
-### Key/Value Database - Hive - Feature HomePage
+### Key/Value Database - Hive - Feature HomePage - Natalia Ricaurte
 
 **Functionalities **
 
@@ -544,7 +544,7 @@ And here is the result of the strategy where the image that are shown are save i
 
 So like this users can browse products even without internet access.Reduces network requests to Firestore, saving data usage and speeding up the UI. Displays an explicit message like "You are offline. Showing store data" to inform users.
 
-### LoginPage (Remember Email) - Preferences - Feature: LoginPage
+### LoginPage (Remember Email) - Preferences - Feature: LoginPage - Natalia Ricaurte
 
 **Functionalities**
 
@@ -562,7 +562,7 @@ In the code, the strategy can be easily seen, calling SharedPreferences.getInsta
 
 <img width="398" alt="Captura de pantalla 2025-04-26 a la(s) 12 29 42 a m" src="https://github.com/user-attachments/assets/b4a573aa-c11b-4e33-a0db-60dbe1a959f0" />
 
-### SearchBar (Search History) - Relational Local Database - Feature: Product List
+### SearchBar (Search History) - Relational Local Database - Feature: Product List - Natalia Ricaurte
 
 **Functionalities**
 
@@ -585,7 +585,7 @@ Calling insertSearchTerm(term) in the SearchDatabaseService class. Calling getRe
 
 Every time a user performs a search, the app saves the search term into the local database by inserting a new row. To display recent searches or recommendations, the app queries the database and sorts the terms by timestamp descending. Users or the system can clear the search history by deleting the stored records, helping manage local storage size.
 
-### Search History Backup - Local File Storage - Feature: SearchBackup Product List
+### Search History Backup - Local File Storage - Feature: SearchBackup Product List - Natalia Ricaurte
 
 **Functionalities**
 In the search functionality of the application, in addition to using a local relational database (SQLite) to manage the search terms, a local file backup strategy was implemented. This guarantees that even if the database becomes corrupted or if quick, lightweight access to the search history is needed, the user's recent search terms are available through a local file stored in the device.
@@ -595,6 +595,12 @@ In the search functionality of the application, in addition to using a local rel
 * File name: search_backup.txt
 * Storage type: Plain text file, each search term is appended line-by-line.
 * Saving moment: Every time the user performs a search, the term is appended to the file.
+
+This local file storage strategy offers a lightweight and resilient backup for user search history. By saving each search term in a plain text file, the app ensures fast access even if the main database fails. It improves offline support, reduces memory overhead, and provides a simple, reliable fallback that enhances the user experience and data durability.
+
+<img width="535" alt="Captura de pantalla 2025-04-26 a la(s) 1 59 26 a m" src="https://github.com/user-attachments/assets/16521958-a20a-4c9a-991c-66ab2639f0c6" />
+
+<img width="570" alt="Captura de pantalla 2025-04-26 a la(s) 1 59 59 a m" src="https://github.com/user-attachments/assets/7972368f-63b5-4ac7-b94f-7728606b38d0" />
 
 ## Kotlin - Android
 
