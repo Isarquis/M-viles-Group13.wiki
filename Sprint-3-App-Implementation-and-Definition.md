@@ -661,6 +661,15 @@ Business questions to implement
 |  How does the system handle 100+ concurrent login attempts while maintaining sub-second response times? | 1 | Tests whether coroutine threading and Firebase Auth can sustain performance during traffic spikes without degrading local SharedPreferences caching efficiency. |
 | What percentage of users abandon the registration flow when encountering >2 form validation errors? | 2 | FMeasures UX friction caused by validation design, identifying if error messaging or validation sequencing drives user dropouts.|
 
+### ListingProducts - Isabella Sarquis Buitrago
+
+Business questions to implement
+
+| Business Question | Type | Rationale |
+|-------------------|------|-----------|
+| Where do users spend the most time within the app, and how can we optimize these sections for better engagement?| 5 | With the analytics pipeline and the implementation of the session class, the time spent in each feature can be timed. |
+| Which listing attributes (images, descriptions, seller rating) impact purchase decisions the most? | 5 | When listing a product, clicks can be measured in each feature of the product, making possible to understand what attibute is more valuable for the buyer.|
+
 # Local storage strategies
 
 
@@ -794,6 +803,37 @@ The implementation uses Android's SharedPreferences API as a lightweight local s
 
 ![https://github.com/ppenaranda/personal-attachment/blob/main/Sprint%203/SharedPreferencesSnippet.png](Login Snippet Storage)
 
+### Key/Value Database – Realm – Feature: Time spent in each feature.
+
+**Functionalities**
+
+In order to understand user behavior, the application will track the time users spend in each major feature (e.g., Home, Map, Product Detail, map.).
+This information will be used for analytics purposes and to improve user experience based on engagement patterns. Also, it will be used to decide the importance of mantaining certain features.
+
+**Implementation**
+
+* **Database used:** Realm (key-value storage mechanisms).
+* **Storage type:** Key/Value pairs, where each key represents a feature name and each value is a JSON-encoded map.
+* **Data format:** JSON-encoded list of session records per feature.
+
+![image](https://github.com/user-attachments/assets/2d506749-b16c-441e-bb89-bd48eea32b3e)
+
+### Local Relational DB – Room
+
+**Functionalities**
+In order to support offline capabilities and improve app responsiveness, user and product data will be stored locally in a relational database using Room.
+This allows the app to continue functioning when there is no internet connection, providing seamless access to previously loaded products and user information.
+
+This was used in multiple features in the application, including the map to fetch close products, listing products, main page and discover.
+
+**Implementation**
+
+* **Database used:** Room (SQLite)
+* **Storage type:** Relational tables with entity relationships where needed.
+* **Data format:** Structured objects mapped to tables via Room’s @Entity annotations.
+
+![image](https://github.com/user-attachments/assets/c23625fc-3cbf-411f-bea7-1e47d8128a64)
+---
 # Multi-threading strategies
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
@@ -967,6 +1007,20 @@ The Uni Marketplace app will introduce a layered caching strategy to optimize th
 ---
 
 ## Kotlin - Android
+### Location Caching Strategy
+
+**Structure:**
+To optimize the user experience and ensure access to location data even without internet connectivity, a location caching strategy is implemented. This allows the app to store the user's last known location locally, enabling it to display accurate location data even when there is no access to real-time GPS services or network connectivity.
+
+**Parameters:**
+
+**Memory Cache:** The last known location is stored in memory temporarily, providing quick access when the app needs to display the user's location without the need for constant re-fetching from the GPS sensor. This reduces latency and provides a smooth user experience when switching between screens that require location data.
+
+**Disk Cache: ** In case of a longer absence of internet or GPS signal, the app stores the last known location in a local persistent storage (such as SharedPreferences or Room Database). This ensures that even after the app is restarted or when the device is offline, the user's last known location can still be accessed and displayed. 
+
+**Decisions of Implementation**
+This caching strategy makes sure that location data is always available when needed, providing a good experience for users who might be in areas with poor network coverage or GPS signal. By storing the last known location both in memory and disk cache, the app avoids delays or errors when retrieving the user's location in offline situations. This approach improves the app's reliability and responsiveness.
+
 
 # Kotlin APK
 
