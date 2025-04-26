@@ -567,6 +567,11 @@ In the search functionality of the application, in addition to using a local rel
 * Storage type: Plain text file, each search term is appended line-by-line.
 * Saving moment: Every time the user performs a search, the term is appended to the file.
 
+<img width="650" alt="Captura de pantalla 2025-04-26 a la(s) 1 26 34 a m" src="https://github.com/user-attachments/assets/a25f24b4-b08b-459b-81a2-76a5a6cccafd" />
+<img width="517" alt="Captura de pantalla 2025-04-26 a la(s) 1 26 44 a m" src="https://github.com/user-attachments/assets/0e2cd25a-0c7d-4ff2-ae0e-87751449a394" />
+
+To reinforce the robustness of the local search history, the app implements an additional persistence mechanism using local files. This is achieved through the SearchFileService class, which utilizes the path_provider and dart:io libraries to create and manage a simple text file (search_backup.txt) in the app’s documents directory. Every time a user performs a search, the search term is appended to this file using await SearchFileService.appendSearchTerm(lowerInput)
+
 ## Kotlin - Android
 
 # Multi-threading strategies
