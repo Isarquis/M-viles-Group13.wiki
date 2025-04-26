@@ -634,109 +634,32 @@ And then added it to Login & Register:
 ### **POOF:** Creating a product with no internet connection - Isabella Sarquis
 
 ## Overview
-Creating a product needs internet connection, as our database is in Firebase. When a user tries to upload a product with no network, then there is a persistence issue. The user is not notified about the problem. 
+Creating a product needs internet connection, as our database is in Firebase. When a user tries to upload a product with no network, the app stays in the create product screen, the button seems to work, but nothing changes and the user is not notified about what is happening. 
 
-## Scenario Before Improvements
+## Scenario Before Improve
+![WhatsApp Image 2025-04-26 at 04 48 16 (1)](https://github.com/user-attachments/assets/c5e306eb-4db1-46bd-8c06-667a45cf5750)
+ments
 
 ### Event Description
-
-
-
-### System Response (Before Improvements)
-
-
+The user tries to upload a product with no internet connection, When pressing the create product button to post the information nothing changes, the loaded information stays in its text boxes and the screen stays in the post product feature. The user is not notified about what is happening. 
 
 
 ### Data Involved
+All the attributes for creating a productm including the user id, the products name, price, image, category and type. 
 
-- **Stored Data Type**: Product details entered in the form fields:
-  - Title
-  - Description
-  - Category
-  - Price
-  - Base bid (if bidding is enabled)
-  - Transaction types (Rent, Buy, Bidding)
-  - Contact email
-  - Image
-  - Location (latitude, longitude)
 - **Storage Location**: 
-  - Online: Product data and image were uploaded directly to Firestore and S3, but only if an internet connection was available.
-  - Offline: No local storage was used, meaning the product data was not saved if there was no internet.
-- **Caching and Retry Strategy**: There was no caching or retry mechanism. Without an internet connection, the publication attempt failed immediately, and no data was preserved for later upload.
+  - Online: Product data was stored in a remote database in Firebase. 
+  - Offline: No local storage was used.
+- **Caching and Retry Strategy**: There was no caching or retry mechanism. 
 
-### Antipattern: Lack of Offline Support (LOS)
-
-The previous implementation exhibited the **Lack of Offline Support (LOS)** antipattern, where the app failed to provide functionality in the absence of an internet connection. This was evident in:
-
-- The inability to save product data locally when offline, leaving users unable to proceed.
-- The minimal feedback ("No internet") that did not offer actionable steps or alternatives.
-- The absence of duplicate prevention, which caused multiple identical products to be uploaded when the connection was restored.
+### Antipattern: Lack of Offline Support (LOS): the app failed to work in the absence of an internet connection. 
 
 ## Improved System Behavior Strategy
 
-
-<img width="465" alt="image" src="https://github.com/user-attachments/assets/917ecbea-a5ad-49a8-8fdc-f19a25d8522d" />
-
-
-To address the identified issues, the following improvements were implemented:
-
-1. **Offline Product Saving**:
-   - The app now supports offline functionality by saving product data locally in a SQLite database when there is no internet connection.
-   - A unique identifier (`attemptId`) is generated for each publication attempt to track and manage the product.
-The `DatabaseHelper` class handles local storage by saving the product in the `pending_products` table, ensuring offline support:
-
-<img width="608" alt="image" src="https://github.com/user-attachments/assets/c5ca95a1-a469-4d64-a9ab-bd2d1b804ba1" />
-
-2. **Automatic Synchronization**:
-   - An `OfflineSyncService` was introduced to monitor connectivity changes and automatically sync locally saved products to Firestore when the internet connection is restored.
-   - The service ensures that each product is only synced once, preventing duplicates.
-
-The OfflineSyncService listens for connectivity changes and syncs pending products when the connection is restored
-
-<img width="525" alt="image" src="https://github.com/user-attachments/assets/32bcf6a8-37f3-4dfc-9201-2a0a478c0b6f" />
-
-3. **Duplicate Prevention**:
-   - A debounce mechanism was added to the "Post" button to prevent multiple submissions from rapid clicks.
-   - The local database checks for existing `attemptId`s before saving a product, ensuring no duplicates are stored.
-
-The PostProductScreen uses a debounce timer and a flag to prevent multiple submissions:
-
-<img width="610" alt="image" src="https://github.com/user-attachments/assets/df674ac9-444e-4561-af22-7fb4e418f353" />
-
-4. **Visual Feedback**:
-   - A loading indicator is displayed during the publication process to inform the user that the app is processing their request.
-   - The "Post" button is disabled while the operation is in progress to avoid accidental multiple submissions.
-
-5. **User-Friendly Feedback**:
-   - When offline, the app saves the product locally and displays a message: "Producto guardado para subir después".
-   - Errors, such as invalid data or local storage failures, are communicated to the user in a clear, non-technical manner.
-
-## App Results - Offline
-
-
-### Current Behavior
-When the device is offline (e.g., in airplane mode):
-
-- The user submits a product via `PostProductScreen`.
-- A loading indicator is displayed while the app processes the request.
-- The system detects the lack of connectivity and saves the product to the local SQLite database (`pending_products` table).
-- A message is shown: "Product saved for later upload", informing the user that the product will be uploaded later.
-- Duplicate submissions are prevented, ensuring only one entry is saved locally per attempt.
-- When connectivity is restored, the `OfflineSyncService` automatically syncs the product to Firestore, ensuring no duplicates are created.
-
-The message is displayed:
-
-<img width="393" alt="image" src="https://github.com/user-attachments/assets/3c364c1c-8e98-4d18-84b6-bfc85245c6e0" />
-
-Uploaded after connecting to internet: 
-
-<img width="390" alt="image" src="https://github.com/user-attachments/assets/afc65e69-8461-4a8b-80c3-8aa10922d614" />
-
-### Benefits
-- **Offline Support**: The LOS antipattern is eliminated, allowing users to publish products without an internet connection.
-- **Duplicate Prevention**: Mechanisms like `attemptId` and button debouncing ensure only one product is published per attempt.
-- **Improved UX**: Users receive clear feedback through loading indicators and messages, keeping them informed of the process.
-- **Reliable Synchronization**: Products are automatically synced to Firestore when the connection is restored, with safeguards against duplicates.
+1. Store the product locally in the Local DB implemented and mentioned previously.
+2. Create a queue in order to post the product once the internet connection is restablised.
+3. Notify the user about the issue in order no help him solve the problem as soon as possible
+4. Exit the post product once pressed the post product button in order to not affect the rest of the app functionality and fluidity. 
 
 ---
 
