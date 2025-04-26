@@ -460,9 +460,23 @@ Implementation
   timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
 );`
 
+Calling insertSearchTerm(term) in the SearchDatabaseService class. Calling getRecentSearchTerms(limit: 10) to retrieve the last 10 searches made.Managed automatically with sqflite, initializing the database and handling SQL execution (CREATE TABLE, INSERT, SELECT, DELETE).
 
+<img width="351" alt="Captura de pantalla 2025-04-26 a la(s) 1 01 23 a m" src="https://github.com/user-attachments/assets/56796aac-e5ce-41ad-9e3f-e9e3b91188a4" />
+
+Every time a user performs a search, the app saves the search term into the local database by inserting a new row. To display recent searches or recommendations, the app queries the database and sorts the terms by timestamp descending. Users or the system can clear the search history by deleting the stored records, helping manage local storage size.
+
+### Search History Backup - Local File Storage - Feature: SearchBackup Product List
+
+**Functionalities**
+In the search functionality of the application, in addition to using a local relational database (SQLite) to manage the search terms, a local file backup strategy was implemented. This guarantees that even if the database becomes corrupted or if quick, lightweight access to the search history is needed, the user's recent search terms are available through a local file stored in the device.
 * ## Kotlin - Android
 
+**Implementation**
+* Storage mechanism used: FileSystem (Dart's dart:io API).
+* File name: search_backup.txt
+* Storage type: Plain text file, each search term is appended line-by-line.
+* Saving moment: Every time the user performs a search, the term is appended to the file.
 # Multi-threading strategies
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
@@ -498,12 +512,6 @@ The app must optimize the loading of nearby products on the map by offloading th
   - Pass the data to a separate isolate using `compute()`.
   - The isolate processes the data into `Marker` objects.
   - The main isolate receives the processed markers and updates the Google Map widget without blocking the UI.
-
-Calling insertSearchTerm(term) in the SearchDatabaseService class. Calling getRecentSearchTerms(limit: 10) to retrieve the last 10 searches made.Managed automatically with sqflite, initializing the database and handling SQL execution (CREATE TABLE, INSERT, SELECT, DELETE).
-
-<img width="351" alt="Captura de pantalla 2025-04-26 a la(s) 1 01 23 a m" src="https://github.com/user-attachments/assets/56796aac-e5ce-41ad-9e3f-e9e3b91188a4" />
-
-Every time a user performs a search, the app saves the search term into the local database by inserting a new row. To display recent searches or recommendations, the app queries the database and sorts the terms by timestamp descending. Users or the system can clear the search history by deleting the stored records, helping manage local storage size.
 
 
 ## Kotlin - Android
