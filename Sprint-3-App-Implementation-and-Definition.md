@@ -867,6 +867,12 @@ The Uni Marketplace app will implement Dart's Isolate to improve multithreading 
 
 ## Kotlin - Android
 
+### Coroutine Architecture - Pablo R Santiago Peñaranda Urbina
+
+The implementation demonstrates a modern approach to concurrency using Kotlin Coroutines:
+
+![Coroutine](https://github.com/ppenaranda/personal-attachment/blob/main/Sprint%203/MultithreadingSnippet.png)
+
 # Caching strategies
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
