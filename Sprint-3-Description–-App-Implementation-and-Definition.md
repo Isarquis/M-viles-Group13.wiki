@@ -324,6 +324,9 @@ When a user attempted to publish a product using the `PostProductScreen` without
 - The interface provided minimal feedback, with no loading indicators or detailed error messages to guide the user.
 - If the user regained connectivity and pressed the "Post" button multiple times, the lack of duplicate prevention mechanisms resulted in multiple identical products being uploaded to Firestore (initially up to four duplicates, later reduced to three).
 
+<img width="632" alt="image" src="https://github.com/user-attachments/assets/c274c63a-c321-46e0-a5a4-d18f52a9e25a" />
+
+
 ### Data Involved
 
 - **Stored Data Type**: Product details entered in the form fields:
@@ -356,14 +359,25 @@ To address the identified issues, the following improvements were implemented:
 1. **Offline Product Saving**:
    - The app now supports offline functionality by saving product data locally in a SQLite database when there is no internet connection.
    - A unique identifier (`attemptId`) is generated for each publication attempt to track and manage the product.
+The `DatabaseHelper` class handles local storage by saving the product in the `pending_products` table, ensuring offline support:
+
+<img width="608" alt="image" src="https://github.com/user-attachments/assets/c5ca95a1-a469-4d64-a9ab-bd2d1b804ba1" />
 
 2. **Automatic Synchronization**:
    - An `OfflineSyncService` was introduced to monitor connectivity changes and automatically sync locally saved products to Firestore when the internet connection is restored.
    - The service ensures that each product is only synced once, preventing duplicates.
 
+The OfflineSyncService listens for connectivity changes and syncs pending products when the connection is restored
+
+<img width="525" alt="image" src="https://github.com/user-attachments/assets/32bcf6a8-37f3-4dfc-9201-2a0a478c0b6f" />
+
 3. **Duplicate Prevention**:
    - A debounce mechanism was added to the "Post" button to prevent multiple submissions from rapid clicks.
    - The local database checks for existing `attemptId`s before saving a product, ensuring no duplicates are stored.
+
+The PostProductScreen uses a debounce timer and a flag to prevent multiple submissions:
+
+<img width="610" alt="image" src="https://github.com/user-attachments/assets/df674ac9-444e-4561-af22-7fb4e418f353" />
 
 4. **Visual Feedback**:
    - A loading indicator is displayed during the publication process to inform the user that the app is processing their request.
@@ -381,9 +395,17 @@ When the device is offline (e.g., in airplane mode):
 - The user submits a product via `PostProductScreen`.
 - A loading indicator is displayed while the app processes the request.
 - The system detects the lack of connectivity and saves the product to the local SQLite database (`pending_products` table).
-- A message is shown: "Producto guardado para subir después", informing the user that the product will be uploaded later.
+- A message is shown: "Product saved for later upload", informing the user that the product will be uploaded later.
 - Duplicate submissions are prevented, ensuring only one entry is saved locally per attempt.
 - When connectivity is restored, the `OfflineSyncService` automatically syncs the product to Firestore, ensuring no duplicates are created.
+
+The message is displayed:
+
+<img width="393" alt="image" src="https://github.com/user-attachments/assets/3c364c1c-8e98-4d18-84b6-bfc85245c6e0" />
+
+Uploaded after connecting to internet: 
+
+<img width="390" alt="image" src="https://github.com/user-attachments/assets/afc65e69-8461-4a8b-80c3-8aa10922d614" />
 
 ### Benefits
 - **Offline Support**: The LOS antipattern is eliminated, allowing users to publish products without an internet connection.
@@ -566,11 +588,6 @@ In the search functionality of the application, in addition to using a local rel
 * File name: search_backup.txt
 * Storage type: Plain text file, each search term is appended line-by-line.
 * Saving moment: Every time the user performs a search, the term is appended to the file.
-
-<img width="650" alt="Captura de pantalla 2025-04-26 a la(s) 1 26 34 a m" src="https://github.com/user-attachments/assets/a25f24b4-b08b-459b-81a2-76a5a6cccafd" />
-<img width="517" alt="Captura de pantalla 2025-04-26 a la(s) 1 26 44 a m" src="https://github.com/user-attachments/assets/0e2cd25a-0c7d-4ff2-ae0e-87751449a394" />
-
-To reinforce the robustness of the local search history, the app implements an additional persistence mechanism using local files. This is achieved through the SearchFileService class, which utilizes the path_provider and dart:io libraries to create and manage a simple text file (search_backup.txt) in the app’s documents directory. Every time a user performs a search, the search term is appended to this file using await SearchFileService.appendSearchTerm(lowerInput)
 
 ## Kotlin - Android
 
