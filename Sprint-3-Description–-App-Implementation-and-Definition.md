@@ -430,12 +430,15 @@ The images are first cached in memory for fast immediate reuse. When the memory 
 **Disk Cache: Stores** files on device storage for offline usage.
 **Eviction Policy:** Old images are removed when cache size limits are reached.
 
+**Decisions of Implementation**
+
 This is implemented for the offline readiness once an image has been downloaded it is available offline via the disk cache, for the user experience to cached images render immediatly avoiding visual delays on repeated views, reducing network requests, also ached images load faster from local memory rather than refetching them online.
 
 **Coding using cached_network_image in ProductList:**
 
 <img width="456" alt="Captura de pantalla 2025-04-25 a la(s) 9 26 48 p m" src="https://github.com/user-attachments/assets/71d9e3f9-82a3-4ce4-aaad-6407430c39bf" />
 
+### Data Caching with Hive and LRU Eviction Strategy - Feature: HomePage
 
 ## Kotlin - Android
 
