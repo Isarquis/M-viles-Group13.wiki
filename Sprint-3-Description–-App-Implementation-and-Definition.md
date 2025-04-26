@@ -595,14 +595,38 @@ The app shows a whole world map with no specific focus. The centering button doe
 ---
 
 ### **POOF:** Login/Auth Improvement - Pablo Peñaranda
--
--
--
--
--
--
--
 
+When user attempted to login or register and didn't have connection the app used to throw the Firebase exception message error. That lacked of visual feedback o anything that completely explained the user what happened.
+
+### System Response (Before Improvements)
+* A generic Toast shows the Firebase exception error text (technical message).
+
+* The user stays on the login screen with no clear indication that the login failed.
+
+* No retry mechanism or caching of the session attempt.
+
+### System improvement Behavior strategy
+
+* Connectivity Detection: Before making auth.signInWithEmailAndPassword, check internet availability using a utility.
+
+Created a function that checks for internet connectivity:
+
+![Function Snippet](https://github.com/ppenaranda/personal-attachment/blob/main/Sprint%203/FuncSnippet.png)
+
+And then added it to Login & Register:
+
+![Login Snippet](https://github.com/ppenaranda/personal-attachment/blob/main/Sprint%203/LoginSnippet.png)
+
+![Register Snippet](https://github.com/ppenaranda/personal-attachment/blob/main/Sprint%203/RegisterSnippet.png)
+
+* Error Handling: Catch the exception and show user-friendly message.
+* Session Persistance: Only save login session after succesful login.
+
+![Splash Snippet](https://github.com/ppenaranda/personal-attachment/blob/main/Sprint%203/SplashSnippet.png)
+
+
+**Eventual connectivity diagram**
+![ConnectivityDiagram](https://github.com/ppenaranda/personal-attachment/blob/main/Sprint%203/ConnectivityDiagram.png)
 ---
 
 # Business questions (BQ)
