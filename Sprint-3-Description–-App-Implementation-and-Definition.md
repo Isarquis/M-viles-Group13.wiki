@@ -470,13 +470,15 @@ Every time a user performs a search, the app saves the search term into the loca
 
 **Functionalities**
 In the search functionality of the application, in addition to using a local relational database (SQLite) to manage the search terms, a local file backup strategy was implemented. This guarantees that even if the database becomes corrupted or if quick, lightweight access to the search history is needed, the user's recent search terms are available through a local file stored in the device.
-* ## Kotlin - Android
 
 **Implementation**
 * Storage mechanism used: FileSystem (Dart's dart:io API).
 * File name: search_backup.txt
 * Storage type: Plain text file, each search term is appended line-by-line.
 * Saving moment: Every time the user performs a search, the term is appended to the file.
+
+* ## Kotlin - Android
+
 # Multi-threading strategies
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
