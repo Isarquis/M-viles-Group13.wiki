@@ -76,6 +76,7 @@ The previous implementation violated good UX practices by exposing raw exception
 
 <img src="https://github.com/user-attachments/assets/c98f3618-a282-437d-8317-b6262940c75d" width="200"/>
 
+<img src="https://github.com/user-attachments/assets/3151b3ce-02fd-4628-a0ef-d07e7c30bf0a" width="200"/>
 
 
 ### **POOF:** Homepage & Product List, No Offline Fallback When Fetching Products
