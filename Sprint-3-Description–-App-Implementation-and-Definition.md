@@ -123,10 +123,21 @@ This antipattern occurs when an app fails to perform a connectivity-dependent op
 
 To solve this issue, the system now incorporates offline-first resilience with appropriate feedback mechanisms, uses connectivity_plus to check for internet access before fetching products from Firestore. On successful online fetch, products are persisted locally using Hive (offline_products box). If the device is offline, the app attempts to load cached data instead.When connected, the app fetches the product list from Firestore and persists the data locally in Hive for future offline use. The _loadCachedProducts() method loads this data if the app detects the device is offline. If no network and no cached data exist, _allProducts is set to empty, _isOffline is flagged as true, and a clear message ("Not internet connection") is displayed.
 
-<img width="422" alt="image" src="https://github.com/user-attachments/assets/929ed8f5-3b93-4271-95da-47e0897706e1" />
+In this code is easy to see the implementation of the load cache and load where the box.put is saving the products to Hive, then reading products from Hive (offline mode)
+
+<img width="423" alt="Captura de pantalla 2025-04-25 a la(s) 7 05 17 p m" src="https://github.com/user-attachments/assets/3a122b44-e1c5-48e9-84f6-1d325cabac70" />
+<img width="524" alt="Captura de pantalla 2025-04-25 a la(s) 7 04 05 p m" src="https://github.com/user-attachments/assets/04c3bb2a-3007-4abf-a5c4-fd1e13d467f4" />
 
 
 **APP RESULTS - OFFLINE**
+
+* When there is cached information:
+
+<img src="https://github.com/user-attachments/assets/bf45367f-f543-4ff4-84e9-a597901bb604" width="200"/>
+
+* When there is non cached information:
+
+![IMG_5443](https://github.com/user-attachments/assets/71f8b62d-2730-4b33-9976-37b23515326d)
 
 ## PPOF Map
 
@@ -306,7 +317,15 @@ Implementation
 * Reading moment: When offline, the app automatically loads products from the local Hive storage.
 * Data stored: Each product is converted into a map (Map<String, dynamic>) format, maintaining key fields such as id, title, price, category, image, createdAt, among others.
 
-<img width="734" alt="image" src="https://github.com/user-attachments/assets/420fd067-13c8-4bde-abc3-ed72886c3643" />
+In this code is easy to see the implementation of the load cache and load where the box.put is saving the products to Hive, then reading products from Hive (offline mode)
+
+<img width="423" alt="Captura de pantalla 2025-04-25 a la(s) 7 05 17 p m" src="https://github.com/user-attachments/assets/3a122b44-e1c5-48e9-84f6-1d325cabac70" />
+<img width="524" alt="Captura de pantalla 2025-04-25 a la(s) 7 04 05 p m" src="https://github.com/user-attachments/assets/04c3bb2a-3007-4abf-a5c4-fd1e13d467f4" />
+
+And here is the result of the strategy where the image that are shown are save in the box created:
+
+<img src="https://github.com/user-attachments/assets/bf45367f-f543-4ff4-84e9-a597901bb604" width="200"/>
+
 
 So like this users can browse products even without internet access.Reduces network requests to Firestore, saving data usage and speeding up the UI. Displays an explicit message like "You are offline. Showing store data" to inform users.
 
