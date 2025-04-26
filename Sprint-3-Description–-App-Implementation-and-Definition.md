@@ -12,6 +12,11 @@ Natalia Ricaurte - Features
 
 David Zamora - Features
 
+* Product detail: Display the information related to a product, allows placing bids, renting offers and buying a product. It also allows the user to see the bidders and rent offerers of the product.
+
+* Map: displays the products that are available in the map near a user location. The user can select any of the products and see the details of it and the ones of the seller. User can also navigate to the details of the product to then buy it.
+* 
+
 Nicolas Riveros - Features
 
 
