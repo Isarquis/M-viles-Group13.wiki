@@ -647,6 +647,12 @@ Business questions to implement
 | Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? | 3 | Posting a product is one of the core features. Measuring its usage frequency helps determine whether it needs UX improvements or better visibility. |
 | Given the data recompiled from the marketplace, which materials/type of materials are being sold the most? | 4 | Posting a product includes selecting a category and type. Analyzing this data reveals trends in what users post, helping inform marketing strategies and partnerships. |
 
+### ProductList - Natalia Ricaurte
+
+| Business Question | Type | Rationale |
+|-------------------|------|-----------|
+| How does the app handle multiple users searching for the same material simultaneously?                     | 1 | Evaluates system scalability when users use search and filter features in the ProductList screen.                 |
+| How easy was it for you to find the product you were looking for? Did it take more than 5 seconds?          | 2 | Measures efficiency of search/filtering mechanisms inside the ProductList screen to identify UX improvements.     |
 # Local storage strategies
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
