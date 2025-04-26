@@ -420,6 +420,8 @@ So like this users can browse products even without internet access.Reduces netw
 
 # Multi-threading strategies
 
+## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
+
 ### Concurrency Strategy – compute() Function – Feature: Nearby Products Loading Optimization David Zamora
 
 **Functionalities**
@@ -436,7 +438,7 @@ The app must optimize the loading of nearby products on the map by offloading th
   - The isolate processes the data into `Marker` objects.
   - The main isolate receives the processed markers and updates the Google Map widget without blocking the UI.
 
-## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
+
 
 ## Kotlin - Android
 
