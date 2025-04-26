@@ -436,6 +436,23 @@ In the code, the strategy can be easily seen, calling SharedPreferences.getInsta
 
 <img width="398" alt="Captura de pantalla 2025-04-26 a la(s) 12 29 42 a m" src="https://github.com/user-attachments/assets/b4a573aa-c11b-4e33-a0db-60dbe1a959f0" />
 
+### SearchBar (Search History) - Relational Local Database - Feature: Product List
+
+**Functionalities**
+
+In the SearchBar functionality, a Search History mechanism was implemented. Every time a user types and submits a search term, that term is saved locally into a SQLite database. This allows the app to persist search queries and offer recent search suggestions or analyze search trends, even without internet connection.
+
+Implementation
+* Database used: SQLite (Relational database managed locally on the device).
+* Storage type: Structured relational tables.
+* Data format SQL table with the following structure: 
+
+`CREATE TABLE search_terms(
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  term TEXT NOT NULL,
+  timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
+);`
+
 
 * ## Kotlin - Android
 
@@ -475,6 +492,11 @@ The app must optimize the loading of nearby products on the map by offloading th
   - The isolate processes the data into `Marker` objects.
   - The main isolate receives the processed markers and updates the Google Map widget without blocking the UI.
 
+Calling insertSearchTerm(term) in the SearchDatabaseService class. Calling getRecentSearchTerms(limit: 10) to retrieve the last 10 searches made.Managed automatically with sqflite, initializing the database and handling SQL execution (CREATE TABLE, INSERT, SELECT, DELETE).
+
+<img width="351" alt="Captura de pantalla 2025-04-26 a la(s) 1 01 23 a m" src="https://github.com/user-attachments/assets/56796aac-e5ce-41ad-9e3f-e9e3b91188a4" />
+
+Every time a user performs a search, the app saves the search term into the local database by inserting a new row. To display recent searches or recommendations, the app queries the database and sorts the terms by timestamp descending. Users or the system can clear the search history by deleting the stored records, helping manage local storage size.
 
 
 ## Kotlin - Android
