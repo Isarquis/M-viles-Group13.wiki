@@ -59,7 +59,6 @@ The previous implementation violated good UX practices by exposing raw exception
 
 ![image](https://github.com/user-attachments/assets/fc4256b5-ebc2-4358-8a0f-3c49f5c17d13)
 
-
 **APP**
 
 <img src="https://github.com/user-attachments/assets/1a79558c-bcd6-4337-9fb3-bcc7832b8551" width="200"/>
@@ -84,11 +83,12 @@ The previous implementation violated good UX practices by exposing raw exception
 <img src="https://github.com/user-attachments/assets/3151b3ce-02fd-4628-a0ef-d07e7c30bf0a" width="200"/>
 
 
-### **POOF:** Homepage & Product List, No Offline Fallback When Fetching Products
+### **POOF:** Product List, No Offline Fallback When Fetching Products
 
 When the user navigates to the Product List page (ProductList widget), the app fetches all products from Firestore using the _loadProducts() method. If the device is offline, the app shows a loading animation briefly (loading.gif) and after a short delay, it correctly displays all the previously loaded products, including titles, prices, and images. This correct loading is mainly thanks to the cached_network_image package, which keeps the images cached locally after being loaded once online. However, no explicit user feedback is given to indicate that the app is working offline.
 
-<img width="519" alt="Captura de pantalla 2025-04-23 a la(s) 7 41 09 a m" src="https://github.com/user-attachments/assets/1b6a32ee-dd8c-4cf1-b1f7-133daee8cc65" width="200"/>
+This shows the simple process of loading that's been managed without connectivity 
+<img width="517" alt="image" src="https://github.com/user-attachments/assets/112064d7-01f0-4d10-9466-7ad6ef57fa34" />
 
 System Response (Before Improvements)
 * No active connectivity check is performed before trying to load Firestore products.
@@ -115,11 +115,12 @@ System Response (Before Improvements)
 * Stuck Progress Notification (SPN) (mild):The loading spinner stays longer when offline because Firestore loading is attempted first.
 
 **APP**
-
+<img src="https://github.com/user-attachments/assets/e9ce8908-3503-4128-aa84-f59673cd4027" width="200"/>
+<img src="https://github.com/user-attachments/assets/1a425ab7-eed3-4e6a-9ac7-c3188138853d" width="200"/>
 
 **Improved System Behavior Strategy**
 
-A proper connectivity_plus check is now performed before attempting to fetch products from Firestore. If the device has no internet connection, the app avoids calling Firestore immediately and relies on cached data if available.When the app detects offline status, a visible offline warning (e.g., a small red banner saying "You are offline. Showing stored products.") is now shown to inform the user clearly about the network state. This solves the problem of non-informative behavior. Product images are cached using cached_network_image, ensuring that even if the app is offline, previously viewed images are still displayed. This caching uses a disk cache and an LRU (Least Recently Used) eviction policy automatically managed by the library.
+A proper connectivity_plus check is now performed before attempting to fetch products from Firestore. If the device has no internet connection, the app avoids calling Firestore immediately and relies on cached data if available.When the app detects offline status, a visible offline warning (a small red banner saying "You are offline. Showing stored products.") is now shown to inform the user clearly about the network state. This solves the problem of non-informative behavior. Product images are cached using cached_network_image, ensuring that even if the app is offline, previously viewed images are still displayed. This caching uses a disk cache and an LRU (Least Recently Used) eviction policy automatically managed by the library.
 
 **APP RESULTS - OFFLINE**
 
