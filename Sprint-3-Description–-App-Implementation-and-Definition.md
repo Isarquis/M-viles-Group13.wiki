@@ -33,6 +33,13 @@ Pablo Méndez - Features
 
 *  Product list:Display of all available products, meant to show general details.
 
+Isabella Sarquis - Features
+* Map: Find close to you products in a 400m radio. The map and markers persist when there is no wifi connection. Location is cached in cased is not available at all time. 
+
+* Post product: Form for the user to post a product either if he wants to put it on sell, rent or for bidding or if the user is looking for a product not found in the discovery. 
+
+* Discover and filter products: List of products organized by distance to the user. The products can be filtered depending on it's type, either if its for rent or buying. Products can also be filtered by "earn" in case the user want's to check if someone needs a product he has. 
+
 # Eventual Connectivity Strategy Design
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
