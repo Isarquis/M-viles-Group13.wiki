@@ -29,7 +29,7 @@ Pablo Peñaranda - Features
 
 * Authetication: email/password based login and register. Registration creates the profile of the user. There is validation, pesistance of the session and logout.
 
-Profile View: Access the profile screen to review the details of the currently logged-in user.
+* Profile View: Access the profile screen to review the details of the currently logged-in user.
 
 Pablo Méndez - Features
 
