@@ -477,7 +477,7 @@ In the search functionality of the application, in addition to using a local rel
 * Storage type: Plain text file, each search term is appended line-by-line.
 * Saving moment: Every time the user performs a search, the term is appended to the file.
 
-* ## Kotlin - Android
+## Kotlin - Android
 
 # Multi-threading strategies
 
