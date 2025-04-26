@@ -273,20 +273,7 @@ This asynchronous block ensures that product data is loaded right after the widg
 
 This logic prevents the app from attempting to fetch and render seller details when there is no internet connection. It replaces the overlay with a simple message, which avoids potential exceptions and ensures the user understands the limitation caused by offline mode.
 
-AAAAAAAAA
-![image](https://github.com/user-attachments/assets/da769c62-f847-457a-b8b6-1af4c0a7348c)
-![image](https://github.com/user-attachments/assets/41814d3a-f34b-4f4c-9437-28c6dda918c6)
 
-
-This improved implementation checks for internet connectivity before attempting to load the map or products.
-It preserves already loaded data across page transitions using AutomaticKeepAliveClientMixin, and shows a friendly offline message when necessary.
-The state is only updated if the widget is still mounted, preventing errors during asynchronous operations.
-
-
-
-![image](https://github.com/user-attachments/assets/5c099183-0d32-4eb2-822e-931803a623b0)
-
-AAAAAAAA
 **Screenshots**
 
 <img src="https://github.com/user-attachments/assets/55de8e04-24ef-4e03-ad40-98c83e02f176" width="200"/>
