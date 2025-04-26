@@ -422,6 +422,22 @@ So like this users can browse products even without internet access.Reduces netw
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
+### Concurrency Strategy – compute() Function – Feature: Product Filtering Optimization
+
+**Functionalities**
+
+The app must optimize the filtering of products in the product list screen by offloading the filtering process to a background isolate. This ensures that even as the number of available products grows significantly, the UI remains responsive when users apply filters or search criteria.
+
+**Implementation**
+
+* **Concurrency method used:** `compute()` (Flutter's built-in helper for running functions in a background isolate).
+* **Task type:** Filtering the full list of products based on selected category and type criteria.
+* **Data flow:**  
+  - Load the complete product list asynchronously from Firestore.
+  - When the user applies a filter, pass the full list and the selected criteria to a background isolate using compute().
+  - The isolate processes the filtering logic and returns the filtered list.
+  - The main isolate then updates the product list UI without blocking or freezing during heavy data operations.
+
 ### Concurrency Strategy – compute() Function – Feature: Nearby Products Loading Optimization David Zamora
 
 **Functionalities**
