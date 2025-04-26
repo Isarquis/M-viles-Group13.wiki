@@ -129,6 +129,7 @@ Is an empty space in silent with our messages
 
 <img src="https://github.com/user-attachments/assets/7c2dfc49-abd8-400d-9cc5-77dee2c851a9" width="200"/>
 
+![image](https://github.com/user-attachments/assets/24fde524-0112-4fa9-a89d-24b1d51e9894)
 
 **Improved System Behavior Strategy**
 
