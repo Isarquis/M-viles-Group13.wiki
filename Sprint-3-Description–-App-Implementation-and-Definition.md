@@ -395,9 +395,12 @@ The app must persist the logged-in user's profile along with their posted, sold,
 
 ### Key/Value Database - Hive - Feature HomePage
 
-1. In the Functionalities unctionalities include consulting and displaying products on the Homepage. To guarantee data availability without relying on constant network access, Hive was integrated to locally persist products retrieved from Firestore.
+**Functionalities **
 
-Implementation
+Functionalities include consulting and displaying products on the Homepage. To guarantee data availability without relying on constant network access, Hive was integrated to locally persist products retrieved from Firestore.
+
+**Implementation**
+
 * Database used: Hive (Key/Value NoSQL database for Flutter)
 * Box created: offline_products
 * Saving moment: Every time the application detects an active internet connection, products fetched from Firestore are saved locally.
@@ -413,10 +416,28 @@ And here is the result of the strategy where the image that are shown are save i
 
 <img src="https://github.com/user-attachments/assets/bf45367f-f543-4ff4-84e9-a597901bb604" width="200"/>
 
-
 So like this users can browse products even without internet access.Reduces network requests to Firestore, saving data usage and speeding up the UI. Displays an explicit message like "You are offline. Showing store data" to inform users.
 
-## Kotlin - Android
+### LoginPage (Remember Email) - Preferences - Feature: LoginPage
+
+**Functionalities**
+
+In the LoginPage functionality, a "Remember Email" option was implemented. This feature ensures that the user's last entered email address is stored locally and can be pre-filled automatically the next time they open the login screen.
+This enhances user experience by reducing the need to manually retype credentials, especially in recurrent logins.
+
+**Implementation**
+
+* Database used: SharedPreferences (Key/Value storage for Flutter backed by native mechanisms).
+* Storage type: Key/Value storage (String-based values).
+* Data format: Simple String (saved_email: "user@example.com").
+* Saving moment: After a successful login, if the "Remember Me" option is enabled, the email is saved locally using SharedPreferences.
+
+In the code, the strategy can be easily seen, calling SharedPreferences.getInstance() and accessing .setString(), .getString(), or .remove() to handle the email persistence.
+
+<img width="398" alt="Captura de pantalla 2025-04-26 a la(s) 12 29 42 a m" src="https://github.com/user-attachments/assets/b4a573aa-c11b-4e33-a0db-60dbe1a959f0" />
+
+
+* ## Kotlin - Android
 
 # Multi-threading strategies
 
