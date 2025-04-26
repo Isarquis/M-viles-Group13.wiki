@@ -113,13 +113,7 @@ System Response (Before Improvements)
 * Non-Informative Message (NIM): There is no banner, or alert showing the user that the app is working offline.
 * Stuck Progress Notification (SPN) (mild):The loading spinner stays longer when offline because Firestore loading is attempted first.
 
-
-
-
-
-
-
-
+![image](https://github.com/user-attachments/assets/8e8190e1-2396-4756-8eaf-b52763c4bb0e)
 
 **APP**
 
