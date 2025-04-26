@@ -37,7 +37,7 @@ Pablo Méndez - Features
 
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
-### **POOF:** Login/Auth
+### **POOF:** Login/Auth - Natalia Ricaurte
 
 **SCENARIO BEFORE IMPROVEMENTS**
 
@@ -92,7 +92,7 @@ The previous implementation violated good UX practices by exposing raw exception
 <img src="https://github.com/user-attachments/assets/3151b3ce-02fd-4628-a0ef-d07e7c30bf0a" width="200"/>
 
 
-### **POOF:** Product List, No Offline Fallback When Fetching Products
+### **POOF:** Product List, No Offline Fallback When Fetching Products -Natalia Ricaurte
 
 When the user navigates to the Product List page (ProductList widget), the app fetches all products from Firestore using the _loadProducts() method. If the device is offline, the app shows a loading animation briefly (loading.gif) and after a short delay, it correctly displays all the previously loaded products, including titles, prices, and images. This correct loading is mainly thanks to the cached_network_image package, which keeps the images cached locally after being loaded once online. However, no explicit user feedback is given to indicate that the app is working offline.
 
@@ -144,7 +144,7 @@ Here we can see the check connectivity and the cached network  image.
 <img src="https://github.com/user-attachments/assets/5f4adb74-02bf-4b2f-8a78-6dd401949d02" width="200"/>
 <img src="https://github.com/user-attachments/assets/7f33c129-4e11-44d3-92a4-a8c9bafe80fe" width="200"/>
 
-### **POOF:** Homepage - Recently Added Products on Home
+### **POOF:** Homepage - Recently Added Products on Home - Natalia Ricaurte
 
 **SCENARIO BEFORE IMPROVEMENTS**
 
@@ -666,7 +666,7 @@ The app must reduce redundant Firestore reads when users interact with nearby pr
 This implementation improves efficiency during repeated map interactions.
 
 
-### Image Caching with cached_network_image - Feature ProductList
+### Image Caching with cached_network_image - Feature ProductList - Natalia Ricaurte
 
 To improve the user experience and app resilience in offline scenarios, the app implements image caching using the cached_network_image Flutter package. This strategy ensures that product images are loaded quickly and persistently, even when the user is offline. This library automatically downloads images from the network and stores them in a local disk cache and memory cache.
 
@@ -688,7 +688,7 @@ This is implemented for the offline readiness once an image has been downloaded 
 
 <img width="456" alt="Captura de pantalla 2025-04-25 a la(s) 9 26 48 p m" src="https://github.com/user-attachments/assets/71d9e3f9-82a3-4ce4-aaad-6407430c39bf" />
 
-### Data Caching with Hive and LRU Eviction Strategy - Feature: HomePage
+### Data Caching with Hive and LRU Eviction Strategy - Feature: HomePage - Natalia Ricaurte
 
 To enhance performance and relevance in delivering personalized recommendations, the app uses a custom in-memory LRU (Least Recently Used) cache to store a limited number of recently matched recommended products based on user searches. This avoids redundant filtering operations and ensures relevant data is quickly accessible.
 
