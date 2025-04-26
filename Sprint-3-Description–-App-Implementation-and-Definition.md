@@ -127,7 +127,6 @@ Here we can see the check connectivity and the cached network  image.
 <img width="446" alt="Captura de pantalla 2025-04-25 a la(s) 8 45 09 p m" src="https://github.com/user-attachments/assets/fbe525a6-3ea3-421f-9988-68f30f87b3f5" />
 <img width="473" alt="Captura de pantalla 2025-04-25 a la(s) 8 45 56 p m" src="https://github.com/user-attachments/assets/532611a6-7eb9-4509-bb8f-1b33eecce38d" />
 
-
 **APP RESULTS - OFFLINE**
 
 <img src="https://github.com/user-attachments/assets/5f4adb74-02bf-4b2f-8a78-6dd401949d02" width="200"/>
@@ -149,7 +148,6 @@ The homepage displays a list of “Recently Added” products. These are calcula
 
 <img width="370" alt="image" src="https://github.com/user-attachments/assets/02a9d0c4-eabb-4f53-85a5-8dee28b1e1a1" />
 
-
 **Data Involved**
 
 * Stored Data Type: List of Product objects with fields like title, price, image, category, createdAt.
@@ -165,13 +163,13 @@ Nonexistent notification of a problem when performing an action. This antipatter
 
 This antipattern occurs when an app fails to perform a connectivity-dependent operation and does not notify the user of the problem, offering no context, retry suggestion, or visual feedback. In this case, the app silently fails to retrieve data from Firestore. The "Recently Added" and "Recommended" section appears empty. The user is not informed that the issue stems from lack of connectivity.
 
+![image](https://github.com/user-attachments/assets/24fde524-0112-4fa9-a89d-24b1d51e9894)
+
 **APP**
 
 Is an empty space in silent with our messages 
 
 <img src="https://github.com/user-attachments/assets/7c2dfc49-abd8-400d-9cc5-77dee2c851a9" width="200"/>
-
-![image](https://github.com/user-attachments/assets/24fde524-0112-4fa9-a89d-24b1d51e9894)
 
 **Improved System Behavior Strategy**
 
