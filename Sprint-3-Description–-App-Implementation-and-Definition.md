@@ -19,6 +19,9 @@ David Zamora - Features
 
 Nicolas Riveros - Features
 
+* Earn: Displays product details for selling, including image, name, price, description, and owner info (name, email, phone), with a placeholder "Sell" button for future functionality.
+
+* Product Posting: Form for users to post products with name, description, price, category, transaction types (Rent, Buy, Bidding), image upload (gallery or camera), and geolocation integration.
 
 ## Kotlin - Android
 
