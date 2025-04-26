@@ -130,9 +130,8 @@ Here we can see the check connectivity and the cached network  image.
 
 **APP RESULTS - OFFLINE**
 
-![IMG_5484](https://github.com/user-attachments/assets/5f4adb74-02bf-4b2f-8a78-6dd401949d02)
-![IMG_5485](https://github.com/user-attachments/assets/7f33c129-4e11-44d3-92a4-a8c9bafe80fe)
-
+<img src="https://github.com/user-attachments/assets/5f4adb74-02bf-4b2f-8a78-6dd401949d02" width="200"/>
+<img src="https://github.com/user-attachments/assets/7f33c129-4e11-44d3-92a4-a8c9bafe80fe" width="200"/>
 
 ### **POOF:** Homepage - Recently Added Products on Home
 
@@ -239,6 +238,7 @@ The app now gracefully handles connectivity changes:
 **Code Changes**  
 
 **Before**  
+
 ![image](https://github.com/user-attachments/assets/9ac285be-53f5-4e62-9ce6-da992f8b6e80)
 
 This implementation did not validate internet connection before loading the map.
@@ -262,23 +262,24 @@ The state is only updated if the widget is still mounted, preventing errors duri
 
 **Screenshots**
 
-![image](https://github.com/user-attachments/assets/55de8e04-24ef-4e03-ad40-98c83e02f176)
-
+<img src="https://github.com/user-attachments/assets/55de8e04-24ef-4e03-ad40-98c83e02f176" width="200"/>
 
 The map kept loading forever.
 
 **Now**
 A message is shown
 
-![image](https://github.com/user-attachments/assets/e5683de4-973c-4612-bf13-e66056dc1b19)
+<img src="https://github.com/user-attachments/assets/e5683de4-973c-4612-bf13-e66056dc1b19" width="200"/>
 
 if the map was loaded, we use wantKeepAlive true to persist the information, and when a marker is clicked on, the overlays lets the user know that there is no connection. 
 
-![image](https://github.com/user-attachments/assets/1e24bf79-d8df-4b03-9ee2-01fc9bda3845)
+<img src="https://github.com/user-attachments/assets/1e24bf79-d8df-4b03-9ee2-01fc9bda3845" width="200"/>
+
 
  The map is loaded but there is no connection, and a marker is clicked, the overlay displays a message.
 
 ## Kotlin - Android
+
 ### **POOF:** No internet access for map feature
 
 **SCENARIO BEFORE IMPROVEMENTS**
@@ -349,7 +350,9 @@ The app shows a whole world map with no specific focus. The centering button doe
 2. Lost content (Lost functionality): The user can press the center map button, but the functionality will not work.
 
 **Improved System Behavior Strategy**
+
 ![image](https://github.com/user-attachments/assets/ecaa539e-ef5f-47ba-b9ea-23b0120c2270)
+
 * The location is saved in the caché. In case the app needs the user location and the location is not enabled, the app will use the cached one in the last connection. If the user has never allowed the location access, the app will show a default map and will notify the user that there is not a known location. 
 
 **Eventual connectivity diagram**
