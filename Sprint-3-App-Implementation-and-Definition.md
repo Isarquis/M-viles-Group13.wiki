@@ -832,7 +832,7 @@ Expiration policy: Products not synced within 7 days are automatically deleted f
 
 ---
 
-###SearchBar (Search History) - Relational Local Database - Feature: Earn
+###SearchBar (Search History) - Relational Local Database - Feature: Earn - Nicolas Riveros
 
 **Functionalities**
 In the Earn feature, a Search History mechanism is implemented using SQLite. Each time a user types and submits a search term, that term is saved locally in an SQLite database. This allows the app to persist search queries and offer recent search suggestions or analyze search trends, even without internet connection.
@@ -845,6 +845,21 @@ In the Earn feature, a Search History mechanism is implemented using SQLite. Eac
 	•	Retrieving recent search terms: Use getRecentSearchTerms(limit: 10) to retrieve the last 10 searches made by the user.
 
 This solution ensures that the user’s search history is available even when there is no connectivity, providing a smooth user experience and easy access to recent search terms.
+
+---
+
+### Hive Local Storage Strategy for Earn Screen - Feature: Product History & Categories
+**Functionalities**
+In the Earn screen, in addition to the search history mechanism, a Hive-based local storage strategy is implemented to store the user’s recent product history and selected categories. This allows the app to persist this data and provide faster access to previously viewed products or last selected categories, even without an internet connection.
+
+**Implementation**
+	•	Database used: Hive (Lightweight NoSQL database for local storage).
+	•	Storage type: Key-value pairs for storing small, structured data.
+	•	Data format:
+	•	Products viewed will be stored in a box with the product’s id and timestamp.
+	•	Categories selected will be stored in a separate box, holding the category names.
+
+The strategy ensures quick access to product history and selected categories on app launch, improving the user experience by providing continuity across sessions. The data will be persisted across app restarts, even when offline, and can be cleared when needed (such as for expired categories or stale product history).
 
 ---
 
