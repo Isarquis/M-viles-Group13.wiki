@@ -819,7 +819,16 @@ This local file storage strategy offers a lightweight and resilient backup for u
 
 ### Local Data - Hive - Feature: postProduct - Nicolas Riveros
 
-The Uni Marketplace app will adopt Hive, a lightweight NoSQL database, to enhance local storage for the productPost and earn features. For productPost, Hive will store pending product submissions in a dedicated box, including metadata like title, price, and images, enabling users to review and edit them offline before syncing, with an expiration policy to clear outdated entries. For the earn feature, Hive will save user activity data, such as points earned or rewards history, ensuring fast access and persistence even without connectivity, improving reliability and user engagement.
+**Functionalities**
+Functionalities include creating and managing product posts locally for the postProduct feature. To ensure offline functionality, Hive was integrated to persist pending products locally, allowing users to review and edit them before syncing with the server.
+
+**Implementation**
+Database used: Hive (Key/Value NoSQL database for Flutter)
+Box created: pending_products
+Saving moment: When the user attempts to post a product while offline.
+Reading moment: When offline, the app loads pending products from the local Hive storage for review or editing.
+Data stored: Each product is stored as a map (Map<String, dynamic>) format, including key fields such as title, description, price, baseBid, transaction types, email, images, and latitude/longitude coordinates.
+Expiration policy: Products not synced within 7 days are automatically deleted from the box.
 
 ---
 
