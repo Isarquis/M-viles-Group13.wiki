@@ -848,18 +848,21 @@ This solution ensures that the user’s search history is available even when th
 
 ---
 
-### Hive Local Storage Strategy for Earn Screen - Feature: Product History & Categories
+### Feature: Category Filter - Local Storage with Hive
+
 **Functionalities**
-In the Earn screen, in addition to the search history mechanism, a Hive-based local storage strategy is implemented to store the user’s recent product history and selected categories. This allows the app to persist this data and provide faster access to previously viewed products or last selected categories, even without an internet connection.
+
+In the EarnScreen functionality, the user is able to filter products by categories. To optimize user experience and enhance performance, a local storage mechanism has been implemented using Hive. This allows the app to persist the user’s last selected category for faster access, even in the case of low connectivity or app restart. By saving the selected category locally, the user’s preference is maintained between app sessions, which improves usability and responsiveness.
 
 **Implementation**
-	•	Database used: Hive (Lightweight NoSQL database for local storage).
-	•	Storage type: Key-value pairs for storing small, structured data.
-	•	Data format:
-	•	Products viewed will be stored in a box with the product’s id and timestamp.
-	•	Categories selected will be stored in a separate box, holding the category names.
 
-The strategy ensures quick access to product history and selected categories on app launch, improving the user experience by providing continuity across sessions. The data will be persisted across app restarts, even when offline, and can be cleared when needed (such as for expired categories or stale product history).
+	•	Database used: Hive (NoSQL lightweight database for local storage)
+	•	Storage type: Key-Value pairs
+	•	Data format:
+	•	Key: selectedCategory
+	•	Value: A string representing the category selected by the user (e.g., “All”, “Math”, “Science”, etc.)
+
+Every time the user selects a category, this value is saved locally. Upon app restart or screen refresh, the selected category is retrieved from Hive and set as the default filter for the products. This reduces the need for fetching the category preference from remote servers, enhancing offline support and improving the responsiveness of the category filter.
 
 ---
 
