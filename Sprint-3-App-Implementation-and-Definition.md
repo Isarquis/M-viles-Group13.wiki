@@ -832,6 +832,22 @@ Expiration policy: Products not synced within 7 days are automatically deleted f
 
 ---
 
+###SearchBar (Search History) - Relational Local Database - Feature: Earn
+
+**Functionalities**
+In the Earn feature, a Search History mechanism is implemented using SQLite. Each time a user types and submits a search term, that term is saved locally in an SQLite database. This allows the app to persist search queries and offer recent search suggestions or analyze search trends, even without internet connection.
+
+**Implementation**
+	•	Database used: SQLite (Relational database managed locally on the device).
+	•	Storage type: Structured relational tables.
+	•	Data format:SQL table
+	•	Saving moment: Every time the user performs a search, the term is inserted into the SQLite database.
+	•	Retrieving recent search terms: Use getRecentSearchTerms(limit: 10) to retrieve the last 10 searches made by the user.
+
+This solution ensures that the user’s search history is available even when there is no connectivity, providing a smooth user experience and easy access to recent search terms.
+
+---
+
 ## Kotlin - Android
 
 ### Local Storage Strategy - Pablo R Santiago Peñaranda Urbina
