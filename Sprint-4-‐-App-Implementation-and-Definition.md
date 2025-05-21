@@ -72,7 +72,7 @@ Image Loading | Product images are cached automatically by cached_network_image
 ### Local Storage Strategy
 
 Feature/View | Strategy | Technologies | Stored Data
--- | -- | -- | --
+-- | -- | -- | ---|
 LoginPage – Remember Me | Stores the last email entered using SharedPreferences when the "Remember Me" checkbox is selected. Prefills email field on next login. | SharedPreferences(Key/Value store) | Email string (saved_email)
 Homepage – Product Caching | On successful Firestore fetch, product objects are stored in the Hivebox offline_products. On offline access, _loadCachedProducts()reads this local data. | Hive (NoSQL local DB) | Product list (as JSON maps)
 SearchBar – Search History | Saves each search term with a timestamp in a local SQLite database, enabling search suggestions and trend analysis. | SQLite via sqflite | Search terms with timestamps
@@ -83,7 +83,7 @@ SearchBar – Backup File | As a backup, each search term is also appended to a 
 ### Caching Strategy
 
 Feature | Strategy | Technologies | Policy
--- | -- | -- | --
+-- | -- | -- | ------|
 Product Images | Images loaded via network are automatically stored in memory and on disk for future reuse. Memory cache is faster but volatile; disk cache persists between sessions. | cached_network_image | Memory + disk cache with LRU eviction
 Homepage – Product List | Products are cached in Hive after successful Firestore fetch. These are retrieved during offline access, enabling full app navigation without internet. | Hive | Manual overwrite per fetch
 Homepage – Recommended Products | Uses a custom LRUCache implementation (via LinkedHashMap) to store up to 5 most relevant products based on search history. | In-memory LRUCache | Auto-evicts oldest item (LRU) when full
