@@ -87,7 +87,7 @@ Feature | Strategy | Technologies | Policy
 Product Images | Images loaded via network are automatically stored in memory and on disk for future reuse. Memory cache is faster but volatile; disk cache persists between sessions. | cached_network_image | Memory + disk cache with LRU eviction
 Homepage – Product List | Products are cached in Hive after successful Firestore fetch. These are retrieved during offline access, enabling full app navigation without internet. | Hive | Manual overwrite per fetch
 Homepage – Recommended Products | Uses a custom LRUCache implementation (via LinkedHashMap) to store up to 5 most relevant products based on search history. | In-memory LRUCache | Auto-evicts oldest item (LRU) when full
-
+</details>
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
 </details>
