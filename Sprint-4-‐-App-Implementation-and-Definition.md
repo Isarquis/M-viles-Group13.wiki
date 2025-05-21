@@ -57,7 +57,50 @@ Business questions to implement
 
 #  Strategies
 
-## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
+## Natalia Ricaurte
+
+### Eventual Connectivity Strategy (ECn)
+
+Feature/View | Strategy | Technologies | Antipattern Fixed
+-- | -- | -- | --
+Login| Before attempting login, the app checks for internet using connectivity_plus. If offline, it blocks the request, shows a CircularProgressIndicator during processing, and then presents a clean AlertDialog explaining the issue. Technical exception traces are caught and hidden from the user. | connectivity_plus, try-catch, AlertDialog, CircularProgressIndicator | MET (Message with Exception Trace)
+ProductList | The app checks connectivity before querying Firestore. If offline, it skips the network call and loads product data from local Hive storage (offline_products). A red banner ("You are offline. Showing stored products.") is displayed. | connectivity_plus, Hive, offline banner UI | NIM (Non-Informative Message), SPN (Stuck Progress Notification)
+Homepage (Recently Added) | The _loadProducts() method now stores Firestore data in Hive. On launch, the app checks for connectivity: if offline, it loads from cache using _loadCachedProducts() and sets _isOffline = true, triggering a user-visible warning. | Hive, connectivity_plus, conditional UI rendering | NNPPA (No Notification for Failed Action)
+Image Loading | Product images are cached automatically by cached_network_image, allowing them to be shown offline if previously viewed. This improves visual continuity even with limited connectivity. | cached_network_image | NIM (Visual delay due to uncached image)
+
+
+### Local Storage Strategy
+
+Feature/View | Strategy | Technologies | Stored Data
+-- | -- | -- | --
+LoginPage – Remember Me | Stores the last email entered using SharedPreferences when the "Remember Me" checkbox is selected. Prefills email field on next login. | SharedPreferences(Key/Value store) | Email string (saved_email)
+Homepage – Product Caching | On successful Firestore fetch, product objects are stored in the Hivebox offline_products. On offline access, _loadCachedProducts()reads this local data. | Hive (NoSQL local DB) | Product list (as JSON maps)
+SearchBar – Search History | Saves each search term with a timestamp in a local SQLite database, enabling search suggestions and trend analysis. | SQLite via sqflite | Search terms with timestamps
+SearchBar – Backup File | As a backup, each search term is also appended to a local .txt file using Dart's FileSystem API, ensuring redundancy. | dart:io (plain text file) | List of search terms (one per line)
+
+
+
+### Caching Strategy
+
+Feature | Strategy | Technologies | Policy
+-- | -- | -- | --
+Product Images | Images loaded via network are automatically stored in memory and on disk for future reuse. Memory cache is faster but volatile; disk cache persists between sessions. | cached_network_image | Memory + disk cache with LRU eviction
+Homepage – Product List | Products are cached in Hive after successful Firestore fetch. These are retrieved during offline access, enabling full app navigation without internet. | Hive | Manual overwrite per fetch
+Homepage – Recommended Products | Uses a custom LRUCache implementation (via LinkedHashMap) to store up to 5 most relevant products based on search history. | In-memory LRUCache | Auto-evicts oldest item (LRU) when full
+
+
+### Multithreading / Concurrency Strategy
+
+## David Zamora
+### Eventual Connectivity Strategy (ECn)
+
+### Local Storage Strategy
+
+### Caching Strategy
+
+### Multithreading / Concurrency Strategy
+
+## Nicolas Riveros
 
 ### Eventual Connectivity Strategy (ECn)
 
@@ -67,7 +110,7 @@ Business questions to implement
 
 ### Multithreading / Concurrency Strategy
 
-## Kotlin - Android
+## Isabella Sarquis 
 
 ### Eventual Connectivity Strategy (ECn)
 
@@ -76,6 +119,29 @@ Business questions to implement
 ### Caching Strategy
 
 ### Multithreading / Concurrency Strategy
+
+## Pablo R Santiago Peñaranda
+
+### Eventual Connectivity Strategy (ECn)
+
+### Local Storage Strategy
+
+### Caching Strategy
+
+### Multithreading / Concurrency Strategy
+
+
+## Pablo Méndez 
+
+### Eventual Connectivity Strategy (ECn)
+
+### Local Storage Strategy
+
+### Caching Strategy
+
+### Multithreading / Concurrency Strategy
+
+
 
 # Kotlin APK
 
