@@ -13,7 +13,6 @@
 
 # Business Questions by Sprint
 
-# Business questions (BQ)
 ### Product detail, transactions - David Zamora
 
 | Business Question | Type | Rationale | Sprint |
