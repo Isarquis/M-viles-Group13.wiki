@@ -21,4 +21,4 @@ Welcome to the Group13 wiki!
 * [Sprint 1 - Solution Context and Design](https://github.com/Isarquis/M-viles-Group13/wiki/Sprint-1-%E2%80%90-Solution-Context-and-design)
 * [Sprint 2–App Implementation](https://github.com/Isarquis/M-viles-Group13/wiki/Sprint-2%E2%80%93App-Implementation)
 * [Sprint 3 Description– App Implementation and Definition](https://github.com/Isarquis/M-viles-Group13/wiki/Sprint-3-App-Implementation-and-Definition)
-* [Sprint 4 –App Implementation & Definition] https://github.com/Isarquis/M-viles-Group13/wiki/Sprint-4-%E2%80%90-App-Implementation-and-Definition
+* [Sprint 4 –App Implementation & Definition](https://github.com/Isarquis/M-viles-Group13/wiki/Sprint-4-%E2%80%90-App-Implementation-and-Definition)
