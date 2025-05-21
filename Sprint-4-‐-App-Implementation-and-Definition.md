@@ -99,7 +99,7 @@ LoginPage | Future with .then()/ .catchError() | Loads and stores user email 
 HomePage | StreamSubscriptionfor connectivity | Monitors network status and triggers product refresh or cache fallback. | Enables real-time reaction to connectivity changes.
 HomePage (LRU) | Async recommendation filtering | Filters products using top search terms and stores results in memory. | Provides quick access to relevant items; avoids recomputation.
 _loadCachedProducts() | Async local data loading | Loads product data from Hive cache when offline. | Enables offline navigation and improves startup performance.
-
+</details>
 
 ## David Zamora
 
