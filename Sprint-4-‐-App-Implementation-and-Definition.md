@@ -59,7 +59,7 @@ Business questions to implement
 
 ## Natalia Ricaurte
 
-### Eventual Connectivity Strategy (ECn)
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
 
 Feature/View | Strategy | Technologies | Antipattern Fixed
 -- | -- | -- | --
@@ -67,9 +67,9 @@ Login| Before attempting login, the app checks for internet using connectivity_
 ProductList | The app checks connectivity before querying Firestore. If offline, it skips the network call and loads product data from local Hive storage (offline_products). A red banner ("You are offline. Showing stored products.") is displayed. | connectivity_plus, Hive, offline banner UI | NIM (Non-Informative Message), SPN (Stuck Progress Notification)
 Homepage (Recently Added) | The _loadProducts() method now stores Firestore data in Hive. On launch, the app checks for connectivity: if offline, it loads from cache using _loadCachedProducts() and sets _isOffline = true, triggering a user-visible warning. | Hive, connectivity_plus, conditional UI rendering | NNPPA (No Notification for Failed Action)
 Image Loading | Product images are cached automatically by cached_network_image, allowing them to be shown offline if previously viewed. This improves visual continuity even with limited connectivity. | cached_network_image | NIM (Visual delay due to uncached image)
+</details>
 
-
-### Local Storage Strategy
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
 
 Feature/View | Strategy | Technologies | Stored Data
 -- | -- | -- | ---|
@@ -77,10 +77,10 @@ LoginPage – Remember Me | Stores the last email entered using SharedPreferenc
 Homepage – Product Caching | On successful Firestore fetch, product objects are stored in the Hivebox offline_products. On offline access, _loadCachedProducts()reads this local data. | Hive (NoSQL local DB) | Product list (as JSON maps)
 SearchBar – Search History | Saves each search term with a timestamp in a local SQLite database, enabling search suggestions and trend analysis. | SQLite via sqflite | Search terms with timestamps
 SearchBar – Backup File | As a backup, each search term is also appended to a local .txt file using Dart's FileSystem API, ensuring redundancy. | dart:io (plain text file) | List of search terms (one per line)
+</details>
 
 
-
-### Caching Strategy
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
 
 Feature | Strategy | Technologies | Policy
 -- | -- | -- | ------|
@@ -89,58 +89,99 @@ Homepage – Product List | Products are cached in Hive after successful Firesto
 Homepage – Recommended Products | Uses a custom LRUCache implementation (via LinkedHashMap) to store up to 5 most relevant products based on search history. | In-memory LRUCache | Auto-evicts oldest item (LRU) when full
 
 
-### Multithreading / Concurrency Strategy
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+</details>
 
 ## David Zamora
-### Eventual Connectivity Strategy (ECn)
 
-### Local Storage Strategy
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
 
-### Caching Strategy
+</details>
 
-### Multithreading / Concurrency Strategy
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+
+</details>
+
 
 ## Nicolas Riveros
 
-### Eventual Connectivity Strategy (ECn)
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
+</details>
 
-### Local Storage Strategy
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
+</details>
 
-### Caching Strategy
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+</details>
 
-### Multithreading / Concurrency Strategy
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+</details>
+
 
 ## Isabella Sarquis 
 
-### Eventual Connectivity Strategy (ECn)
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
 
-### Local Storage Strategy
+</details>
 
-### Caching Strategy
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
 
-### Multithreading / Concurrency Strategy
+</details>
+
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+
+</details>
+
 
 ## Pablo R Santiago Peñaranda
 
-### Eventual Connectivity Strategy (ECn)
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
 
-### Local Storage Strategy
+</details>
 
-### Caching Strategy
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
 
-### Multithreading / Concurrency Strategy
+</details>
+
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+
+</details>
+
 
 
 ## Pablo Méndez 
 
-### Eventual Connectivity Strategy (ECn)
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
 
-### Local Storage Strategy
+</details>
 
-### Caching Strategy
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
 
-### Multithreading / Concurrency Strategy
+</details>
 
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+
+</details>
 
 
 # Kotlin APK
