@@ -90,7 +90,7 @@ Homepage – Recommended Products | Uses a custom LRUCache implementation (via
 </details>
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
-<head></head>
+
 Feature / View | Strategy Type | Description | Technology Used | Benefit
 -- | -- | -- | -- | --
 SearchBar | Future + async/await | Handles I/O-bound operations (fetching products, saving search terms, writing backups). | FirestoreService, SQLite, File, Future | Keeps UI responsive during data-heavy tasks.
@@ -98,8 +98,6 @@ LoginPage | Future with Handler (.then()/ .catchError() )| Loads and stores us
 HomePage | Connectivity Listener with StreamSubscription | Monitors online/offline state and triggers fallback data loading or Firestore fetch. | connectivity_plus, StreamSubscription | Enables real-time response to network changes.
 HomePage (LRU) | Async Recommendation Filtering | Filters _allProducts using top search terms and updates LRU in memory cache. | Future, custom LRUCache | Speeds up access to relevant items; avoids recomputation.
 _loadCachedProducts() | Async Hive Read | Reads cached product list from Hive when offline. | Hive, Future | Enables full offline product navigation without blocking UI.
-
-
 </details>
 
 ## David Zamora
