@@ -61,7 +61,7 @@ Business questions to implement
 
 <details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
 
-Feature/View | Strategy | Technologies | Antipattern Fixed
+Feature/View | Strategy | Technologies | Antipattern Fixed | Sprint |
 -- | -- | -- | --
 Login| Before attempting login, the app checks for internet using connectivity_plus. If offline, it blocks the request, shows a CircularProgressIndicator during processing, and then presents a clean AlertDialog explaining the issue. Technical exception traces are caught and hidden from the user. | connectivity_plus, try-catch, AlertDialog,<br>CircularProgressIndicator | MET (Message with Exception Trace)
 ProductList | The app checks connectivity before querying Firestore. If offline, it skips the network call and loads product data from local Hive storage (offline_products). A red banner ("You are offline. Showing stored products.") is displayed. | connectivity_plus, Hive, offline banner UI | NIM (Non-Informative Message), SPN (Stuck Progress Notification)
@@ -71,7 +71,7 @@ Image Loading | Product images are cached automatically by cached_network_image
 
 <details> <summary><strong>Local Storage Strategy</strong></summary> <br>
 
-Feature/View | Strategy | Technologies | Stored Data
+Feature/View | Strategy | Technologies | Stored Data| Sprint |
 -- | -- | -- | ---|
 LoginPage – Remember Me | Stores the last email entered using SharedPreferences when the "Remember Me" checkbox is selected. Prefills email field on next login. | SharedPreferences(Key/Value store) | Email string (saved_email)
 Homepage – Product Caching | On successful Firestore fetch, product objects are stored in the Hivebox offline_products. On offline access, _loadCachedProducts()reads this local data. | Hive (NoSQL local DB) | Product list (as JSON maps)
@@ -82,7 +82,7 @@ SearchBar – Backup File | As a backup, each search term is also appended to a 
 
 <details> <summary><strong>Caching Strategy</strong></summary> <br>
 
-Feature | Strategy | Technologies | Policy
+Feature | Strategy | Technologies | Policy| Sprint |
 -- | -- | -- | ------|
 Product Images | Images loaded via network are automatically stored in memory and on disk for future reuse. Memory cache is faster but volatile; disk cache persists between sessions. | cached_network_image | Memory + disk cache with LRU eviction
 Homepage – Product List | Products are cached in Hive after successful Firestore fetch. These are retrieved during offline access, enabling full app navigation without internet. | Hive | Manual overwrite per fetch
@@ -91,7 +91,7 @@ Homepage – Recommended Products | Uses a custom LRUCache implementation (via
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
 
-Feature / View | Strategy Type | Description | Benefit
+Feature / View | Strategy Type | Description | Benefit| Sprint |
 -- | -- | -- | --
 SearchBar | Future + async/await | Handles I/O-bound operations like fetching products, saving search terms, and backups. | Keeps UI responsive during data-heavy tasks.
 LoginPage | Future with handler (.then()/ .catchError()) | Loads and stores user email asynchronously for the "Remember Me" feature. | Separates success/error handling; smooth login experience.
