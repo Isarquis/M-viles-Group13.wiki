@@ -91,14 +91,15 @@ Homepage – Recommended Products | Uses a custom LRUCache implementation (via
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
 
-Feature / View | Strategy Type | Description | Technology Used | Benefit
--- | -- | -- | -- | --
-SearchBar | Future + async/await | Handles I/O-bound operations (fetching products, saving search terms, writing backups). | FirestoreService, SQLite, File, Future | Keeps UI responsive during data-heavy tasks.
-LoginPage | Future with Handler (.then()/ .catchError() )| Loads and stores user email using SharedPreferences with success/error flow control. | SharedPreferences, Future | Handles async logic cleanly for small, quick tasks.
-HomePage | Connectivity Listener with StreamSubscription | Monitors online/offline state and triggers fallback data loading or Firestore fetch. | connectivity_plus, StreamSubscription | Enables real-time response to network changes.
-HomePage (LRU) | Async Recommendation Filtering | Filters _allProducts using top search terms and updates LRU in memory cache. | Future, custom LRUCache | Speeds up access to relevant items; avoids recomputation.
-_loadCachedProducts() | Async Hive Read | Reads cached product list from Hive when offline. | Hive, Future | Enables full offline product navigation without blocking UI.
-</details>
+<head></head>
+Feature / View | Strategy Type | Description | Benefit
+-- | -- | -- | --
+SearchBar | Future + async/await | Handles I/O-bound operations like fetching products, saving search terms, and backups. | Keeps UI responsive during data-heavy tasks.
+LoginPage | Future with .then()/ .catchError() | Loads and stores user email asynchronously for the "Remember Me" feature. | Separates success/error handling; smooth login experience.
+HomePage | StreamSubscriptionfor connectivity | Monitors network status and triggers product refresh or cache fallback. | Enables real-time reaction to connectivity changes.
+HomePage (LRU) | Async recommendation filtering | Filters products using top search terms and stores results in memory. | Provides quick access to relevant items; avoids recomputation.
+_loadCachedProducts() | Async local data loading | Loads product data from Hive cache when offline. | Enables offline navigation and improves startup performance.
+
 
 ## David Zamora
 
