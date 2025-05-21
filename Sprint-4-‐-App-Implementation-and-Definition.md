@@ -94,10 +94,10 @@ Homepage – Recommended Products | Uses a custom LRUCache implementation (via
 Feature / View | Strategy Type | Description | Benefit
 -- | -- | -- | --
 SearchBar | Future + async/await | Handles I/O-bound operations like fetching products, saving search terms, and backups. | Keeps UI responsive during data-heavy tasks.
-LoginPage | Future with .then()/ .catchError() | Loads and stores user email asynchronously for the "Remember Me" feature. | Separates success/error handling; smooth login experience.
-HomePage | StreamSubscriptionfor connectivity | Monitors network status and triggers product refresh or cache fallback. | Enables real-time reaction to connectivity changes.
-HomePage (LRU) | Async recommendation filtering | Filters products using top search terms and stores results in memory. | Provides quick access to relevant items; avoids recomputation.
-_loadCachedProducts() | Async local data loading | Loads product data from Hive cache when offline. | Enables offline navigation and improves startup performance.
+LoginPage | Future with handler (.then()/ .catchError()) | Loads and stores user email asynchronously for the "Remember Me" feature. | Separates success/error handling; smooth login experience.
+HomePage | Stream (StreamSubscriptionfor connectivity)| Monitors network status and triggers product refresh or cache fallback. | Enables real-time reaction to connectivity changes.
+HomePage (LRU) | Future, Async recommendation filtering | Filters products using top search terms and stores results in memory. | Provides quick access to relevant items; avoids recomputation.
+_loadCachedProducts() | Future, Async local data loading | Loads product data from Hive cache when offline. | Enables offline navigation and improves startup performance.
 
 </details>
 
