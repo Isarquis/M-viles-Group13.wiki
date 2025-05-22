@@ -29,7 +29,7 @@ For instance, the main thread and the render thread have most of the request and
 
 ## Natalia Ricaurte
 <details>
-<summary><strong>Features Delivered/strong></summary>
+<summary><strong>Features Delivered</strong></summary>
 
 | Feature | Description | Sprint |
 |--------|-------------|--------|
