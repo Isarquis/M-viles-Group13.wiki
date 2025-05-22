@@ -32,10 +32,11 @@ For instance, the main thread and the render thread have most of the request and
 <summary><strong>Features Delivered</strong></summary>
 
 Views:
-Product list
-Log In 
-Register
-Home page
+
+* Product list
+* Log In 
+* Register
+* Home page
 
 | Feature | Description | Sprint |
 |--------|-------------|--------|
