@@ -18,6 +18,13 @@ However, the selected area is when the map is opened. As it is seen, the native 
 ![image](https://github.com/user-attachments/assets/9c352269-7363-4535-8f32-9f74da58a0f9)
 This could be optimized by avoiding the getAllUsers search and filtering users by distance before bringing them from the database. 
 
+Regarding threads, there are different threads with considerable use time, however there is not a significant stack of calls over the threads. 
+![image](https://github.com/user-attachments/assets/8b53dc05-766d-47e5-be26-33ffa127faa2)
+As the image does not show significant information about the thread flow, it is possible to check more detailed. 
+
+For instance, the main thread and the render thread have most of the request and the apps flow
+![image](https://github.com/user-attachments/assets/6d12d521-a3bd-47ce-97f5-3c89c3b4908c)
+
 # Feature and Design Details Overall by Sprint
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
