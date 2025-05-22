@@ -1,5 +1,13 @@
 # App Value Proposition 
 
+Designed to solve a problem faced by students every semester, UniMarketplace makes buying, selling, renting or bidding on textbooks and academic materials easy. There is no need to rely on scattered social media posts or unreliable word of mouth. Our app brings all these features together in one simple, reliable space where students can earn and save money with their academic materials, while contributing to a more sustainable circular economy by encouraging the reuse of items that would otherwise end up as waste.
+
+To this end, we have developed features that streamline the experience for students, including filtered searches, product categories, geolocation to find nearby items and support for various transaction types, such as buying, renting and bidding. Users can create their own posts, see who posted what, and manage bids directly from their phones to potentially secure the best offer.
+
+We use a freemium model to support the platform. Anyone can post and browse for free, but users can pay to promote their listings to increase their visibility. We also monitor how users interact with the app and use this real-time data to improve the experience continually.
+
+Ultimately, UniMarketplace makes it easier and more efficient for students to exchange materials, save money, and support each other on campus, while reducing unnecessary consumption and waste and promoting a more environmentally conscious culture within the university community.
+
 # Micro-Optimization and Profiling
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
