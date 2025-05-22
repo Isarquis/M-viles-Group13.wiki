@@ -25,23 +25,23 @@
 
 Business questions to implement
 
-| Business Question | Type | Rationale |Sprint |
-|-------------------|------|-----------|-----------|
+| Business Question | Type | Rationale |
+|-------------------|------|-----------|
 | Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? | 3 | Posting a product is one of the core features. Measuring its usage frequency helps determine whether it needs UX improvements or better visibility. |2|
 | Given the data recompiled from the marketplace, which materials/type of materials are being sold the most? | 4 | Posting a product includes selecting a category and type. Analyzing this data reveals trends in what users post, helping inform marketing strategies and partnerships. |3|
 
 ### Homepage / ProductList - Natalia Ricaurte
 
-| Business Question | Type | Rationale |Sprint |
-|-------------------|------|-----------|-----------|
+| Business Question | Type | Rationale |
+|-------------------|------|-----------|
 | How does the app handle multiple users searching for the same material simultaneously?  | 1 | Evaluates system scalability when users use search and filter features in the ProductList screen.     |2|
 | How easy was it for you to find the product you were looking for? Did it take more than 5 seconds?          | 2 | Measures efficiency of search/filtering mechanisms inside the ProductList screen to identify UX improvements.     |3|
 | What is the ratio of views/transactions for each feature?        | 3 | Helps detect features with high traffic but low conversions, signaling possible UX or trust issues.     |4|
 
 ### Authentication - Pablo Peñaranda
 
-| Business Question | Type | Rationale |Sprint |
-|-------------------|------|-----------|-----------|
+| Business Question | Type | Rationale |
+|-------------------|------|-----------|
 |  How does the system handle 100+ concurrent login attempts while maintaining sub-second response times? | 1 | Tests whether coroutine threading and Firebase Auth can sustain performance during traffic spikes without degrading local SharedPreferences caching efficiency.|2|
 | What percentage of users abandon the registration flow when encountering >2 form validation errors? | 2 | FMeasures UX friction caused by validation design, identifying if error messaging or validation sequencing drives user dropouts.|3|
 
@@ -49,8 +49,8 @@ Business questions to implement
 
 Business questions to implement
 
-| Business Question | Type | Rationale |Sprint |
-|-------------------|------|-----------|-----------|
+| Business Question | Type | Rationale |
+|-------------------|------|-----------|
 | Where do users spend the most time within the app, and how can we optimize these sections for better engagement?| 5 | With the analytics pipeline and the implementation of the session class, the time spent in each feature can be timed. |2|
 | Which listing attributes (images, descriptions, seller rating) impact purchase decisions the most? | 5 | When listing a product, clicks can be measured in each feature of the product, making possible to understand what attibute is more valuable for the buyer.|3|
 
@@ -61,8 +61,8 @@ Business questions to implement
 
 <details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
 
-Feature/View | Strategy | Technologies | Antipattern Fixed | Sprint |
--- | -- | -- | --|--|
+Feature/View | Strategy | Technologies | Antipattern Fixed | 
+-- | -- | -- | --|
 Login| Before attempting login, the app checks for internet using connectivity_plus. If offline, it blocks the request, shows a CircularProgressIndicator during processing, and then presents a clean AlertDialog explaining the issue. Technical exception traces are caught and hidden from the user. | connectivity_plus, try-catch, AlertDialog,<br>CircularProgressIndicator | MET (Message with Exception Trace)
 ProductList | The app checks connectivity before querying Firestore. If offline, it skips the network call and loads product data from local Hive storage (offline_products). A red banner ("You are offline. Showing stored products.") is displayed. | connectivity_plus, Hive, offline banner UI | NIM (Non-Informative Message), SPN (Stuck Progress Notification)
 Homepage (Recently Added) | The _loadProducts() method now stores Firestore data in Hive. On launch, the app checks for connectivity: if offline, it loads from cache using _loadCachedProducts() and sets _isOffline = true, triggering a user-visible warning. | Hive, connectivity_plus, conditional UI rendering | NNPPA (No Notification for Failed Action)
@@ -71,8 +71,8 @@ Image Loading | Product images are cached automatically by cached_network_image
 
 <details> <summary><strong>Local Storage Strategy</strong></summary> <br>
 
-Feature/View | Strategy | Technologies | Stored Data| Sprint |
--- | -- | -- | ---| --|
+Feature/View | Strategy | Technologies | Stored Data|
+-- | -- | -- | ---|
 LoginPage – Remember Me | Stores the last email entered using SharedPreferences when the "Remember Me" checkbox is selected. Prefills email field on next login. | SharedPreferences(Key/Value store) | Email string (saved_email)
 Homepage – Product Caching | On successful Firestore fetch, product objects are stored in the Hivebox offline_products. On offline access, _loadCachedProducts()reads this local data. | Hive (NoSQL local DB) | Product list (as JSON maps)
 SearchBar – Search History | Saves each search term with a timestamp in a local SQLite database, enabling search suggestions and trend analysis. | SQLite via sqflite | Search terms with timestamps
@@ -82,8 +82,8 @@ SearchBar – Backup File | As a backup, each search term is also appended to a 
 
 <details> <summary><strong>Caching Strategy</strong></summary> <br>
 
-Feature | Strategy | Technologies | Policy| Sprint |
--- | -- | -- | ------|--|
+Feature | Strategy | Technologies | Policy|
+-- | -- | -- | ------|
 Product Images | Images loaded via network are automatically stored in memory and on disk for future reuse. Memory cache is faster but volatile; disk cache persists between sessions. | cached_network_image | Memory + disk cache with LRU eviction
 Homepage – Product List | Products are cached in Hive after successful Firestore fetch. These are retrieved during offline access, enabling full app navigation without internet. | Hive | Manual overwrite per fetch
 Homepage – Recommended Products | Uses a custom LRUCache implementation (via LinkedHashMap) to store up to 5 most relevant products based on search history. | In-memory LRUCache | Auto-evicts oldest item (LRU) when full
@@ -91,8 +91,8 @@ Homepage – Recommended Products | Uses a custom LRUCache implementation (via
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
 
-Feature / View | Strategy Type | Description | Benefit| Sprint |
--- | -- | -- | -- | --
+Feature / View | Strategy Type | Description | Benefit|
+-- | -- | -- | -- |
 SearchBar | Future + async/await | Handles I/O-bound operations like fetching products, saving search terms, and backups. | Keeps UI responsive during data-heavy tasks.
 LoginPage | Future with handler (.then()/ .catchError()) | Loads and stores user email asynchronously for the "Remember Me" feature. | Separates success/error handling; smooth login experience.
 HomePage | Stream (StreamSubscriptionfor connectivity)| Monitors network status and triggers product refresh or cache fallback. | Enables real-time reaction to connectivity changes.
@@ -199,5 +199,6 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 https://github.com/Isarquis/M-viles-Group13/milestones
 
 # Kanban Board
+https://github.com/users/Isarquis/projects/3
 
 # Ethics Video
