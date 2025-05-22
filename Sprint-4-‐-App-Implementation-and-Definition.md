@@ -137,8 +137,6 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 
 ## Isabella Sarquis 
 
-## Isabella Sarquis 
-
 <details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
 
 | Feature/View   | Strategy                                                                                                                                                                                                                                                    | Technologies                                       | Antipattern Fixed                                                                                                  | Sprint |
@@ -151,9 +149,21 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 
 </details>
 
-<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
+<details>
+<summary><strong>Local Storage Strategy</strong></summary>
+
+<br>
+
+| Feature/View             | Strategy                                                                                                                                                    | Technologies                          | Stored Data                                        |
+|--------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|---------------------------------------------------|
+| Map / Product Views      | Products and users are cached locally using Room to minimize Firestore queries and ensure offline access across map, listing, and creation features.        | Room (Relational DB)                  | Product and user entities                         |
+| Product List             | Product data is saved locally in Room after fetching from Firestore. On offline access, the app displays this cached data instead of making a network call. | Room (Relational DB)                  | Products                                     |
+| Realm Logging            | App logs and user interactions are saved locally using Realm to support analytics and later analysis (e.g., answering BigQuery questions).                  | Realm (Key/Value + Object DB)         | Interaction logs, navigation events               |
+| Product List Preferences | User preferences such as selected filters, categories, or sorting methods are stored using UserDefaults to personalize product listings.                    | UserDefaults (Key/Value store)        | Last filters used, preferred categories, view history |
 
 </details>
+
+
 
 <details> <summary><strong>Caching Strategy</strong></summary> <br>
 
