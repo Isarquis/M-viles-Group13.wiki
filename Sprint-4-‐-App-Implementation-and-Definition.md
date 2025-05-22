@@ -4,12 +4,15 @@
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
 ## Kotlin - Android
-![image](https://github.com/user-attachments/assets/fe59b35f-5c49-4e31-8abe-60a71a5d6337)
 There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
-![image](https://github.com/user-attachments/assets/a13aa43a-2a06-4511-8c6c-87dbee3b3712)
+![image](https://github.com/user-attachments/assets/fe59b35f-5c49-4e31-8abe-60a71a5d6337)
+
 There is a Jank Frame. The main page takes more than 60ms to load an no products are shown. For solving this issue, the main page has been modified to be the product listing view, which works correctly. 
-![image](https://github.com/user-attachments/assets/b4ab6d84-5a27-4283-a8da-ca708c320934)
+![image](https://github.com/user-attachments/assets/a13aa43a-2a06-4511-8c6c-87dbee3b3712)
+
 Average CPU usage is under 5%. However, when opening the map, there is an excesive peak, reaching 48% of usage. It is necessary to optimize the maps functionality by decreasing the times the back is called and the images are fetched, as its seems like products are consulted from the back everytime the map moves. 
+![image](https://github.com/user-attachments/assets/e33cdbb4-7ce2-4133-a354-409b96a4a1d4)
+
 
 # Feature and Design Details Overall by Sprint
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
