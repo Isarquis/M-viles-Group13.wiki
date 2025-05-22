@@ -171,6 +171,14 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
 
+Feature / View | Strategy Type | Description | Benefit|
+-- | -- | -- | -- |
+Product List | Dispatcher | When loading products, a dispatcher is used to avoid freezing the UI while info is fetched from the databased. |  Everytime products are loaded from the external database, they are copied in the local database. This a extensive process that might take time and freeze the UI if is not done in a corroutine. 
+Map | Dispatcher/Corroutine insde a corroutine | For loading the users and products close to you on the map a corroutine calls another to avoid the UI freezing while showing the close products, updating the local DB and finding the products by user. | Smooth use of the map functionality
+Create Product| Dispatcher| When a product is created, the save action is done in the background to make smoother the user experience and avoiding freezes on the UI | The UI is available for showing process to the user.
+Map | Async network status| The app is able to check if network status has changed through asynchronous callbacks. | Updates the functionality of the app depending on the internet status that is updated concurrently.
+
+
 </details>
 
 
