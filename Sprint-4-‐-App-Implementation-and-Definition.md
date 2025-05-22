@@ -137,7 +137,17 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 
 ## Isabella Sarquis 
 
+## Isabella Sarquis 
+
 <details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
+
+| Feature/View   | Strategy                                                                                                                                                                                                                                                    | Technologies                                       | Antipattern Fixed                                                                                                  | Sprint |
+|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------|
+| Map            | Map and location data are cached. If there is no Wi-Fi or location access, previously fetched nearby products and users are shown. `Room` is used to store product data, and an LRU cache saves the last known location. Toasts notify users of issues.   | try-catch, Room, LRU cache, Toasts                | NNPPA (No Notification for Failed Action),<br>Lost Content (Firebase unavailable),<br>Map File Embedded Incorrectly | 3      |
+| Product List   | Products are stored locally using `Room`. If there's no network connection, cached products are shown and the user is informed with a toast.                                                                                                                | Room, Toasts                                      | LOS (Lack of Offline Support)                                                                                       | 3      |
+| Create Product | If there's no internet, the user is notified. The product creation request is stored in a local queue and posted automatically once the connection is restored.                                                                                             | Room, Toasts, Offline Queue                        | LOS (Lack of Offline Support),<br>NNPPA (No Notification for Failed Action)                                         | 4      |
+
+
 
 </details>
 
