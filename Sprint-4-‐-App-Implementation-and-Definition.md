@@ -167,6 +167,11 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 
 <details> <summary><strong>Caching Strategy</strong></summary> <br>
 
+Feature | Strategy | Technologies | Policy|
+-- | -- | -- | ------|
+Product Images | Images are loaded through caché using a library that makes easier and faster the image loading | Glide | disk cache persists between sessions.
+Location | Location is cached using a datastructure. | LRU| disk cache persists between sessions.
+
 </details>
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
