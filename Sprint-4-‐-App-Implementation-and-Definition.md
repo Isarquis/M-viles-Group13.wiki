@@ -26,9 +26,63 @@ For instance, the main thread and the render thread have most of the request and
 ![image](https://github.com/user-attachments/assets/6d12d521-a3bd-47ce-97f5-3c89c3b4908c)
 
 # Feature and Design Details Overall by Sprint
-## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
 
-## Kotlin - Android
+## Natalia Ricaurte
+<details>
+<summary><strong>Features Delivered/strong></summary>
+
+| Feature | Description | Sprint |
+|--------|-------------|--------|
+| **Product Browsing View (ProductList)** | Basic screen to display products with filters by type and category. | Sprint 2 |
+| **Custom Search Bar** | Text-based search bar with real-time results and product suggestions. | Sprint 2 |
+| **Search Filtering + Category Dropdown** | Enables users to refine results by type (Buy/Rent) and subject. | Sprint 2 |
+| **Login with Firebase Authentication** | Authenticates users using email/password. Includes error handling and form validation. | Sprint 3 |
+| **“Remember Me” using SharedPreferences** | Locally saves email after login if checkbox is selected. Auto-fills input next time. | Sprint 3 |
+| **Register View with Image Picker** | Allows users to register, select gender, input info, and upload a profile photo. | Sprint 3 |
+| **Connectivity Feedback in Login/Register** | Displays AlertDialog if no connection is detected before authentication. | Sprint 3 |
+| **Connectivity Feedback in ProductList** | Shows offline banner and avoids Firestore call if no internet. | Sprint 3 |
+| **Validation Feedback** | Form fields provide real-time validation with custom error messages. | Sprint 3 |
+| **Homepage with “Recently Added” Products** | Loads products from Firestore or Hive (offline). Displays 5 newest items. | Sprint 4 |
+| **Recommended Products (LRU-based)** | Matches top search terms to product titles using LRU cache and shows them. | Sprint 4 |
+| **Firestore + Hive Local Caching** | Stores products locally and retrieves them offline using `offline_products` box. | Sprint 4 |
+| **Offline State Banner (Homepage)** | Red banner appears if connectivity is lost and fallback content is shown. | Sprint 4 |
+| **Search History with SQLite + Backup File** | Saves each query in a local SQL table and as a `.txt` file. | Sprint 4 |
+| **SearchBar Async Integration** | Uses `Future`/`await` to avoid UI freezes when querying Firestore or SQLite. | Sprint 4 |
+| **Connectivity Stream Handling** | Uses `StreamSubscription` to dynamically update app state on connectivity changes. | Sprint 4 |
+
+</details>
+
+## David Zamora
+
+<details> <summary><strong>Features Delivered</strong></summary> <br>
+
+</details>
+
+
+## Nicolas Riveros
+
+<details> <summary><strong>Features Delivered</strong></summary> <br>
+
+</details>
+
+## Isabella Sarquis 
+
+<details> <summary><strong>Features Delivered</strong></summary> <br>
+
+</details>
+
+##Pablo Peñaranda
+
+<details> <summary><strong>Features Delivered</strong></summary> <br>
+
+</details>
+
+## Pablo Méndez 
+
+<details> <summary><strong>Features Delivered</strong></summary> <br>
+
+</details>
+
 
 
 # Business Questions by Sprint
