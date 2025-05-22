@@ -12,7 +12,11 @@ There is a Jank Frame. The main page takes more than 60ms to load an no products
 
 Average CPU usage is under 5%. However, when opening the map, there is an excesive peak, reaching 48% of usage. It is necessary to optimize the maps functionality by decreasing the times the back is called and the images are fetched, as its seems like products are consulted from the back everytime the map moves. 
 ![image](https://github.com/user-attachments/assets/e33cdbb4-7ce2-4133-a354-409b96a4a1d4)
-
+There are constant garbage collections when a new view is opened. 
+![image](https://github.com/user-attachments/assets/6069b400-beda-44e0-a89c-77b33c0972d5)
+However, the selected area is when the map is opened. As it is seen, the native allocated memory increases, meaning there are many process on the back requesting for storage, which happens because functions like getAllUsers(), and getProductsByUserId() are used, which required more strage than other functionalities. 
+![image](https://github.com/user-attachments/assets/9c352269-7363-4535-8f32-9f74da58a0f9)
+This could be optimized by avoiding the getAllUsers search and filtering users by distance before bringing them from the database. 
 
 # Feature and Design Details Overall by Sprint
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
