@@ -71,7 +71,7 @@ For instance, the main thread and the render thread have most of the request and
 
 </details>
 
-##Pablo Peñaranda
+## Pablo Peñaranda
 
 <details> <summary><strong>Features Delivered</strong></summary> <br>
 
