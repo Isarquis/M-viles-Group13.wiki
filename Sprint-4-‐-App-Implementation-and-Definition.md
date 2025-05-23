@@ -48,7 +48,22 @@ The Leaks instrument reveals multiple memory leaks, mostly originating from CFNe
 
 In the profiling results for the SearchBar feature, multiple background threads are actively engaged during text input, particularly those managed under dispatch_queue and Dart Worker labels. These threads are responsible for executing the filtering logic when the user types, ensuring that suggestions are updated in real time. However, as observed in related scenarios, the UI thread and Raster thread show frequent synchronous spikes, especially around CFRunLoopRun and UIUpdateSequenceRun, which are indicative of potential bottlenecks.
 
+_**Micro-Optimization Strategy: Debounced Search Input**_
 
+When users type in the search bar, the app normally reacts to every single letter typed, which can make it slower and use more power, especially if there are lots of products to search through. To improve this, so it was added a small delay before the search actually happens. This means the app waits for the user to pause typing before it starts looking for results. 
+
+_**Code after Micro-optiization**_
+
+The images below show how we added the "debounce" logic to the search bar. This means that instead of searching with every keystroke, the app now waits 300 milliseconds after the user stops typing before it runs the search. The _onSearchChanged function handles this by using a Timer. If the user keeps typing, the timer is canceled and restarted, so we only search when they pause.
+
+<table>
+  <tr>
+    <td><img src="![image](https://github.com/user-attachments/assets/6182d29b-68dc-4d55-9182-21a9e8816295)" width="350"/></td>
+    <td><img src="![image](https://github.com/user-attachments/assets/fdfa58a5-aee6-44db-8508-f7d208169a3d)" width="350"/></td>
+  </tr>
+</table>
+
+_**Profiling  After Micro-optimization**_
 
 ## Kotlin - Android
 There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
