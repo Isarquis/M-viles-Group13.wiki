@@ -10,6 +10,44 @@ Ultimately, UniMarketplace makes it easier and more efficient for students to ex
 
 # Micro-Optimization and Profiling
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
+**Code Before Micro-optimization**
+
+First this code shows the approach that causes the entire widget to rebuild continuously as the user types. Each call to setState() leads to re evaluation of the entire searbar widget, continuous filtering logic executing during input, and redundant rendering and layout passes. 
+
+
+
+<img src="https://github.com/user-attachments/assets/c1e7e90f-48c2-4caf-9e00-414f5ae5a789" width="400"/>
+
+
+In the original implementation of the SearchBar, the onChanged callback triggers a setState() on every keystroke. This causes the widget to rebuild continuously, even when the user is still typing. This is inefficient and leads to high CPU and GPU usage, especially when the suggestions list is large.
+
+**Profiling  Before Micro-optimization**
+
+<img src="https://github.com/user-attachments/assets/4ec2ae53-f3c2-4920-96ce-58a4d0edb98b" width="400"/>
+
+For the profiling we use the CPU Profiler, Core Animation Activity, Time Profiler, Leaks, Allocations, and GPU.
+
+<img src="https://github.com/user-attachments/assets/0519375c-1eee-4488-bc4a-0231c57c1b01" width="400"/>
+
+The memory allocation analysis revealed that the SearchBar component was generating an excessive number of temporary object allocations over 1.9 million in total, primarily during live text input. Most of these allocations were small and shortlived (16 to 48 bytes), indicating that each keystroke triggered multiple UI rebuilds and list filtering operations without throttling. This behavior caused unnecessary strain on the heap and GPU, leading to performance degradation. The high count of persistent allocations also suggests memory inefficiency, reinforcing the need for micro-optimizations like debouncing to reduce computational and memory overhead.
+
+<img src="https://github.com/user-attachments/assets/c9da6f87-5101-4de4-8201-a23377b5a323" width="400"/>
+
+The Core Animation Activity reveals that the layout and display phases of the rendering pipeline are consuming significant processing time, especially the layout phase, with an average duration of 101.40 μs and a maximum of 5.50 ms. This suggests that layout recalculations are triggered frequently could be  for tthe immediate use of setState() inside the onChanged method of the TextField. These constant UI updates lead to inefficient frame rendering and are particularly costly in terms of performance.
+
+<img src="https://github.com/user-attachments/assets/8a2c6ab1-9791-4242-966d-b187180317f9" width="400"/>
+
+This GPU Channel Activity Summary highlights that Fragment processing dominated the GPU usage, accounting for 4.77 seconds out of the total 6.00 seconds, with notable contributions from both the system and the app.The Vertex shader processing was considerably lower, and Compute operations were minimal. Importantly, the CPU to GPU latency for the Runner under Fragment and Vertex tasks hovers around 911.13 μs, indicating nontrivial rendering delays. These values, particularly the max durations, suggest that excessive rerendering is being triggered during user interaction.
+
+<img src="https://github.com/user-attachments/assets/fd9950b6-62d6-4a47-bdb5-45c50524d150" width="400"/>
+
+The Leaks instrument reveals multiple memory leaks, mostly originating from CFNetwork and grpc libraries, with allocations as small as 16–160 bytes persisting unexpectedly. Many of these leaks involve network-related objects such as CFStreamEndpointImpl, NSMutableArray, and NSOutputStream, suggesting improper cleanup of connections or responses. Notably, there’s also a Flutter-related allocation leak thats dart::PageSpace::AllocatePage, indicating potential issues with widget lifecycle management likely exacerbated by repeated UI rebuilds during typing.
+
+<img src="https://github.com/user-attachments/assets/e2844323-7533-46ae-89cd-284b165831df)" width="400"/>
+
+In the profiling results for the SearchBar feature, multiple background threads are actively engaged during text input, particularly those managed under dispatch_queue and Dart Worker labels. These threads are responsible for executing the filtering logic when the user types, ensuring that suggestions are updated in real time. However, as observed in related scenarios, the UI thread and Raster thread show frequent synchronous spikes, especially around CFRunLoopRun and UIUpdateSequenceRun, which are indicative of potential bottlenecks.
+
+
 
 ## Kotlin - Android
 There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
