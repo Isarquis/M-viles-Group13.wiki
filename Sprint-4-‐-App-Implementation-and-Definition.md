@@ -65,6 +65,27 @@ The images below show how we added the "debounce" logic to the search bar. This 
 
 _**Profiling  After Micro-optimization**_
 
+
+<img src="https://github.com/user-attachments/assets/ac1c1da9-29ce-4038-a831-bb5d1299b6b8" width="400"/>
+
+The total number of allocations was significantly reduced. Although many small allocations persist, the allocation rate dropped to approximately 1.58 million, suggesting that the use of debounce limited the execution of unnecessary logic and helped stabilize transient memory usage.
+
+<img src="https://github.com/user-attachments/assets/6499f6f4-0e7f-4232-923f-b681296d6e64" width="400"/>
+
+The fragment time dropped to 4.23 s, and latency increased slightly (~2 ms), but the total GPU time was reduced to 5.22 s, demonstrating that excessive usage was avoided. The more moderate Vertex and Compute usage reinforces the overall improved efficiency.
+
+<img src="https://github.com/user-attachments/assets/78bd1f09-4a96-4b0b-87c7-65678842c2f3" width="400"/>
+
+The average increased to 194.29 μs for layout, but with a lower event count 815 layers. This suggests that although some updates were more costly individually, they occurred much less frequently. This is consistent with the debounce logic, which avoids frequent calls to setState().
+
+<img src="https://github.com/user-attachments/assets/2f788268-a0be-4fe1-a54f-eb4022185b71" width="400"/>
+
+Leaks persist, but the pattern repeats less frequently. Although network objects like SocketStream and HostBase exist, multiple redundant instances do not appear, indicating less memory pressure due to fewer rebuilds.
+
+<img src="https://github.com/user-attachments/assets/8e1e2512-2f8a-4b74-bc2e-8766808b2c5f" width="400"/>
+
+The implementation of debounce logic reduced the frequency of invocations on these key threads. While CFRunLoopRun and MessageLoopDarwin are still present, their intensity has decreased significantly. Heavy-duty operations like flushPaint and drawFrame are better distributed across worker threads like dispatch_root_queue_drain, start_wqthread, and fml::MessageLoopImpl and are less interrupted by input processing, improving responsiveness and reducing visual jitter during typing.
+
 ## Kotlin - Android
 There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
 ![image](https://github.com/user-attachments/assets/fe59b35f-5c49-4e31-8abe-60a71a5d6337)
