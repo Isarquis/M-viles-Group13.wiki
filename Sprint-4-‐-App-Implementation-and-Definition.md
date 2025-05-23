@@ -90,6 +90,9 @@ Views:
 ## Isabella Sarquis 
 
 <details> <summary><strong>Features Delivered</strong></summary> <br>
+- Map: Find close products to your location -> Sprint 2
+- Product listing: Show products with their price, image and description. Filtering can be done by type of action (buy, rent, earn) -> Sprint 3
+- Create product: Post a product with its image, description, price, type and category. -> Sprint 4
 
 </details>
 
