@@ -65,7 +65,6 @@ The images below show how we added the "debounce" logic to the search bar. This 
 
 _**Profiling  After Micro-optimization**_
 
-
 <img src="https://github.com/user-attachments/assets/ac1c1da9-29ce-4038-a831-bb5d1299b6b8" width="400"/>
 
 The total number of allocations was significantly reduced. Although many small allocations persist, the allocation rate dropped to approximately 1.58 million, suggesting that the use of debounce limited the execution of unnecessary logic and helped stabilize transient memory usage.
@@ -85,6 +84,7 @@ Leaks persist, but the pattern repeats less frequently. Although network objects
 <img src="https://github.com/user-attachments/assets/8e1e2512-2f8a-4b74-bc2e-8766808b2c5f" width="400"/>
 
 The implementation of debounce logic reduced the frequency of invocations on these key threads. While CFRunLoopRun and MessageLoopDarwin are still present, their intensity has decreased significantly. Heavy-duty operations like flushPaint and drawFrame are better distributed across worker threads like dispatch_root_queue_drain, start_wqthread, and fml::MessageLoopImpl and are less interrupted by input processing, improving responsiveness and reducing visual jitter during typing.
+
 
 ## Kotlin - Android
 There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
