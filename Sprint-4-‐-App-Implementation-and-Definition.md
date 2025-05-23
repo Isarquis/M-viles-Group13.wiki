@@ -43,7 +43,7 @@ This GPU Channel Activity Summary highlights that Fragment processing dominated 
 
 The Leaks instrument reveals multiple memory leaks, mostly originating from CFNetwork and grpc libraries, with allocations as small as 16–160 bytes persisting unexpectedly. Many of these leaks involve network-related objects such as CFStreamEndpointImpl, NSMutableArray, and NSOutputStream, suggesting improper cleanup of connections or responses. Notably, there’s also a Flutter-related allocation leak thats dart::PageSpace::AllocatePage, indicating potential issues with widget lifecycle management likely exacerbated by repeated UI rebuilds during typing.
 
-<img src="https://github.com/user-attachments/assets/e2844323-7533-46ae-89cd-284b165831df") width="400"/>
+<img src="https://github.com/user-attachments/assets/e2844323-7533-46ae-89cd-284b165831df" width="400"/>
 
 In the profiling results for the SearchBar feature, multiple background threads are actively engaged during text input, particularly those managed under dispatch_queue and Dart Worker labels. These threads are responsible for executing the filtering logic when the user types, ensuring that suggestions are updated in real time. However, as observed in related scenarios, the UI thread and Raster thread show frequent synchronous spikes, especially around CFRunLoopRun and UIUpdateSequenceRun, which are indicative of potential bottlenecks.
 
