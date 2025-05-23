@@ -58,8 +58,8 @@ The images below show how we added the "debounce" logic to the search bar. This 
 
 <table>
   <tr>
-    <td><img src="![image](https://github.com/user-attachments/assets/6182d29b-68dc-4d55-9182-21a9e8816295)" width="350"/></td>
-    <td><img src="![image](https://github.com/user-attachments/assets/fdfa58a5-aee6-44db-8508-f7d208169a3d)" width="350"/></td>
+    <td><img src="https://github.com/user-attachments/assets/6182d29b-68dc-4d55-9182-21a9e8816295" width="350"/></td>
+    <td><img src="https://github.com/user-attachments/assets/fdfa58a5-aee6-44db-8508-f7d208169a3d" width="350"/></td>
   </tr>
 </table>
 
