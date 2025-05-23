@@ -13,18 +13,16 @@ Ultimately, UniMarketplace makes it easier and more efficient for students to ex
 
 ### Debounced Input Handling in SearchBar – Micro-Optimization Strategy
 
-**Code Before Micro-optimization**
+_**Code Before Micro-optimization**_
 
 First this code shows the approach that causes the entire widget to rebuild continuously as the user types. Each call to setState() leads to re evaluation of the entire searbar widget, continuous filtering logic executing during input, and redundant rendering and layout passes. 
 
 
-
 <img src="https://github.com/user-attachments/assets/c1e7e90f-48c2-4caf-9e00-414f5ae5a789" width="400"/>
-
 
 In the original implementation of the SearchBar, the onChanged callback triggers a setState() on every keystroke. This causes the widget to rebuild continuously, even when the user is still typing. This is inefficient and leads to high CPU and GPU usage, especially when the suggestions list is large.
 
-**Profiling  Before Micro-optimization**
+_**Profiling  Before Micro-optimization**_
 
 <img src="https://github.com/user-attachments/assets/4ec2ae53-f3c2-4920-96ce-58a4d0edb98b" width="400"/>
 
