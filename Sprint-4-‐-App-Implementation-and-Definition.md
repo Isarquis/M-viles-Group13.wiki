@@ -10,6 +10,9 @@ Ultimately, UniMarketplace makes it easier and more efficient for students to ex
 
 # Micro-Optimization and Profiling
 ## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
+
+### Debounced Input Handling in SearchBar – Micro-Optimization Strategy
+
 **Code Before Micro-optimization**
 
 First this code shows the approach that causes the entire widget to rebuild continuously as the user types. Each call to setState() leads to re evaluation of the entire searbar widget, continuous filtering logic executing during input, and redundant rendering and layout passes. 
