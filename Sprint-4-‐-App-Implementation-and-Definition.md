@@ -33,6 +33,13 @@ As the image does not show significant information about the thread flow, it is 
 For instance, the main thread and the render thread have most of the request and the apps flow
 ![image](https://github.com/user-attachments/assets/6d12d521-a3bd-47ce-97f5-3c89c3b4908c)
 
+### Map optimization
+The map calls a getAllUsers, which loads more data than necessary in the app. 
+![image](https://github.com/user-attachments/assets/26a13f20-588f-4c43-aeb8-fd158d737ea4)
+
+This can be modified by filtering the users by distance before bringing the data from the database. By doing this, the native memory allocation will decrease, as well as the CPU usage.
+![image](https://github.com/user-attachments/assets/fdb6c3ff-5606-4701-984a-2a07a0cf6d26)
+
 # Feature and Design Details Overall by Sprint
 
 ## Natalia Ricaurte
