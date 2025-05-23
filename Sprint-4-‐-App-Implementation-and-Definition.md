@@ -9,9 +9,9 @@ We use a freemium model to support the platform. Anyone can post and browse for 
 Ultimately, UniMarketplace makes it easier and more efficient for students to exchange materials, save money, and support each other on campus, while reducing unnecessary consumption and waste and promoting a more environmentally conscious culture within the university community.
 
 # Micro-Optimization and Profiling
-## Flutter - iOS - David Zamora, Natalia Ricaurte, Nicolas Riveros
+## Flutter - iOS
 
-### Debounced Input Handling in SearchBar – Micro-Optimization Strategy
+### Debounced Input Handling in SearchBar – Micro-Optimization Strategy - Natalia Ricaurte
 
 _**Code Before Micro-optimization**_
 
