@@ -801,6 +801,11 @@ Map | Async network status| The app is able to check if network status has chang
 
 <details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
 
+| Feature/View    | Strategy                                                                                                                                                                                                                                                                         | Technologies                               | Antipattern Fixed                                                                                             | Sprint |
+|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|----------------------------------------------------------------------------------------------------------------|--------|
+| Login/Register   | <br>Before executing `auth.signInWithEmailAndPassword`, check for internet availability. A function was created to check connectivity and integrated into the Login and Register processes. <br>Exceptions are handled by showing user-friendly messages. <br>Session persistence only occurs after a successful login. | Connectivity Check, Error Handling        | NNPPA (No Notification for Failed Action),<br>Generic Toast Errors,<br>No Retry Mechanism                    | 3      |
+
+
 </details>
 
 <details> <summary><strong>Local Storage Strategy</strong></summary> <br>
