@@ -232,6 +232,37 @@ Views:
 
 <details> <summary><strong>Features Delivered</strong></summary> <br>
 
+#### Views:
+- **PostProductScreen**
+- **PostProductViewModel**
+- **DatabaseHelper**
+- **EarnScreen**
+- **SellProductDetail**
+- **SellProductDetailViewModel**
+
+| Feature                                           | Description                                                                                                                                                             | Sprint |
+|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------:|
+| **Post Product Screen** (`PostProductScreen`)     | UI to create a new product: image selection (gallery or camera), form fields (title, description, category, price, base bid, transaction types, contact email), real-time validation and loading indicator. |   2    |
+| **Image Compression & Upload** (`PostProductViewModel`) | Decodes, resizes and compresses images using `image` + `flutter_image_compress`, then uploads to S3 via `FirestoreService`.                                               |   2    |
+| **Connectivity Check & Offline Fallback**         | Uses `connectivity_plus` to detect network; when offline, saves the product and its image path locally in SQLite (`DatabaseHelper`).                                      |   2    |
+| **Local SQLite Persistence** (`DatabaseHelper`)    | Thread-safe helper for `pending_products` table: insert (dedup by `attemptId`), query, delete, plus image-saving under app documents.                                     |   2    |
+| **Debounce & Single Submission**                  | Prevents duplicate taps in `PostProductScreen` using a 2s `Timer` debounce and `_isProcessing` flag.                                                                      |   2    |
+| **Step Logging**                                  | Logs each post step (`start_post`, `image_selected`, `post_success`) through `FirestoreService.logPostStep` and a final `logProductPosting`.                            |   2    |
+
+| Feature                                           | Description                                                                                                                                                             | Sprint |
+|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------:|
+| **Earn Screen** (`EarnScreen`)                    | Product discovery view: fetches “Available” items from Firestore; category filter dropdown; text search with real-time filtering.                                          |   3    |
+| **SQLite Sparse Cache** (`EarnScreen`)            | Implements a simple “sparse” cache in SQLite (`sparse_cache` table) to record search terms for later analytics.                                                          |   3    |
+| **Product Detail Screen** (`SellProductDetail`)   | Shows product images (carousel), title, price, description and seller info. Includes “Sell” button and contact actions (email, call, map).                                |   3    |
+| **Detail ViewModel** (`SellProductDetailViewModel`)| Async fetch of product + owner details from Firestore; exposes loading/error states to the UI.                                                                            |   3    |
+
+| Feature                                           | Description                                                                                                                                                             | Sprint |
+|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------:|
+| **〈New Feature 1〉**                              | 〈Short description of what you built〉                                                                                                                                  |   4    |
+| **〈New Feature 2〉**                              | 〈Short description of what you built〉                                                                                                                                  |   4    |
+| **〈New Feature 3〉**                              | 〈Short description of what you built〉                                                                                                                                  |   4    |
+
+
 </details>
 
 ## Isabella Sarquis 
