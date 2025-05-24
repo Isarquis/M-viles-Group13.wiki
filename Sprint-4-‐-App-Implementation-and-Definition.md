@@ -844,3 +844,7 @@ https://github.com/Isarquis/M-viles-Group13/milestones
 https://github.com/users/Isarquis/projects/3
 
 # Ethics Video
+
+https://youtu.be/dfpkNMbEMQQ
+
+Disclaimer: Pablo Mendez sent the video without audio and didn't answer again. We were forced to upload the video without his audio.
