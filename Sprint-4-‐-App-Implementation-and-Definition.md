@@ -428,6 +428,15 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 </details>
 
 <details> <summary><strong>Caching Strategy</strong></summary> <br>
+
+| Feature                              | Strategy                                                                                                                   | Technologies            | Policy                                         |
+|------------------------------------|----------------------------------------------------------------------------------------------------------------------------|------------------------|------------------------------------------------|
+| **Product Images (Earn & Sell Detail)** | Images are loaded with `CachedNetworkImage`, which caches images in memory and on disk for faster loading and offline viewing. | cached_network_image    | Memory + disk cache with automatic eviction (LRU) |
+| **Earn Screen - Product List**      | Products are cached locally in Hive after successful Firestore fetch. On offline access, cached products are loaded to ensure continued browsing. | Hive, connectivity_plus | Manual overwrite of cache on each fetch         |
+| **Post Product - Offline Save**     | When posting without internet, product data and images are saved locally (Hive/SQLite). Upload retries happen when back online. | Hive/SQLite, connectivity_plus | Manual save and retry mechanism                 |
+| **Search History (Earn Screen)**    | Search terms entered by users are cached in local SQLite database, allowing for quick search suggestions and trend analysis. | SQLite via sqflite      | Persistent storage with timestamp tracking      |
+
+
 </details>
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
