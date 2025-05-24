@@ -301,7 +301,14 @@ The GPU profiling data shows that fragment processing dominates the GPU workload
 
 The Time Profiler analysis reveals that a significant portion of CPU time is spent within the main thread of the Runner process, especially inside the Core Foundation run loop and message handling system. The heavy presence of calls like __CFRunLoopRun, __CFRunLoopDoSources0, and runloopSourceCallback indicates that the app is frequently processing events and timers, which may be triggered by UI updates or asynchronous tasks. A notable amount of time is also dedicated to the Flutter rasterizer, which handles rendering frames on the UI thread. This profile suggests that optimizing event handling and reducing unnecessary UI rebuilds (for example, via debouncing input or minimizing setState calls) could lower CPU usage and improve app responsiveness.
 
+_**Code after Micro-optiization**_
+
+<img width="454" alt="image" src="https://github.com/user-attachments/assets/0009dc7d-2910-435d-a5ce-2bc49ce1291e" />
+
+This code implements a debounce mechanism for the search input in the EarnScreen by delaying the execution of the filtering function until the user stops typing for 300 milliseconds. Each time the user types a character, any existing timer is canceled and restarted, ensuring that the filtering logic _applyFilterSort() only runs after the user pauses typing, reducing redundant calls on every keystroke. Additionally, the filter runs immediately when the user submits the search. This optimization reduces unnecessary UI rebuilds and CPU/GPU usage caused by frequent setState() calls, resulting in smoother performance and a better user experience while maintaining responsive search updates.
+
 _**Profiling  After Micro-optimization**_
+
 
 
 ## Kotlin - Android
