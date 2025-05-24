@@ -270,6 +270,7 @@ Indicates an overall improvement in rendering efficiency, with the total number 
 
 ### Debounced Input Handling in Earn Screen Search – Micro-Optimization Strategy - Nicolas Riveros
 _**Code Before Micro-optimization**_
+
 Initially, the search input triggered the filtering and UI update logic directly within the onSubmitted or onChanged callbacks, causing the entire product list widget to rebuild every time the user typed or presionó el botón de búsqueda. Each call to setState() re-evaluated the product list and filtering logic, leading to repeated computations and UI renders during user input.
 
 This approach caused continuous widget rebuilds even while the user was still typing or interacting with the search bar, resulting in inefficient CPU and GPU usage, particularly noticeable when filtering a large list of products or loading cached data. The immediate state updates and filtering operations led to unnecessary layout recalculations and redundant rendering passes.
@@ -324,6 +325,17 @@ The GPU profiling after optimization shows a significant reduction in total GPU 
 ![image](https://github.com/user-attachments/assets/ba20351c-3a8e-457a-a0b4-b2800d22e347)
 
 The Time Profiler reveals that the app’s main thread spends significant time in rendering and UI update cycles, with major contributions from Flutter’s rasterizer and rendering pipeline. The total duration of the main thread has decreased compared to previous runs, indicating improved efficiency in frame construction and layout processing. Notably, the average duration for layout and display phases has reduced, reflecting fewer costly UI rebuilds thanks to the debounce optimization. This leads to smoother interactions and less CPU overhead during user input, confirming the success of the micro-optimization strategy in minimizing unnecessary widget rebuilds and improving overall app responsiveness.
+
+###Paged Product List Management with ValueNotifier – Micro-Optimization Strategy - Nicolas Riveros
+_**Code Before Micro-optimization**_
+
+Initially, the paginated product list _page was updated directly inside _loadMore() using setState(), which triggered a rebuild of the entire Earn screen widget tree every time more products were loaded. Each call to setState() caused the whole product list and related UI components to re-render, resulting in repeated computations and unnecessary UI updates during scrolling and pagination.
+
+This approach caused excessive widget rebuilds even when only a small portion of the UI (the paginated list) needed to update. This inefficiency increased CPU and GPU usage and caused potential jank or frame drops, especially when loading large numbers of products or interacting with long lists. The redundant state updates and rebuilds led to costly layout recalculations and rendering passes, reducing app responsiveness and user experience.
+
+![image](https://github.com/user-attachments/assets/3077b04b-9f1c-4e0f-a6dd-ec3641c1cb68)
+
+_**Profiling  Before Micro-optimization**_
 
 
 ## Kotlin - Android
