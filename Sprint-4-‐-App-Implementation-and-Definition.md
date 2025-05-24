@@ -551,20 +551,51 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 
 <details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
 
+Feature/View | Strategy | Technologies | Antipattern Fixed | 
+-- | -- | -- | --|
+NearbyProductsMap | Before rendering the map, the app checks connectivity. If offline, it displays a red banner notifying the user and avoids attempting to load remote product data. | connectivity_plus, Hive, conditional UI rendering | NNPPA (No Notification for Failed Action)
+ProductDetail (Profile View) | Stores product detail in Hive. If user loses connectivity, previously saved data is shown along with a banner explaining possible outdated content. | Hive, connectivity_plus, offline UI fallback | NIM (Non-Informative Message)
+Profile View | Full profile content (including posted/rented/bought products) is cached in Hive. If offline, the app shows cached data with a notification that it may be outdated. | Hive, connectivity_plus | NNPPA, NIM
+NearbyProductsMap | Streaming is used to monitor connectivity in real time. When status changes, the view is updated or offline warnings are triggered accordingly. | StreamSubscription, connectivity_plus | SPN (Stuck Progress Notification)
+
 </details>
 
 <details> <summary><strong>Local Storage Strategy</strong></summary> <br>
+
+Feature/View | Strategy | Technologies | Stored Data|
+-- | -- | -- | ---|
+Profile View | Stores full product history in Hive (posted, rented, bought). Enables offline access and fallback rendering. | Hive (NoSQL) | Product lists as JSON
+ProductDetail (Profile View) | Product data is stored in Hive to ensure accessibility even if internet connection is lost during navigation. | Hive | Product details
+NearbyProductsMap | Products fetched from Firestore are cached using Hive to support offline display. | Hive | Nearby product list
+LoginPage – Search Timing | Stores timestamp of user search initiation to later calculate total search time. | SharedPreferences | Timestamp (search_start_time)
+LoginPage – Remember Me | Stores email address locally to pre-fill login input on next session. | SharedPreferences | Email string (saved_email)
 
 </details>
 
 <details> <summary><strong>Caching Strategy</strong></summary> <br>
 
+Feature | Strategy | Technologies | Policy|
+-- | -- | -- | ------|
+NearbyProductsMap – Marker Icons | Custom icons are cached in-memory using a temporary map to avoid regenerating image descriptors repeatedly. | In-memory cache (Map) | Manual eviction on reload
+NearbyProductsMap – Product Images | Images are downloaded and cached locally using Flutter Cache Manager. | Flutter Cache Manager | Disk cache with expiration
+Profile View – Product Lists | Product data is stored in Hive after initial fetch. | Hive | Manual overwrite per fetch
+Profile View – LRU Cache | Stores recent product summaries in a custom LRU cache to limit memory footprint. | LinkedHashMap (manual LRU) | Auto-eviction of least used
+Product Images (Map and Profile) | Cached both in memory and on disk to ensure availability during offline use. | Flutter Cache Manager | Memory + Disk with expiration
+
 </details>
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
 
-</details>
+Feature / View | Strategy Type | Description | Benefit|
+-- | -- | -- | -- |
+NearbyProductsMap | Future + async/await | Loads product data and icons asynchronously to avoid blocking UI during map rendering. | Improves scroll and zoom performance.
+Repository Services | Future + async/await + .then/.catchError | All service-level calls to Firestore and APIs are non-blocking and handled safely. | Keeps business logic robust and responsive.
+LoginPage – Search Tracking | Async call to SharedPreferences for reading and writing search timing data. | Prevents blocking UI on login tracking operations.
+Profile View | Future + async/await | Fetches and caches multiple product lists concurrently. | Reduces load time for profile screen.
+Connectivity Listener | StreamSubscription | Reacts to network changes in real time to trigger UI updates. | Seamless offline/online transition.
+Accept/Reject Offers (Profile Detail) | Async methods | All offer-handling logic (rent/bid) is processed asynchronously to ensure responsiveness. | Avoids UI freezing during transaction updates.
 
+</details>
 
 ## Nicolas Riveros
 
