@@ -311,8 +311,8 @@ Business questions to implement
 
 | Business Question | Type | Rationale |Sprint |
 |-------------------|------|-----------|-----------|
-| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? | 3 | Posting a product is one of the core features. Measuring its usage frequency helps determine whether it needs UX improvements or better visibility. |2|
-| Given the data recompiled from the marketplace, which materials/type of materials are being sold the most? | 4 | Posting a product includes selecting a category and type. Analyzing this data reveals trends in what users post, helping inform marketing strategies and partnerships. |3|
+| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? | 3 | Posting a product is one of the core features. Measuring its usage frequency helps determine whether it needs UX improvements or better visibility. |4|
+| Given the data recompiled from the marketplace, which materials/type of materials are being sold the most? | 4 | Posting a product includes selecting a category and type. Analyzing this data reveals trends in what users post, helping inform marketing strategies and partnerships. |4|
 
 ### Homepage / ProductList - Natalia Ricaurte
 
@@ -410,12 +410,13 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 
 <details> <summary><strong>Local Storage Strategy</strong></summary> <br>
 
-| Feature/View       | Strategy                                                                                                                          | Technologies               | Stored Data                         |
-|--------------------|-----------------------------------------------------------------------------------------------------------------------------------|---------------------------|-----------------------------------|
-| Post Product       | If offline when posting a product, data including image is saved locally using SQLite/Hive. This enables retry uploading later.  | SQLite / Hive             | Pending products and images       |
-| Earn List          | Product list fetched from Firestore is cached locally in Hive for offline access and faster loading.                             | Hive                      | Cached product list (JSON)         |
-| Search History Cache | User search terms are saved locally with timestamps using SQLite to enable quick suggestions and search trends analysis.        | SQLite (sqflite package)  | Search terms with timestamps       |
-| Image Caching      | Product images are cached using `cached_network_image` package for offline viewing and faster load times. Prefetch is used to enhance UX. | cached_network_image       | Cached images                     |
+| Feature/View                      | Strategy                                                                                                                     | Technologies                      | Stored Data / Purpose                                          |
+|---------------------------------|------------------------------------------------------------------------------------------------------------------------------|---------------------------------|---------------------------------------------------------------|
+| **Earn Screen - Product Caching** | On successful Firestore fetch, product data is saved locally using Hive. When offline, cached products are loaded from Hive to allow offline browsing. A red banner informs the user they are viewing offline data. | Hive (NoSQL local DB), connectivity_plus | Product list cached as JSON maps for offline access            |
+| **Sell Product Detail & Earn Screen - Image Caching** | Product images are loaded using `CachedNetworkImage`, which caches images on disk. This allows displaying images even when offline, improving UX continuity. | cached_network_image             | Cached product images stored on device for offline viewing    |
+| **Post Product - Offline Save**  | When posting a product without internet connectivity, product details and image are saved locally (Hive/SQLite). Once connection is restored, uploads are retried automatically. | Hive/SQLite, connectivity_plus  | Pending product data and images saved locally for deferred upload |
+| **Earn Screen - Search History Cache** | Search terms entered by the user are saved with timestamps in a local SQLite database. This enables quick search suggestions and trend analysis, enhancing user experience. | SQLite via sqflite              | Search terms with timestamps stored locally for suggestion and analytics |
+
 
 </details>
 
