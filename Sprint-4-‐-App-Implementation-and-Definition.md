@@ -283,7 +283,6 @@ All views are protected to eventual connectivity events.
 * Auth: Login and Register of the APP -> Sprint 2
 * Profile: Capability to see the logged profile and being able to log off. -> Sprint 3
 * HomePage: ---- -> Sprint 4
-
 </details>
 
 ## Pablo Méndez 
