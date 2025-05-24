@@ -367,6 +367,21 @@ The optimization refactors the paginated product list management by replacing th
 
 _**Profiling  After Micro-optimization**_
 
+![image](https://github.com/user-attachments/assets/875e5b28-e3c2-4c65-8eeb-63384465618a)
+
+After applying the optimization, the memory profiling shows a noticeable reduction in both transient allocations and total bytes allocated compared to previous runs. Persistent memory usage remains stable, indicating efficient long-term resource management. The decrease in transient objects, especially in smaller memory chunks like 16 and 32 bytes, suggests fewer temporary objects are created during UI updates. This improvement reflects more efficient widget rebuilds and reduced pressure on the garbage collector, leading to enhanced memory performance and smoother app operation during pagination and list interactions.
+
+![image](https://github.com/user-attachments/assets/bb34672e-60f5-49ab-a269-907775ef5f2d)
+
+The Core Animation profiling after optimization reveals a slight reduction in total duration, particularly in the commit and prepare phases, indicating more efficient UI update cycles. The average duration per event remains stable, while the reduced total number of events suggests fewer layout recalculations and rendering passes. This improvement aligns with the goal of minimizing unnecessary widget rebuilds, resulting in a more efficient rendering pipeline and smoother user interface performance during scrolling and pagination interactions.
+
+![image](https://github.com/user-attachments/assets/c2944dfe-db6d-4f36-8296-34d8d29a8427)
+
+The GPU profiling after optimization shows a reduction in total GPU activity, with Fragment processing time decreasing to 6.54 seconds and Vertex processing time to 1.88 seconds. The latency from CPU to GPU remains low, indicating efficient communication. These improvements reflect a lighter rendering workload, likely due to fewer redundant redraws and more efficient widget updates during scrolling and pagination, resulting in smoother graphical performance and reduced GPU strain.
+
+![image](https://github.com/user-attachments/assets/f0c2565d-138d-4064-a99f-d109525ddfb4)
+
+The Time Profiler shows a notable decrease in CPU time spent on the main thread and Flutter's rasterizer, indicating improved efficiency in rendering and frame processing. The time dedicated to layout, drawing, and rendering tasks is reduced, which suggests fewer unnecessary widget rebuilds and optimized UI update cycles during scrolling and pagination. Overall, the profile confirms that using ValueNotifier to manage the paginated list has effectively decreased the CPU overhead and enhanced the app's responsiveness.
 
 ## Kotlin - Android
 There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
