@@ -278,24 +278,26 @@ This approach caused continuous widget rebuilds even while the user was still ty
 
 _**Profiling  Before Micro-optimization**_
 
-![image](https://github.com/user-attachments/assets/0be3c656-469f-4395-b60d-54dbdf4d48d4)
+![image](https://github.com/user-attachments/assets/895b357c-ce5d-4c03-9c98-3cdff7577cbb)
+
 For the profiling we use the CPU Profiler, Core Animation Activity, Time Profiler, Allocations, and GPU.
 
 
-![image](https://github.com/user-attachments/assets/8af37162-560a-46e1-9c80-6f8b5a975c1c)
+![image](https://github.com/user-attachments/assets/895b357c-ce5d-4c03-9c98-3cdff7577cbb)
+
 The memory profiling data shows that the app is allocating over 1.01 GiB in total, with approximately 143 MiB of persistent allocations. The transient allocations are very high (over 4.6 million), indicating a lot of temporary objects being created during the search interaction. Most of these allocations are likely small in size (common sizes include 16, 32, and 48 bytes), which is typical when the UI rebuilds happen frequently and filtering logic runs on every keystroke.
 
 Such a pattern suggests that every time the user types or modifies the search term, the app triggers multiple widget rebuilds and runs filtering and sorting logic repeatedly without any throttling. This generates a large number of ephemeral objects, which can strain the heap and increase garbage collection overhead, ultimately affecting CPU usage and battery life.
 
-![image](https://github.com/user-attachments/assets/842fe33a-0b35-421a-adea-847d76987051)
+![image](https://github.com/user-attachments/assets/42b8dabd-dfe6-4315-b337-05753f89d535)
 
 The Core Animation profiling shows that the app spends significant time in the layout and display phases, with frequent and sometimes costly recalculations and rendering events. The high number of layout events and their occasional spikes indicate that the UI is being rebuilt excessively, likely due to frequent state changes such as continuous calls to setState during user input. This leads to increased processing time and potential frame rendering delays. These results highlight the need for micro-optimizations like debouncing input and minimizing unnecessary widget rebuilds to reduce the frequency and cost of layout and display operations, ultimately improving app performance and responsiveness.
 
-![image](https://github.com/user-attachments/assets/f9959a0a-d977-4a2b-8976-db5e8f98c4ed)
+![image](https://github.com/user-attachments/assets/73cda0db-b34d-483a-aae4-09963692fc3d)
 
 The GPU profiling data shows that fragment processing dominates the GPU workload, accounting for the majority of the total 16.37 seconds, with the app (Runner) and system (backboardd) both contributing significantly. Vertex processing is much less intensive but still noticeable, with similar contributions from both the app and system. Compute operations consume a minimal amount of time. The average CPU to GPU latency is relatively low but highlights the GPU as a key area for optimization, especially in fragment shader processing. These results suggest that reducing excessive fragment workload—likely caused by frequent redraws and layout recalculations—could improve rendering efficiency and overall app performance.
 
-![image](https://github.com/user-attachments/assets/1f0447c7-987a-40e1-95b8-500d6fb7c304)
+![image](https://github.com/user-attachments/assets/9ff1d545-e438-4dc7-8c90-d5c5a556b192)
 
 The Time Profiler analysis reveals that a significant portion of CPU time is spent within the main thread of the Runner process, especially inside the Core Foundation run loop and message handling system. The heavy presence of calls like __CFRunLoopRun, __CFRunLoopDoSources0, and runloopSourceCallback indicates that the app is frequently processing events and timers, which may be triggered by UI updates or asynchronous tasks. A notable amount of time is also dedicated to the Flutter rasterizer, which handles rendering frames on the UI thread. This profile suggests that optimizing event handling and reducing unnecessary UI rebuilds (for example, via debouncing input or minimizing setState calls) could lower CPU usage and improve app responsiveness.
 
