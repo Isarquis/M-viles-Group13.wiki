@@ -91,29 +91,29 @@ _**Code Before Micro-optimization**_
 
 In the original implementation of the LoginPage, the “Remember me” checkbox was managed using a setState() call. Each time the checkbox was toggled, the entire widget subtree was rebuilt, even though the only state change was a single boolean value. This approach introduced unnecessary widget rebuilds and layout recalculations during minor UI interactions. 
 
-<img src="https://github.com/user-attachments/assets/a046adf0-9e77-467b-b51a-d2e646f0b8ce" width=“400"/>
+<img src="https://github.com/user-attachments/assets/a046adf0-9e77-467b-b51a-d2e646f0b8ce" width="400"/>
 
 Such use of setState() for localized changes increases CPU usage and affects performance consistency.
 
 _**Profiling  Before Micro-optimization**_
 
-<img src="https://github.com/user-attachments/assets/fd28ec3b-72d7-42af-9fcf-d5b1bc998259" width=“400"/>
+<img src="https://github.com/user-attachments/assets/fd28ec3b-72d7-42af-9fcf-d5b1bc998259" width="400"/>
 
 The profiling results for the original LoginPage showed over 4.1 million object allocations, with 180,752 persistent instances consuming around 142.5 MiB of memory. A large portion of these were small, short-lived allocations triggered by minor UI updates—most notably, toggling the “Remember me” checkbox. Since this was managed through setState(), it caused unnecessary full widget rebuilds for a single boolean change.
 
-<img src="https://github.com/user-attachments/assets/1f2a4e67-c4b1-4f54-b3e8-16d4258ba529" width=“400"/>
+<img src="https://github.com/user-attachments/assets/1f2a4e67-c4b1-4f54-b3e8-16d4258ba529" width="400"/>
 
 The Leaks analysis revealed a single memory leak of 32 bytes originating from Flutter’s dart::PageSpace::AllocatePage function. While this may appear minor in isolation, its presence suggests a potential inefficiency in widget lifecycle handling or memory allocation tied to repeated rebuilds in the login view.
 
-<img src="https://github.com/user-attachments/assets/ff7c8555-708e-46e4-b679-8f0b2353cab5" width=“400"/>
+<img src="https://github.com/user-attachments/assets/ff7c8555-708e-46e4-b679-8f0b2353cab5" width="400"/>
 
 Notably, operations like CFRunLoopRun, drawFrame, and flushPaint dominate the timeline, indicating that UI rendering and event handling were frequently triggered. This level of activity likely stems from repeated setState() calls caused by toggling the checkbox, which forces unnecessary redraws and layout passes.
 
-<img src="https://github.com/user-attachments/assets/d229eb1c-de57-4a5b-b907-8dfa0673d6bc" width=“400"/>
+<img src="https://github.com/user-attachments/assets/d229eb1c-de57-4a5b-b907-8dfa0673d6bc" width="400"/>
 
 The GPU profiling reveals that fragment processing dominated usage, totaling 6.13 seconds, with 2.69 seconds attributed specifically to the Runner. CPU to GPU latency during fragment rendering averaged 1.88 ms, indicating significant rendering delays triggered by simple UI changes like toggling the “Remember me” checkbox. 
 
-<img src="https://github.com/user-attachments/assets/193d81ec-16a2-443f-8cb9-47bdf035f9ec" width=“400"/>
+<img src="https://github.com/user-attachments/assets/193d81ec-16a2-443f-8cb9-47bdf035f9ec" width="400"/>
 
 The Core Animation Activity analysis shows a high frequency of layout and commit operations, with over 20,364 recorded commits and nearly 1,447 layout recalculations. The layout phase alone consumed 130.98 ms with an average duration of 90.52 μs, indicating excessive UI rebuilding.
 
@@ -134,23 +134,25 @@ In the optimized LoginPage, the “Remember me” checkbox was refactored using 
 
 _**Profiling  After Micro-optimization**_
 
-<img src="https://github.com/user-attachments/assets/be2a898f-f112-4c1e-90ac-3bf9c2883ec5" width=“400"/>
+
+<img src="https://github.com/user-attachments/assets/be2a898f-f112-4c1e-90ac-3bf9c2883ec5" width="400"/>
 
 After the introduction of ValueNotifier for managing the checkbox state, the profiling reveals a slight improvement in memory efficiency. The total number of allocations decreased from over 4.17 million to approximately 1.94 million, reflecting a 53% reduction in transient allocations. 
 
-<img src="https://github.com/user-attachments/assets/6d8e4f53-e583-4acb-b373-78482684af4a" width=“400"/>
+<img src="https://github.com/user-attachments/assets/6d8e4f53-e583-4acb-b373-78482684af4a" width="400"/>
 
 Although micro-optimization with ValueNotifier significantly reduced CPU and GPU load, memory leak analysis shows a slight increase in the number and variety of leaked objects. This suggests that while rendering efficiency has improved, retaining some network and framework objects such as CFNetwork and grps.
 
-<img src="https://github.com/user-attachments/assets/d222fcd0-3695-42fb-b4dd-8f7860f9c9f2" width=“400"/>
+<img src="https://github.com/user-attachments/assets/d222fcd0-3695-42fb-b4dd-8f7860f9c9f2" width="400"/>
 
 Unlike the previous profile, which showed constant synchronous spikes in the main thread (UI Thread) and the Raster Thread, this new visualization shows a lower frequency of intense interruptions in rendering and event handling tasks. Although functions such as CFRunLoopRun and fml::MessageLoopDarwin::Run are still present, their relative weight has decreased and is better balanced.
 
-<img src="https://github.com/user-attachments/assets/034542dc-a4be-4a6e-980e-6361ea9a8f29" width=“400"/>
+<img src="https://github.com/user-attachments/assets/034542dc-a4be-4a6e-980e-6361ea9a8f29" width="400"/>
 
 The total fragment processing time has decreased slightly to 5.65 seconds. Additionally, the CPU-to-GPU latency for fragment and vertex tasks for Runner remains below 1 ms, indicating a more efficient rendering response. Together, this suggests that the elimination of unnecessary setState() calls and the adoption of ValueNotifier have reduced the number of unnecessary calls.
 
-<img src="https://github.com/user-attachments/assets/a9974c6f-1828-42be-a2f9-5eda9ca62ec7" width=“400"/>
+
+<img src="https://github.com/user-attachments/assets/a9974c6f-1828-42be-a2f9-5eda9ca62ec7" width="400"/>
 
 Indicates an overall improvement in rendering efficiency, with the total number of render events dropping from over 20,000 to 17,848, reflecting a reduction in unnecessary visual updates. Although the average layout phase duration increased slightly to 103.11 μs,
 
