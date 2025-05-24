@@ -440,6 +440,15 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 </details>
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+
+| Feature / View          | Strategy Type                      | Description                                                                                       | Benefit                                                  |
+|------------------------|----------------------------------|-------------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| **Earn Screen**         | Future + async/await              | Maneja la carga inicial y paginación de productos, lectura y escritura en Hive y llamadas a Firestore de forma asíncrona. | Mantiene la UI responsiva durante carga y actualizaciones. |
+| **Earn Screen - Scroll**| Listener + setState               | Usa ScrollController para detectar cuándo cargar más productos (paginación infinita) y actualizar UI. | Permite carga incremental sin bloquear la UI.            |
+| **Earn Screen - Connectivity** | StreamSubscription (connectivity_plus) | Escucha en tiempo real los cambios en la conexión a internet y actualiza la UI para mostrar o ocultar el banner offline, además de recargar datos cuando se recupera la conexión. | Permite reacción inmediata a cambios de conectividad, mejorando experiencia usuario. |
+| **Post Product Screen** | Future + async/await + Timer      | Maneja la subida de productos, validaciones y debounce con temporizador para evitar envíos múltiples rápidos. | Evita múltiples posts simultáneos y mejora experiencia UX. |
+| **Post Product Screen** | Future con manejo de excepciones  | Captura errores de conectividad y almacenamiento local para manejar reintentos offline.         | Proporciona manejo robusto de errores para carga offline. |
+
 </details>
 
 
