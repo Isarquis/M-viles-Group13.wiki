@@ -337,6 +337,28 @@ This approach caused excessive widget rebuilds even when only a small portion of
 
 _**Profiling  Before Micro-optimization**_
 
+![image](https://github.com/user-attachments/assets/2bc68f61-a4cc-4a7c-ab90-4f287113b8de)
+
+For the profiling we use the CPU Profiler, Core Animation Activity, Time Profiler, Allocations, and GPU.
+
+![image](https://github.com/user-attachments/assets/3c422948-6b5f-41ce-aa7c-d03aa6b5cd9b)
+
+The memory profiling after applying the ValueNotifier optimization shows a further reduction in persistent allocations to about 134 MiB, indicating more efficient memory usage during the scrolling and pagination interaction. The total bytes allocated remain high, but the transient allocations have decreased compared to previous runs, reflecting fewer short-lived objects generated from unnecessary widget rebuilds. This suggests that the use of ValueNotifier successfully minimizes redundant state updates and rebuilds during scroll-driven UI changes, resulting in less memory churn and improved overall memory management. Consequently, the heap pressure is reduced, which should contribute to smoother performance and better app responsiveness under load.
+
+![image](https://github.com/user-attachments/assets/f438fc88-7d2b-47f9-b4f3-3f19535e411b)
+
+The Core Animation profiling after applying the ValueNotifier optimization shows a significant reduction in layout and rendering times. The total duration of layout events dropped to approximately 3.25 ms with an average duration of about 147.65 μs, indicating that layout recalculations are occurring far less frequently and more efficiently. The commit phase dominates the activity, but with much lower total duration compared to previous runs. These improvements reflect the effectiveness of minimizing unnecessary widget rebuilds and state changes during scrolling and pagination, which reduces the strain on the rendering pipeline and results in smoother UI performance and better responsiveness.
+
+![image](https://github.com/user-attachments/assets/6b2ad165-7e49-4157-a261-38ea9615a698)
+
+The GPU profiling after the ValueNotifier optimization reveals a substantial reduction in total GPU time, with fragment processing decreasing to 6.81 seconds and vertex processing to 2.00 seconds. The latency between CPU and GPU also improved, averaging 1.29 ms, reflecting a more efficient rendering pipeline. The significant drop in fragment workload suggests fewer unnecessary redraws and more efficient frame rendering. Additionally, the reduced GPU times for both the app (Runner) and system (backboardd) indicate overall improved graphics performance and smoother animations. These improvements highlight the success of minimizing widget rebuilds and optimizing rendering operations to enhance the app’s visual responsiveness.
+
+![image](https://github.com/user-attachments/assets/eddc329c-2081-4f72-8f21-40de2ec99f10)
+
+The Time Profiler after the ValueNotifier optimization demonstrates a notable improvement in CPU efficiency, with the total main thread duration reduced compared to prior runs. The bulk of CPU time remains concentrated in the Runner process and Core Foundation run loop, but the average duration of layout and rendering phases has decreased significantly. This reduction suggests fewer and more efficient widget rebuilds, confirming that the use of ValueNotifier and ValueListenableBuilder has effectively minimized unnecessary UI updates. Consequently, the app benefits from smoother frame rendering, lower CPU overhead, and enhanced responsiveness during user interactions.
+
+_**Code after Micro-optiization**_
+
 
 ## Kotlin - Android
 There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
