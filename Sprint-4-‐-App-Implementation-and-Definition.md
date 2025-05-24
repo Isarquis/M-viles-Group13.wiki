@@ -809,6 +809,11 @@ Map | Async network status| The app is able to check if network status has chang
 
 <details> <summary><strong>Caching Strategy</strong></summary> <br>
 
+| Feature/View       | Strategy                                                                                                                                                                                                 | Technologies                               | Antipattern Fixed                                                                 | Sprint |
+|--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|-----------------------------------------------------------------------------------|--------|
+| **Profile Data Caching** | Layered caching strategy with **Room DB** for local persistence + **Firestore** real-time updates. Implements auth-triggered cache invalidation and automatic sync on session renewal. Uses `SharedPreferences` for session state tracking. | Room, Firebase Firestore, LiveData/Flow    | Session-based stale data (fixed via logout purge),<br>Network overfetching (cached profiles)        | 3      |
+| **Auth Sync**      | Dual-layer cache invalidation on logout:<br>1. Immediate `SharedPreferences` clearance<br>2. Async Room DB purge<br>3. Firestore connection reset                                                                 | Firebase Auth, Room DB, Coroutines        | Zombie sessions (fixed via chain purge),<br>Cross-user data leakage              | 3      |
+| **Error Handling** | Cache fallback mechanism:<br>- Primary: LiveData from Room<br>- Fallback: Firestore snapshot listeners<br>- Emergency: Local `SharedPreferences` defaults                                               | LiveData, Firestore Snapshot Listeners    | Cache corruption crashes (fixed via layered fallback)                            | 3      |
 </details>
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
