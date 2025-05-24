@@ -278,7 +278,7 @@ This approach caused continuous widget rebuilds even while the user was still ty
 
 _**Profiling  Before Micro-optimization**_
 
-![image](https://github.com/user-attachments/assets/895b357c-ce5d-4c03-9c98-3cdff7577cbb)
+![image](https://github.com/user-attachments/assets/9ec91cf2-730f-4f2b-be2d-2874ceee7d58)
 
 For the profiling we use the CPU Profiler, Core Animation Activity, Time Profiler, Allocations, and GPU.
 
@@ -309,6 +309,21 @@ This code implements a debounce mechanism for the search input in the EarnScreen
 
 _**Profiling  After Micro-optimization**_
 
+![image](https://github.com/user-attachments/assets/984cb6b5-dc68-4517-b12c-7379286c0177)
+
+The memory profiling after optimization shows a significant reduction in transient allocations compared to previous runs, indicating more efficient memory management during live search input. The persistent heap size remains stable around 141 MiB, while the total bytes allocated have decreased, demonstrating fewer short-lived objects generated during user interaction. This improvement reflects the effectiveness of the debounce mechanism, which reduces unnecessary widget rebuilds and filtering operations triggered on every keystroke. Consequently, the application exerts less pressure on the heap and garbage collector, leading to smoother performance and lower memory overhead during search usage.
+
+![image](https://github.com/user-attachments/assets/002b0033-9b5b-4454-b0e7-53a0f05735b9)
+
+The Core Animation profiling after optimization indicates a noticeable reduction in total layout and display duration, with layout time dropping to approximately 544 ms and display time to 145 ms. The average duration per layout and display event has also decreased, reflecting more efficient UI rendering cycles. This improvement is consistent with the debounce optimization, which reduces the frequency of setState calls and thereby minimizes redundant layout recalculations and render passes. As a result, the UI rendering pipeline experiences less strain, leading to smoother animations and better overall app responsiveness during user interactions.
+
+![image](https://github.com/user-attachments/assets/d8fd8a11-87b3-4a49-9d0e-06c27d365ca0)
+
+The GPU profiling after optimization shows a significant reduction in total GPU time, with Fragment processing dropping to 11.25 seconds and Vertex processing to 2.51 seconds. The latency between CPU and GPU has also improved, averaging 1.66 ms overall and showing lower latencies for the Runner process specifically. These improvements indicate more efficient rendering with reduced redundant fragment shader work and optimized vertex processing. The reduction in GPU workload reflects the positive impact of the debounce optimization, which minimizes unnecessary UI redraws and frame computations, resulting in smoother animations and better app performance.
+
+![image](https://github.com/user-attachments/assets/ba20351c-3a8e-457a-a0b4-b2800d22e347)
+
+The Time Profiler reveals that the app’s main thread spends significant time in rendering and UI update cycles, with major contributions from Flutter’s rasterizer and rendering pipeline. The total duration of the main thread has decreased compared to previous runs, indicating improved efficiency in frame construction and layout processing. Notably, the average duration for layout and display phases has reduced, reflecting fewer costly UI rebuilds thanks to the debounce optimization. This leads to smoother interactions and less CPU overhead during user input, confirming the success of the micro-optimization strategy in minimizing unnecessary widget rebuilds and improving overall app responsiveness.
 
 
 ## Kotlin - Android
