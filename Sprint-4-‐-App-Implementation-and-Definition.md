@@ -409,6 +409,14 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 </details>
 
 <details> <summary><strong>Local Storage Strategy</strong></summary> <br>
+
+| Feature/View       | Strategy                                                                                                                          | Technologies               | Stored Data                         |
+|--------------------|-----------------------------------------------------------------------------------------------------------------------------------|---------------------------|-----------------------------------|
+| Post Product       | If offline when posting a product, data including image is saved locally using SQLite/Hive. This enables retry uploading later.  | SQLite / Hive             | Pending products and images       |
+| Earn List          | Product list fetched from Firestore is cached locally in Hive for offline access and faster loading.                             | Hive                      | Cached product list (JSON)         |
+| Search History Cache | User search terms are saved locally with timestamps using SQLite to enable quick suggestions and search trends analysis.        | SQLite (sqflite package)  | Search terms with timestamps       |
+| Image Caching      | Product images are cached using `cached_network_image` package for offline viewing and faster load times. Prefetch is used to enhance UX. | cached_network_image       | Cached images                     |
+
 </details>
 
 <details> <summary><strong>Caching Strategy</strong></summary> <br>
