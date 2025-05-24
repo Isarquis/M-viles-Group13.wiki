@@ -343,7 +343,7 @@ For the profiling we use the CPU Profiler, Core Animation Activity, Time Profile
 
 ![image](https://github.com/user-attachments/assets/3c422948-6b5f-41ce-aa7c-d03aa6b5cd9b)
 
-The memory profiling after applying the ValueNotifier optimization shows a further reduction in persistent allocations to about 134 MiB, indicating more efficient memory usage during the scrolling and pagination interaction. The total bytes allocated remain high, but the transient allocations have decreased compared to previous runs, reflecting fewer short-lived objects generated from unnecessary widget rebuilds. This suggests that the use of ValueNotifier successfully minimizes redundant state updates and rebuilds during scroll-driven UI changes, resulting in less memory churn and improved overall memory management. Consequently, the heap pressure is reduced, which should contribute to smoother performance and better app responsiveness under load.
+The memory profiling shows persistent allocations to about 134 MiB, indicating more efficient memory usage during the scrolling and pagination interaction. The total bytes allocated remain high, but the transient allocations have decreased compared to previous runs, reflecting fewer short-lived objects generated from unnecessary widget rebuilds. This suggests that the use of ValueNotifier successfully minimizes redundant state updates and rebuilds during scroll-driven UI changes, resulting in less memory churn and improved overall memory management. Consequently, the heap pressure is reduced, which should contribute to smoother performance and better app responsiveness under load.
 
 ![image](https://github.com/user-attachments/assets/f438fc88-7d2b-47f9-b4f3-3f19535e411b)
 
