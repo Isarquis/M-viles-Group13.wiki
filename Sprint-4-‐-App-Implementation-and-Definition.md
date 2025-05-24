@@ -340,43 +340,6 @@ Business questions to implement
 
 
 
-# Kotlin APK
-
-# Milestone and issues
-https://github.com/Isarquis/M-viles-Group13/milestones
-
-# Kanban Board
-https://github.com/users/Isarquis/projects/3
-
-# Ethics Video
-## Kotlin - Android
-There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
-![image](https://github.com/user-attachments/assets/fe59b35f-5c49-4e31-8abe-60a71a5d6337)
-
-There is a Jank Frame. The main page takes more than 60ms to load an no products are shown. For solving this issue, the main page has been modified to be the product listing view, which works correctly. 
-![image](https://github.com/user-attachments/assets/a13aa43a-2a06-4511-8c6c-87dbee3b3712)
-
-Average CPU usage is under 5%. However, when opening the map, there is an excesive peak, reaching 48% of usage. It is necessary to optimize the maps functionality by decreasing the times the back is called and the images are fetched, as its seems like products are consulted from the back everytime the map moves. 
-![image](https://github.com/user-attachments/assets/e33cdbb4-7ce2-4133-a354-409b96a4a1d4)
-There are constant garbage collections when a new view is opened. 
-![image](https://github.com/user-attachments/assets/6069b400-beda-44e0-a89c-77b33c0972d5)
-However, the selected area is when the map is opened. As it is seen, the native allocated memory increases, meaning there are many process on the back requesting for storage, which happens because functions like getAllUsers(), and getProductsByUserId() are used, which required more strage than other functionalities. 
-![image](https://github.com/user-attachments/assets/9c352269-7363-4535-8f32-9f74da58a0f9)
-This could be optimized by avoiding the getAllUsers search and filtering users by distance before bringing them from the database. 
-
-Regarding threads, there are different threads with considerable use time, however there is not a significant stack of calls over the threads. 
-![image](https://github.com/user-attachments/assets/8b53dc05-766d-47e5-be26-33ffa127faa2)
-As the image does not show significant information about the thread flow, it is possible to check more detailed. 
-
-For instance, the main thread and the render thread have most of the request and the apps flow
-![image](https://github.com/user-attachments/assets/6d12d521-a3bd-47ce-97f5-3c89c3b4908c)
-
-### Map optimization
-The map calls a getAllUsers, which loads more data than necessary in the app. 
-![image](https://github.com/user-attachments/assets/26a13f20-588f-4c43-aeb8-fd158d737ea4)
-
-This can be modified by filtering the users by distance before bringing the data from the database. By doing this, the native memory allocation will decrease, as well as the CPU usage.
-![image](https://github.com/user-attachments/assets/fdb6c3ff-5606-4701-984a-2a07a0cf6d26)
 
 # Feature and Design Details Overall by Sprint
 
