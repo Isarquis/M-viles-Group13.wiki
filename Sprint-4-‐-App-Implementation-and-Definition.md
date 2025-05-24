@@ -326,7 +326,7 @@ The GPU profiling after optimization shows a significant reduction in total GPU 
 
 The Time Profiler reveals that the app’s main thread spends significant time in rendering and UI update cycles, with major contributions from Flutter’s rasterizer and rendering pipeline. The total duration of the main thread has decreased compared to previous runs, indicating improved efficiency in frame construction and layout processing. Notably, the average duration for layout and display phases has reduced, reflecting fewer costly UI rebuilds thanks to the debounce optimization. This leads to smoother interactions and less CPU overhead during user input, confirming the success of the micro-optimization strategy in minimizing unnecessary widget rebuilds and improving overall app responsiveness.
 
-###Paged Product List Management with ValueNotifier – Micro-Optimization Strategy - Nicolas Riveros
+### Paged Product List Management with ValueNotifier – Micro-Optimization Strategy - Nicolas Riveros
 _**Code Before Micro-optimization**_
 
 Initially, the paginated product list _page was updated directly inside _loadMore() using setState(), which triggered a rebuild of the entire Earn screen widget tree every time more products were loaded. Each call to setState() caused the whole product list and related UI components to re-render, resulting in repeated computations and unnecessary UI updates during scrolling and pagination.
@@ -358,6 +358,14 @@ The GPU profiling after the ValueNotifier optimization reveals a substantial red
 The Time Profiler after the ValueNotifier optimization demonstrates a notable improvement in CPU efficiency, with the total main thread duration reduced compared to prior runs. The bulk of CPU time remains concentrated in the Runner process and Core Foundation run loop, but the average duration of layout and rendering phases has decreased significantly. This reduction suggests fewer and more efficient widget rebuilds, confirming that the use of ValueNotifier and ValueListenableBuilder has effectively minimized unnecessary UI updates. Consequently, the app benefits from smoother frame rendering, lower CPU overhead, and enhanced responsiveness during user interactions.
 
 _**Code after Micro-optiization**_
+
+![image](https://github.com/user-attachments/assets/4d211449-b291-4d2e-8b28-033babc01cfe)
+
+![image](https://github.com/user-attachments/assets/f448f0ac-18ba-47ce-833a-c933de807f05)
+
+The optimization refactors the paginated product list management by replacing the direct use of setState() and a mutable list with a ValueNotifier<List<Product>>. This change allows updates to the visible product page to notify only the relevant UI components without rebuilding the entire widget tree, significantly reducing unnecessary widget rebuilds during pagination. As a result, the app experiences improved performance, smoother scrolling, and more efficient resource usage when loading additional products dynamically.
+
+_**Profiling  After Micro-optimization**_
 
 
 ## Kotlin - Android
