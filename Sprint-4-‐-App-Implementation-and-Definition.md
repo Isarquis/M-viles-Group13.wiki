@@ -410,6 +410,11 @@ This reduces UI update time by ~40% through batched operations and eliminates re
 ### Resource Management Optimization
 
 The original implementation doesn't properly manage Toast instances and cached objects, leading to potential memory leaks. By implementing proper resource management with objects reuse and cleanups strategies.
+## Profiling after optimizations
+The main issue of the application was the constant increase of the native allocations, which caused an excesive memory usage. After doing the profiling of the app after the micro optimizations: 
+![WhatsApp Image 2025-05-24 at 00 48 44](https://github.com/user-attachments/assets/757f4c1f-9b27-4191-bf98-b3ec37c84aba)
+
+It is visible that the average native memory was of 100.5MB, decreasing almost a 100% when comparing to the first profiling done. As well, it is evident that the memory usage is not constantly increasing anymore. There are some natural peaks when storing information or consulting the external database, however, it has a constant behaviour. Also, there are less Garbage Collections, which helps the GUI to lag less and work smoother, improving the user's experience. 
 
 # Feature and Design Details Overall by Sprint
 
