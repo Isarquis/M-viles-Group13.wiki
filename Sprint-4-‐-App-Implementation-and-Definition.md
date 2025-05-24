@@ -85,7 +85,403 @@ Leaks persist, but the pattern repeats less frequently. Although network objects
 
 The implementation of debounce logic reduced the frequency of invocations on these key threads. While CFRunLoopRun and MessageLoopDarwin are still present, their intensity has decreased significantly. Heavy-duty operations like flushPaint and drawFrame are better distributed across worker threads like dispatch_root_queue_drain, start_wqthread, and fml::MessageLoopImpl and are less interrupted by input processing, improving responsiveness and reducing visual jitter during typing.
 
+### ValueNotifier Refactor in LoginPage – Micro-Optimization Strategy - Natalia Ricaurte
 
+_**Code Before Micro-optimization**_
+
+In the original implementation of the LoginPage, the “Remember me” checkbox was managed using a setState() call. Each time the checkbox was toggled, the entire widget subtree was rebuilt, even though the only state change was a single boolean value. This approach introduced unnecessary widget rebuilds and layout recalculations during minor UI interactions. 
+
+<img src="https://github.com/user-attachments/assets/a046adf0-9e77-467b-b51a-d2e646f0b8ce" width=“400"/>
+
+Such use of setState() for localized changes increases CPU usage and affects performance consistency.
+
+_**Profiling  Before Micro-optimization**_
+
+<img src="https://github.com/user-attachments/assets/fd28ec3b-72d7-42af-9fcf-d5b1bc998259" width=“400"/>
+
+The profiling results for the original LoginPage showed over 4.1 million object allocations, with 180,752 persistent instances consuming around 142.5 MiB of memory. A large portion of these were small, short-lived allocations triggered by minor UI updates—most notably, toggling the “Remember me” checkbox. Since this was managed through setState(), it caused unnecessary full widget rebuilds for a single boolean change.
+
+<img src="https://github.com/user-attachments/assets/1f2a4e67-c4b1-4f54-b3e8-16d4258ba529" width=“400"/>
+
+The Leaks analysis revealed a single memory leak of 32 bytes originating from Flutter’s dart::PageSpace::AllocatePage function. While this may appear minor in isolation, its presence suggests a potential inefficiency in widget lifecycle handling or memory allocation tied to repeated rebuilds in the login view.
+
+<img src="https://github.com/user-attachments/assets/ff7c8555-708e-46e4-b679-8f0b2353cab5" width=“400"/>
+
+Notably, operations like CFRunLoopRun, drawFrame, and flushPaint dominate the timeline, indicating that UI rendering and event handling were frequently triggered. This level of activity likely stems from repeated setState() calls caused by toggling the checkbox, which forces unnecessary redraws and layout passes.
+
+<img src="https://github.com/user-attachments/assets/d229eb1c-de57-4a5b-b907-8dfa0673d6bc" width=“400"/>
+
+The GPU profiling reveals that fragment processing dominated usage, totaling 6.13 seconds, with 2.69 seconds attributed specifically to the Runner. CPU to GPU latency during fragment rendering averaged 1.88 ms, indicating significant rendering delays triggered by simple UI changes like toggling the “Remember me” checkbox. 
+
+<img src="https://github.com/user-attachments/assets/193d81ec-16a2-443f-8cb9-47bdf035f9ec" width=“400"/>
+
+The Core Animation Activity analysis shows a high frequency of layout and commit operations, with over 20,364 recorded commits and nearly 1,447 layout recalculations. The layout phase alone consumed 130.98 ms with an average duration of 90.52 μs, indicating excessive UI rebuilding.
+
+_**Micro-Optimization Strategy: ValueNotifier Refactor in LoginPage**_
+
+To reduce unnecessary widget rebuilds, the state handling of the “Remember me” checkbox was refactored using a ValueNotifier instead of setState(). This change allows only the checkbox row to update when toggled, avoiding full widget tree rebuilds.
+
+_**Code after Micro-optiization**_
+
+In the optimized LoginPage, the “Remember me” checkbox was refactored using ValueNotifier and ValueListenableBuilder. This avoids calling setState() and rebuilding the whole widget tree when toggling the checkbox. Instead, only the checkbox row updates, significantly reducing unnecessary layout and rendering operations during minor UI changes.
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/19e84ea1-858b-4895-8e3a-841425701248" width="350"/></td>
+    <td><img src="https://github.com/user-attachments/assets/e602c3a4-9e6c-433e-aeec-2e215aac8a53" width="350"/></td>
+  </tr>
+</table>
+
+_**Profiling  After Micro-optimization**_
+
+<img src="https://github.com/user-attachments/assets/be2a898f-f112-4c1e-90ac-3bf9c2883ec5" width=“400"/>
+
+After the introduction of ValueNotifier for managing the checkbox state, the profiling reveals a slight improvement in memory efficiency. The total number of allocations decreased from over 4.17 million to approximately 1.94 million, reflecting a 53% reduction in transient allocations. 
+
+<img src="https://github.com/user-attachments/assets/6d8e4f53-e583-4acb-b373-78482684af4a" width=“400"/>
+
+Although micro-optimization with ValueNotifier significantly reduced CPU and GPU load, memory leak analysis shows a slight increase in the number and variety of leaked objects. This suggests that while rendering efficiency has improved, retaining some network and framework objects such as CFNetwork and grps.
+
+<img src="https://github.com/user-attachments/assets/d222fcd0-3695-42fb-b4dd-8f7860f9c9f2" width=“400"/>
+
+Unlike the previous profile, which showed constant synchronous spikes in the main thread (UI Thread) and the Raster Thread, this new visualization shows a lower frequency of intense interruptions in rendering and event handling tasks. Although functions such as CFRunLoopRun and fml::MessageLoopDarwin::Run are still present, their relative weight has decreased and is better balanced.
+
+<img src="https://github.com/user-attachments/assets/034542dc-a4be-4a6e-980e-6361ea9a8f29" width=“400"/>
+
+The total fragment processing time has decreased slightly to 5.65 seconds. Additionally, the CPU-to-GPU latency for fragment and vertex tasks for Runner remains below 1 ms, indicating a more efficient rendering response. Together, this suggests that the elimination of unnecessary setState() calls and the adoption of ValueNotifier have reduced the number of unnecessary calls.
+
+<img src="https://github.com/user-attachments/assets/a9974c6f-1828-42be-a2f9-5eda9ca62ec7" width=“400"/>
+
+Indicates an overall improvement in rendering efficiency, with the total number of render events dropping from over 20,000 to 17,848, reflecting a reduction in unnecessary visual updates. Although the average layout phase duration increased slightly to 103.11 μs,
+
+
+
+## Kotlin - Android
+There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
+![image](https://github.com/user-attachments/assets/fe59b35f-5c49-4e31-8abe-60a71a5d6337)
+
+There is a Jank Frame. The main page takes more than 60ms to load an no products are shown. For solving this issue, the main page has been modified to be the product listing view, which works correctly. 
+![image](https://github.com/user-attachments/assets/a13aa43a-2a06-4511-8c6c-87dbee3b3712)
+
+Average CPU usage is under 5%. However, when opening the map, there is an excesive peak, reaching 48% of usage. It is necessary to optimize the maps functionality by decreasing the times the back is called and the images are fetched, as its seems like products are consulted from the back everytime the map moves. 
+![image](https://github.com/user-attachments/assets/e33cdbb4-7ce2-4133-a354-409b96a4a1d4)
+There are constant garbage collections when a new view is opened. 
+![image](https://github.com/user-attachments/assets/6069b400-beda-44e0-a89c-77b33c0972d5)
+However, the selected area is when the map is opened. As it is seen, the native allocated memory increases, meaning there are many process on the back requesting for storage, which happens because functions like getAllUsers(), and getProductsByUserId() are used, which required more strage than other functionalities. 
+![image](https://github.com/user-attachments/assets/9c352269-7363-4535-8f32-9f74da58a0f9)
+This could be optimized by avoiding the getAllUsers search and filtering users by distance before bringing them from the database. 
+
+Regarding threads, there are different threads with considerable use time, however there is not a significant stack of calls over the threads. 
+![image](https://github.com/user-attachments/assets/8b53dc05-766d-47e5-be26-33ffa127faa2)
+As the image does not show significant information about the thread flow, it is possible to check more detailed. 
+
+For instance, the main thread and the render thread have most of the request and the apps flow
+![image](https://github.com/user-attachments/assets/6d12d521-a3bd-47ce-97f5-3c89c3b4908c)
+
+### Map optimization
+The map calls a getAllUsers, which loads more data than necessary in the app. 
+![image](https://github.com/user-attachments/assets/26a13f20-588f-4c43-aeb8-fd158d737ea4)
+
+This can be modified by filtering the users by distance before bringing the data from the database. By doing this, the native memory allocation will decrease, as well as the CPU usage.
+![image](https://github.com/user-attachments/assets/fdb6c3ff-5606-4701-984a-2a07a0cf6d26)
+
+# Feature and Design Details Overall by Sprint
+
+## Natalia Ricaurte
+<details>
+<summary><strong>Features Delivered</strong></summary>
+
+Views:
+
+* Product list
+* Log In 
+* Register
+* Home page
+
+| Feature | Description | Sprint |
+|--------|-------------|--------|
+| **Product Browsing View (ProductList)** | Basic screen to display products with filters by type and category. | 2 |
+| **Custom Search Bar** | Text-based search bar with real-time results and product suggestions. | 2 |
+| **Search Filtering + Category Dropdown** | Enables users to refine results by type (Buy/Rent) and subject. | 2 |
+| **Login with Firebase Authentication** | Authenticates users using email/password. Includes error handling and form validation. | 3 |
+| **“Remember Me” using SharedPreferences** | Locally saves email after login if checkbox is selected. Auto-fills input next time. | 3 |
+| **Register View with Image Picker** | Allows users to register, select gender, input info, and upload a profile photo. | 3 |
+| **Connectivity Feedback in Login/Register** | Displays AlertDialog if no connection is detected before authentication. | 3 |
+| **Connectivity Feedback in ProductList** | Shows offline banner and avoids Firestore call if no internet. | 3 |
+| **Validation Feedback** | Form fields provide real-time validation with custom error messages. | 3 |
+| **Homepage with “Recently Added” Products** | Loads products from Firestore or Hive (offline). Displays 5 newest items. | 4 |
+| **Recommended Products (LRU-based)** | Matches top search terms to product titles using LRU cache and shows them. | 4 |
+| **Firestore + Hive Local Caching** | Stores products locally and retrieves them offline using `offline_products` box. | 4 |
+| **Offline State Banner (Homepage)** | Red banner appears if connectivity is lost and fallback content is shown. | 4 |
+| **Search History with SQLite + Backup File** | Saves each query in a local SQL table and as a `.txt` file. | 4 |
+| **SearchBar Async Integration** | Uses `Future`/`await` to avoid UI freezes when querying Firestore or SQLite. | 4 |
+| **Connectivity Stream Handling** | Uses `StreamSubscription` to dynamically update app state on connectivity changes. | 4 |
+
+</details>
+
+## David Zamora
+
+<details> <summary><strong>Features Delivered</strong></summary> <br>
+
+</details>
+
+
+## Nicolas Riveros
+
+<details> <summary><strong>Features Delivered</strong></summary> <br>
+
+</details>
+
+## Isabella Sarquis 
+
+<details> <summary><strong>Features Delivered</strong></summary> <br>
+
+* Map: Find close products to your location -> Sprint 2
+* Product listing: Show products with their price, image and description. Filtering can be done by type of action (buy, rent, earn) -> Sprint 3
+* Create product: Post product name and description -> Sprint 3 
+* Create product: Post a product with its image, description, price, type and category. -> Sprint 4
+* Optimize map feature: Reduce allocated memory and CPU usage -> Sprint 4
+All views are protected to eventual connectivity events. 
+</details>
+
+## Pablo Peñaranda
+
+<details> <summary><strong>Features Delivered</strong></summary> <br>
+
+</details>
+
+## Pablo Méndez 
+
+<details> <summary><strong>Features Delivered</strong></summary> <br>
+
+</details>
+
+
+
+# Business Questions by Sprint
+
+### Product detail, transactions - David Zamora
+
+| Business Question | Type | Rationale | Sprint |
+|-------------------|------|-----------|-----------|
+| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?| 3 | From this screen, we can track how often users interact with "Rent", "Buy Now", or "Place a Bid" options.|2|
+| What is the most popular price range for different academic materials? | 4 | Understanding popular price ranges allows distributors or sellers to price items competitively and design better promotions. |3|
+
+
+### PostProduct - Nicolas Riveros Velandia
+
+Business questions to implement
+
+| Business Question | Type | Rationale |Sprint |
+|-------------------|------|-----------|-----------|
+| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? | 3 | Posting a product is one of the core features. Measuring its usage frequency helps determine whether it needs UX improvements or better visibility. |2|
+| Given the data recompiled from the marketplace, which materials/type of materials are being sold the most? | 4 | Posting a product includes selecting a category and type. Analyzing this data reveals trends in what users post, helping inform marketing strategies and partnerships. |3|
+
+### Homepage / ProductList - Natalia Ricaurte
+
+| Business Question | Type | Rationale |Sprint |
+|-------------------|------|-----------|-----------|
+| How does the app handle multiple users searching for the same material simultaneously?  | 1 | Evaluates system scalability when users use search and filter features in the ProductList screen.     |2|
+| How easy was it for you to find the product you were looking for? Did it take more than 5 seconds?          | 2 | Measures efficiency of search/filtering mechanisms inside the ProductList screen to identify UX improvements.     |3|
+| What is the ratio of views/transactions for each feature?        | 3 | Helps detect features with high traffic but low conversions, signaling possible UX or trust issues.     |4|
+
+### Authentication - Pablo Peñaranda
+
+| Business Question | Type | Rationale |Sprint |
+|-------------------|------|-----------|----------|
+|  How does the system handle 100+ concurrent login attempts while maintaining sub-second response times? | 1 | Tests whether coroutine threading and Firebase Auth can sustain performance during traffic spikes without degrading local SharedPreferences caching efficiency.|2|
+| What percentage of users abandon the registration flow when encountering >2 form validation errors? | 2 | FMeasures UX friction caused by validation design, identifying if error messaging or validation sequencing drives user dropouts.|3|
+
+### ListingProducts - Isabella Sarquis Buitrago
+
+Business questions to implement
+
+| Business Question | Type | Rationale |Sprint |
+|-------------------|------|-----------|----------|
+| Where do users spend the most time within the app, and how can we optimize these sections for better engagement?| 5 | With the analytics pipeline and the implementation of the session class, the time spent in each feature can be timed. |2|
+| Which listing attributes (images, descriptions, seller rating) impact purchase decisions the most? | 5 | When listing a product, clicks can be measured in each feature of the product, making possible to understand what attibute is more valuable for the buyer.|3|
+
+
+#  Strategies
+
+## Natalia Ricaurte
+
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
+
+Feature/View | Strategy | Technologies | Antipattern Fixed | 
+-- | -- | -- | --|
+Login| Before attempting login, the app checks for internet using connectivity_plus. If offline, it blocks the request, shows a CircularProgressIndicator during processing, and then presents a clean AlertDialog explaining the issue. Technical exception traces are caught and hidden from the user. | connectivity_plus, try-catch, AlertDialog,<br>CircularProgressIndicator | MET (Message with Exception Trace)
+ProductList | The app checks connectivity before querying Firestore. If offline, it skips the network call and loads product data from local Hive storage (offline_products). A red banner ("You are offline. Showing stored products.") is displayed. | connectivity_plus, Hive, offline banner UI | NIM (Non-Informative Message), SPN (Stuck Progress Notification)
+Homepage (Recently Added) | The _loadProducts() method now stores Firestore data in Hive. On launch, the app checks for connectivity: if offline, it loads from cache using _loadCachedProducts() and sets _isOffline = true, triggering a user-visible warning. | Hive, connectivity_plus, conditional UI rendering | NNPPA (No Notification for Failed Action)
+Image Loading | Product images are cached automatically by cached_network_image, allowing them to be shown offline if previously viewed. This improves visual continuity even with limited connectivity. | cached_network_image | NIM (Visual delay due to uncached image)
+</details>
+
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
+
+Feature/View | Strategy | Technologies | Stored Data|
+-- | -- | -- | ---|
+LoginPage – Remember Me | Stores the last email entered using SharedPreferences when the "Remember Me" checkbox is selected. Prefills email field on next login. | SharedPreferences(Key/Value store) | Email string (saved_email)
+Homepage – Product Caching | On successful Firestore fetch, product objects are stored in the Hivebox offline_products. On offline access, _loadCachedProducts()reads this local data. | Hive (NoSQL local DB) | Product list (as JSON maps)
+SearchBar – Search History | Saves each search term with a timestamp in a local SQLite database, enabling search suggestions and trend analysis. | SQLite via sqflite | Search terms with timestamps
+SearchBar – Backup File | As a backup, each search term is also appended to a local .txt file using Dart's FileSystem API, ensuring redundancy. | dart:io (plain text file) | List of search terms (one per line)
+</details>
+
+
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+
+Feature | Strategy | Technologies | Policy|
+-- | -- | -- | ------|
+Product Images | Images loaded via network are automatically stored in memory and on disk for future reuse. Memory cache is faster but volatile; disk cache persists between sessions. | cached_network_image | Memory + disk cache with LRU eviction
+Homepage – Product List | Products are cached in Hive after successful Firestore fetch. These are retrieved during offline access, enabling full app navigation without internet. | Hive | Manual overwrite per fetch
+Homepage – Recommended Products | Uses a custom LRUCache implementation (via LinkedHashMap) to store up to 5 most relevant products based on search history. | In-memory LRUCache | Auto-evicts oldest item (LRU) when full
+</details>
+
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+
+Feature / View | Strategy Type | Description | Benefit|
+-- | -- | -- | -- |
+SearchBar | Future + async/await | Handles I/O-bound operations like fetching products, saving search terms, and backups. | Keeps UI responsive during data-heavy tasks.
+LoginPage | Future with handler (.then()/ .catchError()) | Loads and stores user email asynchronously for the "Remember Me" feature. | Separates success/error handling; smooth login experience.
+HomePage | Stream (StreamSubscriptionfor connectivity)| Monitors network status and triggers product refresh or cache fallback. | Enables real-time reaction to connectivity changes.
+HomePage (LRU) | Future, Async recommendation filtering | Filters products using top search terms and stores results in memory. | Provides quick access to relevant items; avoids recomputation.
+_loadCachedProducts() | Future, Async local data loading | Loads product data from Hive cache when offline. | Enables offline navigation and improves startup performance.
+
+</details>
+
+## David Zamora
+
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+
+</details>
+
+
+## Nicolas Riveros
+
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
+</details>
+
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
+</details>
+
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+</details>
+
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+</details>
+
+
+## Isabella Sarquis 
+
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
+
+| Feature/View   | Strategy                                                                                                                                                                                                                                                    | Technologies                                       | Antipattern Fixed                                                                                                  | Sprint |
+|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------|
+| Map            | Map and location data are cached. If there is no Wi-Fi or location access, previously fetched nearby products and users are shown. `Room` is used to store product data, and an LRU cache saves the last known location. Toasts notify users of issues.   | try-catch, Room, LRU cache, Toasts                | NNPPA (No Notification for Failed Action),<br>Lost Content (Firebase unavailable),<br>Map File Embedded Incorrectly | 3      |
+| Product List   | Products are stored locally using `Room`. If there's no network connection, cached products are shown and the user is informed with a toast.                                                                                                                | Room, Toasts                                      | LOS (Lack of Offline Support)                                                                                       | 3      |
+| Create Product | If there's no internet, the user is notified. The product creation request is stored in a local queue and posted automatically once the connection is restored.                                                                                             | Room, Toasts, Offline Queue                        | LOS (Lack of Offline Support),<br>NNPPA (No Notification for Failed Action)                                         | 4      |
+
+
+
+</details>
+
+<details>
+<summary><strong>Local Storage Strategy</strong></summary>
+
+<br>
+
+| Feature/View             | Strategy                                                                                                                                                    | Technologies                          | Stored Data                                        |
+|--------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|---------------------------------------------------|
+| Map / Product Views      | Products and users are cached locally using Room to minimize Firestore queries and ensure offline access across map, listing, and creation features.        | Room (Relational DB)                  | Product and user entities                         |
+| Product List             | Product data is saved locally in Room after fetching from Firestore. On offline access, the app displays this cached data instead of making a network call. | Room (Relational DB)                  | Products                                     |
+| Realm Logging            | App logs and user interactions are saved locally using Realm to support analytics and later analysis (e.g., answering BigQuery questions).                  | Realm (Key/Value + Object DB)         | Interaction logs, navigation events               |
+| Product List Preferences | User preferences such as selected filters, categories, or sorting methods are stored using UserDefaults to personalize product listings.                    | UserDefaults (Key/Value store)        | Last filters used, preferred categories, view history |
+
+</details>
+
+
+
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+
+Feature | Strategy | Technologies | Policy|
+-- | -- | -- | ------|
+Product Images | Images are loaded through caché using a library that makes easier and faster the image loading | Glide | disk cache persists between sessions.
+Location | Location is cached using a datastructure. | LRU| disk cache persists between sessions.
+
+</details>
+
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+
+Feature / View | Strategy Type | Description | Benefit|
+-- | -- | -- | -- |
+Product List | Dispatcher | When loading products, a dispatcher is used to avoid freezing the UI while info is fetched from the databased. |  Everytime products are loaded from the external database, they are copied in the local database. This a extensive process that might take time and freeze the UI if is not done in a corroutine. 
+Map | Dispatcher/Corroutine insde a corroutine | For loading the users and products close to you on the map a corroutine calls another to avoid the UI freezing while showing the close products, updating the local DB and finding the products by user. | Smooth use of the map functionality
+Create Product| Dispatcher| When a product is created, the save action is done in the background to make smoother the user experience and avoiding freezes on the UI | The UI is available for showing process to the user.
+Map | Async network status| The app is able to check if network status has changed through asynchronous callbacks. | Updates the functionality of the app depending on the internet status that is updated concurrently.
+
+
+</details>
+
+
+## Pablo R Santiago Peñaranda
+
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+
+</details>
+
+
+
+## Pablo Méndez 
+
+<details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Local Storage Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Caching Strategy</strong></summary> <br>
+
+</details>
+
+<details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
+
+</details>
+
+
+# Kotlin APK
+
+# Milestone and issues
+https://github.com/Isarquis/M-viles-Group13/milestones
+
+# Kanban Board
+https://github.com/users/Isarquis/projects/3
+
+# Ethics Video
 ## Kotlin - Android
 There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
 ![image](https://github.com/user-attachments/assets/fe59b35f-5c49-4e31-8abe-60a71a5d6337)
