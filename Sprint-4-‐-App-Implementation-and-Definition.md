@@ -11,6 +11,118 @@ Ultimately, UniMarketplace makes it easier and more efficient for students to ex
 # Micro-Optimization and Profiling
 ## Flutter - iOS
 
+### Micro-Optimization of Map Marker Rendering: Reducing CPU Usage by Caching Processed Images  
+David Zamora
+
+_**Code Before Micro-optimization**_
+
+
+This performance issue occurs within the map functionality, where nearby products are displayed to the client using custom markers. Every time the user opens or interacts with the map, the app reloads the product data and attempts to display them visually.
+
+The problem originates in the loadNearbyProducts() method inside the NearbyProductsViewModel. This function is triggered each time the map is loaded or refreshed. During its execution, the app loops through nearby products and generates map markers using the _getProductMarkerIcon method, which downloads, decodes, and renders a custom icon from the product’s image URL on every call. This results in repeated expensive operations, leading to high CPU usage and UI hangs when navigating or reopening the map view.
+
+￼
+![Pasted Graphic 7](https://github.com/user-attachments/assets/fca35b01-8ff0-4321-8668-b5a2654746b6)
+
+
+_**Profiling Before Micro-optimization**_
+
+
+**1. Time Profiler & CPU Usage**  
+
+
+To evaluate the performance bottlenecks associated with rendering custom map icons in the Flutter application, we conducted a set of profiling sessions using Xcode Instruments. The goal was to identify memory usage patterns, CPU load, frame drops, and UI responsiveness issues during the map rendering phase.  
+
+![Pasted Graphic 4](https://github.com/user-attachments/assets/83956948-0bd0-43df-9437-84a2f282b51a)￼
+
+
+**2. Memory Usage (Allocations)**  
+
+
+We used the Allocations instrument to track how memory usage evolved throughout the lifecycle of the screen. Memory allocation sharply increased when the map was loaded, which aligns with the downloading and decoding of image assets used for custom markers.  
+
+The selected timeframe in the image corresponds to the second time the map was opened. Notably, memory increased again, confirming that image processing is repeated rather than reused from a prior session. 
+
+￼
+![Pasted Graphic 8](https://github.com/user-attachments/assets/0488f82c-3a02-47ec-b80d-ce48e58fa78b)
+
+
+**3. Hangs & UI Responsiveness**  
+
+
+During this same period, UI hangs were recorded. Although not critically severe, they are meaningful enough to indicate a delay in user interaction handling. These hangs occurred precisely during the re-opening of the map, suggesting the CPU was again burdened by repeated image decoding tasks.  
+
+![Pasted Graphic 9](https://github.com/user-attachments/assets/7af4b890-ee2d-49ca-bfbf-52325cc8303a)￼
+
+
+**4. Animation Hitches**  
+
+
+Two hitches were captured by the Animation Hitches instrument. One of them exceeded the acceptable latency and was marked with high severity due to a “Pre-Commit(s) latency.” This type of hitch typically points to the rendering pipeline being blocked before committing a frame to the screen.  
+
+
+￼
+![Pasted Graphic 10](https://github.com/user-attachments/assets/633e7500-006b-47b7-bf26-32ef836ae324)
+
+
+**5. CPU Profiler with Symbol Resolution Issues**  
+
+
+A separate CPU Profiler session was captured later, but unfortunately, symbol resolution failed, and all function names appeared as memory addresses (<unknown>). However, this recording is still useful for observing the raw CPU load and the relative weight of operations during map rendering. One of the heaviest frames peaked at over 586 Mc (millions of cycles), suggesting a substantial processing cost at that moment.  
+
+
+￼
+![Pasted Graphic 11](https://github.com/user-attachments/assets/61f3fbe9-c374-4661-b22d-f00f62cb9fff)
+
+
+_**Micro-Optimization Strategy: Caching Processed Images**_  
+
+
+The optimization consists of saving processed custom map icons in memory after their first decoding. When the map is rendered again or the user navigates across it, the app will reuse the cached images instead of decoding and rendering them from scratch. This significantly reduces CPU usage, avoids redundant operations, and improves responsiveness and animation smoothness during scroll or pan actions.
+
+_**Code After Micro-optimization**_
+
+
+In the updated implementation of loadNearbyProducts(), we introduced an in-memory cache using a Map<String, BitmapDescriptor> named iconCache. This cache stores each processed image icon only once per execution of the method.
+
+Before creating a new marker, the code now checks if the icon for a product image already exists in the iconCache. If it does, it reuses it directly. If not, it processes the image and stores the result in the cache. This eliminates redundant decoding and rendering operations within the same map session, significantly reducing CPU usage and improving responsiveness.
+
+![currentlocation!  latitude,](https://github.com/user-attachments/assets/3f67a2c4-6cbf-4001-889f-700c41970fb5)
+￼
+
+_**Profiling After Micro-optimization**_
+
+
+**1. Time Profiler & CPU Usage**  
+
+
+After applying the caching strategy, CPU usage during map rendering remained similar to previous sessions. The processing cycles stayed at roughly the same levels, with no significant reduction in total CPU load observed during map interactions.  
+
+
+**2. Memory Usage (Allocations)**  
+
+
+Memory behavior remained consistent with earlier profiling sessions. Allocations occurred mostly during the initial load phase, but did not show additional growth in repeated interactions with the map.  
+
+**3. Hangs & UI Responsiveness**  
+
+
+**NO UI HANGS** were recorded in this session. Unlike before, all user interactions, including map movement and marker rendering, completed without stalling or freezing the interface.  
+
+![Pasted Graphic 13](https://github.com/user-attachments/assets/9c1da892-7cd3-4d2a-9019-1ffd38f80b9a)
+
+
+**4. Animation Hitches**  
+
+Two animation hitches were still present, including one that exceeded latency thresholds. These were similar in pattern and duration to the previous profiling session, indicating no improvement in this specific metric.  
+
+
+**5. CPU Profiler**  
+
+The CPU Profiler confirmed that processing intensity remained high in key frames. Despite the optimization, the frame with highest CPU load peaked similarly to prior sessions.  
+
+
+
 ### Debounced Input Handling in SearchBar – Micro-Optimization Strategy - Natalia Ricaurte
 
 _**Code Before Micro-optimization**_
