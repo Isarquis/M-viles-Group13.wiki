@@ -256,11 +256,12 @@ Views:
 | **Product Detail Screen** (`SellProductDetail`)   | Shows product images (carousel), title, price, description and seller info. Includes “Sell” button and contact actions (email, call, map).                                |   3    |
 | **Detail ViewModel** (`SellProductDetailViewModel`)| Async fetch of product + owner details from Firestore; exposes loading/error states to the UI.                                                                            |   3    |
 
-| Feature                                           | Description                                                                                                                                                             | Sprint |
-|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------:|
-| **〈New Feature 1〉**                              | 〈Short description of what you built〉                                                                                                                                  |   4    |
-| **〈New Feature 2〉**                              | 〈Short description of what you built〉                                                                                                                                  |   4    |
-| **〈New Feature 3〉**                              | 〈Short description of what you built〉                                                                                                                                  |   4    |
+| Feature                           | Description                                                                                                      | Sprint |
+|---------------------------------|------------------------------------------------------------------------------------------------------------------|:------:|
+| **Infinite Scroll in Earn Screen**      | Implementación de paginación con carga automática de más productos al llegar al final de la lista.               |   4    |
+| **Share Listing from Detail Screen**    | Botón para compartir el enlace y detalles del producto directamente desde la pantalla de detalle.               |   4    |
+| **Sort & Filter Avanzado en Earn Screen** | Filtros de categoría y búsqueda combinados con ordenamientos por precio y fecha para mejorar la experiencia de usuario. |   4    |
+
 
 
 </details>
