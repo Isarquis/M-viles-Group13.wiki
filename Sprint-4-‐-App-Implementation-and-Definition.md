@@ -407,6 +407,13 @@ _loadCachedProducts() | Future, Async local data loading | Loads product data fr
 ## Nicolas Riveros
 
 <details> <summary><strong>Eventual Connectivity Strategy (ECn)</strong></summary> <br>
+
+| Feature/View           | Strategy                                                                                                                                                         | Technologies                        | Antipattern Fixed                                |
+|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------|--------------------------------------------------|
+| **Post Product**        | Before posting a product, connectivity is checked using `connectivity_plus`. If offline, the product is saved locally for later upload. A snackbar informs the user. Automatic retry happens once online. | connectivity_plus, Hive/SQLite, Snackbar | MET (Message with Exception Trace hidden)         |
+| **Earn List**           | When loading the product list, the app checks connectivity. If offline, cached products from Hive are loaded and a red banner notifies the user they are viewing offline data. Online data updates cache for future offline use. | connectivity_plus, Hive, Banner UI | NIM (Non-Informative Message), SPN (Stuck Progress Notification) |
+| **Sell Product Detail** | Product images load via `CachedNetworkImage`, which caches images for offline viewing. A placeholder shows while loading and an icon if the image fails to load. | cached_network_image               | NIM (Visual delay due to uncached image)           |
+
 </details>
 
 <details> <summary><strong>Local Storage Strategy</strong></summary> <br>
