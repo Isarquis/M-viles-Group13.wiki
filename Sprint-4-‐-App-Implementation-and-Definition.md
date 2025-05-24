@@ -357,7 +357,34 @@ Views:
 
 ## David Zamora
 
-<details> <summary><strong>Features Delivered</strong></summary> <br>
+## David Zamora
+<details>
+<summary><strong>Features Delivered</strong></summary>
+
+Views:
+
+* **ProductDetail View (ProductDTable)** – Focused on displaying detailed product info to users.
+* **NearbyProductsMap View** – Displays products located near the user using map markers.
+* **Profile View** – Shows user's data and product lists.
+* **Product Summary for Owner View** – Oriented toward displaying a summary of products from the owner’s perspective, not the buyer's.
+
+| Feature | Description | Sprint |
+|---------|-------------|--------|
+| **Product Detail View with Dynamic Action Buttons** | Built the ProductDetail screen. Buttons shown (Buy, Rent, Bid) depend on the product type. Connected to Firestore to fetch product data and dynamically interact with other team components like the product search list. | 2 |
+| **Shared Preferences for Time Tracking** | Captures the timestamp when a user starts and ends a product search. Stores data in SharedPreferences and calculates search duration for analytics pipeline logging. | 2 |
+| **Nearby Products Map with Google Maps Integration** | Displays product markers based on geolocation. Connected to Google Maps API and loads product data from Firestore. | 3 |
+| **Eventual Connectivity Strategy (Map View)** | Detects internet status before and after loading. If disconnected, displays banners indicating offline mode or outdated content. | 3 |
+| **Flutter Cache Manager for Product Images** | Downloads and caches product images for markers locally using device storage. Leverages the local file system to persist image files for performance and offline support. | 3 |
+| **Local Caching with Hive (Map View)** | Saves fetched product data locally in Hive boxes to enable data persistence and offline support in the map screen. | 3 |
+| **Multithreading with Futures (Map View)** | Uses async/await and Futures to prevent UI blocking during data retrieval and map rendering. | 3 |
+| **Multithreading with Futures (Repository Services)** | Implements async/await logic in service functions to improve responsiveness when interacting with Firestore and APIs. | 3 |
+| **Eventual Connectivity Strategy (Profile View)** | Saves profile and product lists to Hive. Displays offline banner when disconnected. Ensures fallback rendering with possibly outdated data. | 3 |
+| **Reject Rent and Bidding Offers (Profile View)** | Enables product owners to decline incoming rent or bidding offers directly from the profile view. Supports seller-side control over their posted items. | 3 |
+| **LRU Caching for Profile Product Lists** | Implements Least Recently Used eviction for stored product lists in the Profile view, optimizing memory use and local data handling. | 4 |
+| **Eventual Connectivity Strategy (Product Detail in Profile)** | Persists product detail data in local Hive storage. If disconnected, allows viewing last known product state with a warning banner. | 4 |
+| **Accept Rent and Bidding Offers (Profile View)** | Adds functionality to accept incoming rent or bidding offers from the profile view, finalizing transactions. | 4 |
+| **In-memory Icon Caching for Nearby Products** | Stores BitmapDescriptors in a temporary `Map<String, BitmapDescriptor>` cache to avoid redundant icon generation for map markers. Improves performance when rendering nearby product icons near the user's location. | 4 |
+| **Streaming for Connectivity State Updates** | Implements a `StreamSubscription` to dynamically detect and respond to connectivity changes. Used to update UI and inform users of online/offline status in real time. | 4 |
 
 </details>
 
