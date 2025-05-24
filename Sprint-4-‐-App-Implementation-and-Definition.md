@@ -837,6 +837,13 @@ Map | Async network status| The app is able to check if network status has chang
 
 <details> <summary><strong>Multithreading / Concurrency Strategy</strong></summary> <br>
 
+| Feature/View          | Strategy                                                                                                                                                                                                 | Technologies                               | Antipattern Fixed                                                                 | Sprint |
+|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|-----------------------------------------------------------------------------------|--------|
+| **User Registration** | Non-blocking auth flow with **Main dispatcher** coroutine scope. Uses `await()` suspending functions for Firebase ops. Structured concurrency with try/catch error boundaries. UI responsiveness priority. | Kotlin Coroutines, Firebase Auth, LiveData | UI Freeze during registration (coroutine solution),<br>Unhandled async errors    | 3      |
+| **Data Serialization**| Thread-confined HashMap creation in main thread with async Firestore write pattern. Coroutine context switching between Main ↔ IO via `withContext`.                                                    | Dispatchers.IO, HashMap, Firestore         | Background thread UI mutations (fixed via Main dispatcher),<br>Race conditions   | 3      |
+| **Error Handling**    | Structured exception handling:<br>1. Auth exceptions caught in coroutine scope<br>2. Null checks with throw<br>3. Automatic cancellation propagation                                                   | Coroutine Exception Handlers, try/catch   | Silent failures (explicit throws),<br>Unreleased resources on crash              | 3      |
+
+
 </details>
 
 
