@@ -475,8 +475,6 @@ Views:
 </details>
 
 ## David Zamora
-
-## David Zamora
 <details>
 <summary><strong>Features Delivered</strong></summary>
 
