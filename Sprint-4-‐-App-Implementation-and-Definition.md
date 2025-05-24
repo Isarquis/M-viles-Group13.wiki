@@ -805,6 +805,11 @@ Map | Async network status| The app is able to check if network status has chang
 
 <details> <summary><strong>Local Storage Strategy</strong></summary> <br>
 
+| Feature/View       | Strategy                                                                                                                                                                                                 | Technologies               | Antipattern Fixed                                                                 | Sprint |
+|--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|-----------------------------------------------------------------------------------|--------|
+| Shared Preferences | Session persistence implemented using `SharedPreferences` with secure `MODE_PRIVATE`. Stores login state (`is_logged_in`) to maintain authentication status between app sessions. Example code snippet: | SharedPreferences, MODE_PRIVATE | Lost Session State (no persistence),<br>Insecure Local Storage (fixed via private mode) | 3      |
+
+
 </details>
 
 <details> <summary><strong>Caching Strategy</strong></summary> <br>
