@@ -271,7 +271,7 @@ Indicates an overall improvement in rendering efficiency, with the total number 
 ### Debounced Input Handling in Earn Screen Search – Micro-Optimization Strategy - Nicolas Riveros
 _**Code Before Micro-optimization**_
 
-Initially, the search input triggered the filtering and UI update logic directly within the onSubmitted or onChanged callbacks, causing the entire product list widget to rebuild every time the user typed or presionó el botón de búsqueda. Each call to setState() re-evaluated the product list and filtering logic, leading to repeated computations and UI renders during user input.
+Initially, the search input triggered the filtering and UI update logic directly with the onSubmitted or onChanged callbacks, causing the entire product list widget to rebuild every time the user typed or pressed the search button. Each call to setState() re-evaluated the product list and filtering logic, leading to repeated computations and UI renders during user input.
 
 This approach caused continuous widget rebuilds even while the user was still typing or interacting with the search bar, resulting in inefficient CPU and GPU usage, particularly noticeable when filtering a large list of products or loading cached data. The immediate state updates and filtering operations led to unnecessary layout recalculations and redundant rendering passes.
 
@@ -288,7 +288,7 @@ For the profiling we use the CPU Profiler, Core Animation Activity, Time Profile
 
 The memory profiling data shows that the app is allocating over 1.01 GiB in total, with approximately 143 MiB of persistent allocations. The transient allocations are very high (over 4.6 million), indicating a lot of temporary objects being created during the search interaction. Most of these allocations are likely small in size (common sizes include 16, 32, and 48 bytes), which is typical when the UI rebuilds happen frequently and filtering logic runs on every keystroke.
 
-Such a pattern suggests that every time the user types or modifies the search term, the app triggers multiple widget rebuilds and runs filtering and sorting logic repeatedly without any throttling. This generates a large number of ephemeral objects, which can strain the heap and increase garbage collection overhead, ultimately affecting CPU usage and battery life.
+Taking that into account we could identify that every time the user types or modifies the search term, the app triggers multiple widget rebuilds and runs filtering and sorting logic repeatedly without any throttling. This generates a large number of objects, which can strain the heap and increase garbage collection overhead, ultimately affecting CPU usage and battery life.
 
 ![image](https://github.com/user-attachments/assets/42b8dabd-dfe6-4315-b337-05753f89d535)
 
@@ -296,11 +296,11 @@ The Core Animation profiling shows that the app spends significant time in the l
 
 ![image](https://github.com/user-attachments/assets/73cda0db-b34d-483a-aae4-09963692fc3d)
 
-The GPU profiling data shows that fragment processing dominates the GPU workload, accounting for the majority of the total 16.37 seconds, with the app (Runner) and system (backboardd) both contributing significantly. Vertex processing is much less intensive but still noticeable, with similar contributions from both the app and system. Compute operations consume a minimal amount of time. The average CPU to GPU latency is relatively low but highlights the GPU as a key area for optimization, especially in fragment shader processing. These results suggest that reducing excessive fragment workload—likely caused by frequent redraws and layout recalculations—could improve rendering efficiency and overall app performance.
+The GPU profiling data shows that fragment processing dominates the GPU workload, accounting for the majority of the total 16.37 seconds, with the app (Runner) and system (backboardd) both contributing significantly. Vertex processing is much less intensive but still noticeable, with similar contributions from both the app and system. Compute operations consume a minimal amount of time. The average CPU to GPU latency is relatively low but highlights the GPU as a key area for optimization.
 
 ![image](https://github.com/user-attachments/assets/9ff1d545-e438-4dc7-8c90-d5c5a556b192)
 
-The Time Profiler analysis reveals that a significant portion of CPU time is spent within the main thread of the Runner process, especially inside the Core Foundation run loop and message handling system. The heavy presence of calls like __CFRunLoopRun, __CFRunLoopDoSources0, and runloopSourceCallback indicates that the app is frequently processing events and timers, which may be triggered by UI updates or asynchronous tasks. A notable amount of time is also dedicated to the Flutter rasterizer, which handles rendering frames on the UI thread. This profile suggests that optimizing event handling and reducing unnecessary UI rebuilds (for example, via debouncing input or minimizing setState calls) could lower CPU usage and improve app responsiveness.
+The Time Profiler analysis reveals that a significant portion of CPU time is spent within the main thread of the Runner process, especially inside the Core Foundation run loop and message handling system. The heavy presence of calls like __CFRunLoopRun, __CFRunLoopDoSources0, and runloopSourceCallback indicates that the app is frequently processing events and timers, which may be triggered by UI updates or asynchronous tasks. A notable amount of time is also dedicated to the Flutter rasterizer, which handles rendering frames on the UI thread, suggesting that the unnecessary UI rebuilds must be reduced.
 
 _**Code after Micro-optiization**_
 
@@ -316,15 +316,15 @@ The memory profiling after optimization shows a significant reduction in transie
 
 ![image](https://github.com/user-attachments/assets/002b0033-9b5b-4454-b0e7-53a0f05735b9)
 
-The Core Animation profiling after optimization indicates a noticeable reduction in total layout and display duration, with layout time dropping to approximately 544 ms and display time to 145 ms. The average duration per layout and display event has also decreased, reflecting more efficient UI rendering cycles. This improvement is consistent with the debounce optimization, which reduces the frequency of setState calls and thereby minimizes redundant layout recalculations and render passes. As a result, the UI rendering pipeline experiences less strain, leading to smoother animations and better overall app responsiveness during user interactions.
+The Core Animation profiling after optimization indicates a noticeable reduction in total layout and display duration, with layout time dropping to approximately 544 ms and display time to 145 ms. The average duration per layout and display event has also decreased, reflecting more efficient UI rendering cycles.
 
 ![image](https://github.com/user-attachments/assets/d8fd8a11-87b3-4a49-9d0e-06c27d365ca0)
 
-The GPU profiling after optimization shows a significant reduction in total GPU time, with Fragment processing dropping to 11.25 seconds and Vertex processing to 2.51 seconds. The latency between CPU and GPU has also improved, averaging 1.66 ms overall and showing lower latencies for the Runner process specifically. These improvements indicate more efficient rendering with reduced redundant fragment shader work and optimized vertex processing. The reduction in GPU workload reflects the positive impact of the debounce optimization, which minimizes unnecessary UI redraws and frame computations, resulting in smoother animations and better app performance.
+The GPU profiling after optimization shows a significant reduction in total GPU time, with Fragment processing dropping to 11.25 seconds and Vertex processing to 2.51 seconds. The latency between CPU and GPU has also improved, averaging 1.66 ms overall and showing lower latencies for the Runner process specifically, indicating these improvements allow a more efficient rendering.
 
 ![image](https://github.com/user-attachments/assets/ba20351c-3a8e-457a-a0b4-b2800d22e347)
 
-The Time Profiler reveals that the app’s main thread spends significant time in rendering and UI update cycles, with major contributions from Flutter’s rasterizer and rendering pipeline. The total duration of the main thread has decreased compared to previous runs, indicating improved efficiency in frame construction and layout processing. Notably, the average duration for layout and display phases has reduced, reflecting fewer costly UI rebuilds thanks to the debounce optimization. This leads to smoother interactions and less CPU overhead during user input, confirming the success of the micro-optimization strategy in minimizing unnecessary widget rebuilds and improving overall app responsiveness.
+The Time Profiler reveals that the app’s main thread spends significant time in rendering and UI update cycles, with major contributions from Flutter’s rasterizer and rendering pipeline. The total duration of the main thread has decreased compared to previous runs, indicating improved efficiency in frame construction and layout processing. Notably, the average duration for layout and display phases has reduced, reflecting fewer costly UI rebuilds thanks to the debounce optimization.
 
 ### Paged Product List Management with ValueNotifier – Micro-Optimization Strategy - Nicolas Riveros
 _**Code Before Micro-optimization**_
@@ -343,20 +343,20 @@ For the profiling we use the CPU Profiler, Core Animation Activity, Time Profile
 
 ![image](https://github.com/user-attachments/assets/3c422948-6b5f-41ce-aa7c-d03aa6b5cd9b)
 
-The memory profiling shows persistent allocations around 134 MiB, indicating high memory usage during scrolling and pagination interactions. The total bytes allocated remain very high, with a significant number of transient allocations, reflecting many short-lived objects generated from frequent widget rebuilds. This suggests that the current state management approach triggers redundant state updates and excessive widget rebuilds during scroll-driven UI changes, causing considerable memory churn and less efficient memory management. Consequently, heap pressure is elevated, potentially leading to dropped frames and less smooth performance under load.
+The memory profiling shows persistent allocations around 134 MiB, indicating high memory usage during scrolling and pagination interactions. The total bytes allocated remain very high, with a significant number of transient allocations, reflecting many short-lived objects generated from frequent widget rebuilds. This suggests that the current state management approach triggers redundant state updates and excessive widget rebuilds during scroll-driven UI changes, causing considerable memory leaks and less efficient memory management. Consequently, heap pressure is elevated, potentially leading to dropped frames and less smooth performance under load.
 
 ![image](https://github.com/user-attachments/assets/f438fc88-7d2b-47f9-b4f3-3f19535e411b)
 
-The Core Animation profiling before applying the ValueNotifier optimization shows higher layout and rendering times. The total duration of layout events is about 3.25 ms with an average duration near 147.65 μs, but these layout recalculations are more frequent and less efficient compared to optimized runs. The commit phase dominates the activity with a higher total duration. These metrics reflect the impact of unnecessary widget rebuilds and state changes during scrolling and pagination, causing increased strain on the rendering pipeline and resulting in less smooth UI performance and reduced responsiveness.
+The Core Animation profiling before applying the ValueNotifier optimization shows higher layout and rendering times. The total duration of layout events is about 3.25 ms with an average duration near 147.65 μs, but these layout recalculations are more frequent and less efficient compared to optimized runs. The commit phase dominates the activity with a higher total duration. These metrics reflect the impact of unnecessary widget rebuilds and state changes during scrolling and pagination.
 
 ![image](https://github.com/user-attachments/assets/6b2ad165-7e49-4157-a261-38ea9615a698)
 
-The GPU profiling before the ValueNotifier optimization reveals higher total GPU time, with fragment processing lasting about 6.81 seconds and vertex processing around 2.00 seconds. The latency between CPU and GPU averages 1.29 ms, indicating less efficient rendering synchronization. The substantial fragment workload suggests many unnecessary redraws and less efficient frame rendering. Moreover, the relatively higher GPU times for both the app (Runner) and system (backboardd) indicate lower graphics performance and less smooth animations. These results highlight the cost of redundant widget rebuilds and unoptimized rendering operations affecting the app’s visual responsiveness.
+The GPU profiling before the ValueNotifier optimization reveals higher total GPU time, with fragment processing lasting about 6.81 seconds and vertex processing around 2.00 seconds. The latency between CPU and GPU averages 1.29 ms, indicating less efficient rendering synchronization. The substantial fragment workload suggests many unnecessary redraws and less efficient frame rendering. Moreover, the relatively higher GPU times for both the app (Runner) and system (backboardd) indicate lower graphics performance and less smooth animations.
 
 
 ![image](https://github.com/user-attachments/assets/eddc329c-2081-4f72-8f21-40de2ec99f10)
 
-The Time Profiler before the ValueNotifier optimization demonstrates less efficient CPU usage, with longer main thread durations compared to optimized runs. The majority of CPU time is consumed by the Runner process and Core Foundation run loop, with longer layout and rendering phases. This suggests frequent and costly widget rebuilds, confirming that the lack of ValueNotifier and ValueListenableBuilder results in unnecessary UI updates. Consequently, the app experiences more CPU overhead, less smooth frame rendering, and reduced responsiveness during user interactions.
+The Time Profiler before the ValueNotifier optimization demonstrates less efficient CPU usage, with longer main thread durations compared to optimized runs. The majority of CPU time is consumed by the Runner process and Core Foundation run loop, with longer layout and rendering phases.
 
 _**Code after Micro-optiization**_
 
@@ -370,11 +370,11 @@ _**Profiling  After Micro-optimization**_
 
 ![image](https://github.com/user-attachments/assets/875e5b28-e3c2-4c65-8eeb-63384465618a)
 
-After applying the optimization, the memory profiling shows a noticeable reduction in both transient allocations and total bytes allocated compared to previous runs. Persistent memory usage remains stable, indicating efficient long-term resource management. The decrease in transient objects, especially in smaller memory chunks like 16 and 32 bytes, suggests fewer temporary objects are created during UI updates. This improvement reflects more efficient widget rebuilds and reduced pressure on the garbage collector, leading to enhanced memory performance and smoother app operation during pagination and list interactions.
+After applying the optimization, the memory profiling shows a noticeable reduction in both transient allocations and total bytes allocated compared to previous runs. Persistent memory usage remains stable, indicating efficient long-term resource management. The decrease in transient objects, especially in smaller memory chunks like 16 and 32 bytes, suggests fewer temporary objects are created during UI updates. This improvement reflects more efficient widget rebuilds and reduced pressure on the garbage collector, leading to improved memory performance and smoother app operation during pagination and list interactions.
 
 ![image](https://github.com/user-attachments/assets/bb34672e-60f5-49ab-a269-907775ef5f2d)
 
-The Core Animation profiling after optimization reveals a slight reduction in total duration, particularly in the commit and prepare phases, indicating more efficient UI update cycles. The average duration per event remains stable, while the reduced total number of events suggests fewer layout recalculations and rendering passes. This improvement aligns with the goal of minimizing unnecessary widget rebuilds, resulting in a more efficient rendering pipeline and smoother user interface performance during scrolling and pagination interactions.
+The Core Animation profiling after optimization reveals a slight reduction in total duration, particularly in the commit and prepare phases, indicating more efficient UI update cycles. The average duration per event remains stable, while the reduced total number of events suggests fewer layout recalculations and rendering passes.
 
 ![image](https://github.com/user-attachments/assets/c2944dfe-db6d-4f36-8296-34d8d29a8427)
 
@@ -382,7 +382,7 @@ The GPU profiling after optimization shows a reduction in total GPU activity, wi
 
 ![image](https://github.com/user-attachments/assets/f0c2565d-138d-4064-a99f-d109525ddfb4)
 
-The Time Profiler shows a notable decrease in CPU time spent on the main thread and Flutter's rasterizer, indicating improved efficiency in rendering and frame processing. The time dedicated to layout, drawing, and rendering tasks is reduced, which suggests fewer unnecessary widget rebuilds and optimized UI update cycles during scrolling and pagination. Overall, the profile confirms that using ValueNotifier to manage the paginated list has effectively decreased the CPU overhead and enhanced the app's responsiveness.
+The Time Profiler shows a notable decrease in CPU time spent on the main thread and Flutter's rasterizer, indicating improved efficiency in rendering and frame processing. The time dedicated to layout, drawing, and rendering tasks is reduced, which suggests fewer unnecessary widget rebuilds and optimized UI update cycles during scrolling and pagination. Overall, the profile confirms that using ValueNotifier to manage the paginated list has effectively decreased the CPU overhead and improved the app's responsiveness.
 
 ## Kotlin - Android
 There is no battery excesive use. The maximun is 410uA which is under the 1000uA. Is an expected use. 
