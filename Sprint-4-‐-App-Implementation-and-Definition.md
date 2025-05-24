@@ -419,7 +419,8 @@ All views are protected to eventual connectivity events.
 
 * Auth: Login and Register of the APP -> Sprint 2
 * Profile: Capability to see the logged profile and being able to log off. -> Sprint 3
-* HomePage: ---- -> Sprint 4
+* HomePage: Redesing since the other partner didnt finish it. -> Sprint 4
+* Micro-optimized Profile: Reducing the UI update time. -> Sprint 4
 </details>
 
 ## Pablo Méndez 
