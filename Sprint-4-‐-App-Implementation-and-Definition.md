@@ -413,10 +413,10 @@ All views are protected to eventual connectivity events.
 ### Product detail, transactions - David Zamora
 
 | Business Question | Type | Rationale | Sprint |
-|-------------------|------|-----------|-----------|
-| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least?| 3 | From this screen, we can track how often users interact with "Rent", "Buy Now", or "Place a Bid" options.|2|
-| What is the most popular price range for different academic materials? | 4 | Understanding popular price ranges allows distributors or sellers to price items competitively and design better promotions. |3|
-
+|-------------------|------|-----------|--------|
+| Which marketplace features (filters, entrepreneurship, messaging) are used the most and the least? | 3 | From this screen, we can track how often users interact with "Rent", "Buy Now", or "Place a Bid" options. | 2 |
+| What is the most popular price range for different academic materials? | 4 | Understanding popular price ranges allows distributors or sellers to price items competitively and design better promotions. | 3 |
+| How much time does it take for the material list to be available for users? Is it under 100ms on average? | 1 | Measures system performance and responsiveness to ensure a smooth user experience. | 4 |
 
 ### PostProduct - Nicolas Riveros Velandia
 
